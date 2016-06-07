@@ -36,14 +36,20 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 **US007** |
 
 
-### 2. Quadros
+### 2. Resultados
 
 **2.1 Burndown**
 
-**2.2 Pareamento**
+**2.2 Velocity**
 
-**2.3 Velocity**
+**2.3 EVM**
 
-**2.4 Retrospectiva**
+### 3. Quadros
 
-**3. Qualidade do Produto**
+**3.1 Pareamento**
+
+**3.2 Retrospectiva**
+
+**3.3 Presenças**
+
+### 4. Qualidade do Produto
