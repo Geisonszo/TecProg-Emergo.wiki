@@ -41,6 +41,10 @@ TS001 | Eu como desenvolvedor, desejo testar tudo que foi desenvolvido na releas
 
 **2.3 EVM**
 
+![EVM1](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/EVM1.png)
+
+![Siglas](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/SiglasEVM.png)
+
 ### 3. Quadros
 
 **3.1 Pareamento**
