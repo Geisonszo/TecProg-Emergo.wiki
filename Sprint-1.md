@@ -29,20 +29,24 @@ US002 | Eu como usuário desejo manter meu cadastro (ficha médica) para que meu
 **US001** | <ul><li>No mapa devem ser mostrados somente USs da região, excluindo clínicas e outros que não sejam de cunho emergencial</li><li>A rota deve ser feita para a US mais próxima do usuário, excluindo as demais que se encontram na região.</li><li>O Google Maps deve ser aberto com a rota traçada até a US de destino.</li></ul>
 **US002.** |<ul><li>Para cadastrar as informações deve ser exibido um formulário  com os campos necessários.</li><li>Após preencher os campos e clicar no botão de salvar, os dados devem ser validados.</li><li>Caso algum campo tenha entrada inválida, os campos em questão devem ser destacados. Caso contrário, os dados serão salvos no banco de dados e uma mensagem de sucesso deve ser emitida ao usuário.</li><li>Para editar as informações, o usuário deve  clicar na opção de editar sua ficha médica e os campos do formulário devem ser exibidos.</li><li>Após editar os campos e clicar no botão de salvar, os dados devem ser validados.</li><li>Caso algum campo tenha entrada inválida, os campos em questão devem ser destacados. Caso contrário, os dados serão salvos no banco de dados e uma mensagem de sucesso deve ser emitida ao usuário.</li><li>Para excluir a ficha médica, o usuário deve clicar na opção de Excluir Ficha Médica.</li><li>O usuário será perguntando se realmente deseja excluir a ficha e confirma mais uma vez</li><li>A ficha médica é excluída do sistema e uma mensagem é emitida ao usuário.</li></ul>
 
-### 2. Quadros
+### 2. Resultados
 
 **2.1 Burndown**
 
 ![](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/BurnDown_Sprint_1.png)
 
-**2.2 Pareamento**
+**2.2 Velocity**
 
-**2.3 Velocity**
+**2.3 EVM**
 
-**2.4 Retrospectiva**
+### 3. Quadros
+
+**3.1 Pareamento**
+
+**3.2 Retrospectiva**
 
 ![](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/Retrospectiva.png)
 
-**3. Qualidade do Produto**
+### 2. Qualidade do Produto
 
 ![](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/Strint01.PNG)
