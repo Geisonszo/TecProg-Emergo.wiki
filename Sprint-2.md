@@ -15,12 +15,12 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 
 **1.2 Backlog da Sprint**
 
-**Identificador** | **História** | **Pontuação**
-------------|------------|------------
-**US001** | Eu, como usuário, desejo visualizar uma rota para a US mais próxima, para chegar mais rápido a um hospital em caso de emergência | 40
-**US003** | Eu, como usuário, desejo iniciar uma ligação para o SAMU para garantir que eu tenha acesso a socorro emergencial | 20
-**US004** | Eu como usuário desejo pesquisar uma US específica para visualizar suas informações | 05
-**US006** | Eu como usuário desejo visualizar a rota para uma US específica, a partir das suas informações para conseguir chegar nela | 08
+**Identificador** | **História** | **Pontuação** | **Responsáveis**
+------------|------------|------------|------------
+**US001** | Eu, como usuário, desejo visualizar uma rota para a US mais próxima, para chegar mais rápido a um hospital em caso de emergência | 40 | Leonardo
+**US003** | Eu, como usuário, desejo iniciar uma ligação para o SAMU para garantir que eu tenha acesso a socorro emergencial | 20 |
+**US004** | Eu como usuário desejo pesquisar uma US específica para visualizar suas informações | 05 |
+**US006** | Eu como usuário desejo visualizar a rota para uma US específica, a partir das suas informações para conseguir chegar nela | 08 |
 
 **Critérios de Aceitação das Histórias de Usuário**
 
@@ -32,14 +32,20 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 **US006** |
 
 
-### 2. Quadros
+### 2. Resultados
 
 **2.1 Burndown**
 
-**2.2 Pareamento**
+**2.2 Velocity**
 
-**2.3 Velocity**
+**2.3 EVM**
 
-**2.4 Retrospectiva**
+### 3. Quadros
 
-**3. Qualidade do Produto**
+**3.1 Pareamento**
+
+**3.2 Retrospectiva**
+
+**3.3 Presenças**
+
+### 4. Qualidade do Produto
