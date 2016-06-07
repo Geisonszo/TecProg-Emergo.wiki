@@ -47,6 +47,6 @@ US002 | Eu como usuário desejo manter meu cadastro (ficha médica) para que meu
 
 ![](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/Retrospectiva.png)
 
-### 2. Qualidade do Produto
+### 4. Qualidade do Produto
 
 ![](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/Strint01.PNG)
