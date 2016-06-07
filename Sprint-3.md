@@ -21,7 +21,7 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 **US003** | Eu, como usuário, desejo iniciar uma ligação para o SAMU para garantir que eu tenha acesso a socorro emergencial | 20  | Gabriel e Matheus
 **US004** | Eu como usuário desejo pesquisar uma US específica para visualizar suas informações | 05  | André
 **US008** | Eu, como usuário, desejo manter 3 contatos de emergência para que meus contatos sejam notificados em casos de emergência. | 13  | Naiara e Victor
-**US007** |Eu, como usuário, desejo ter um botão específico para cancelar a ligação de socorro antes desta ser efetuada para evitar ligações desnecessárias para o sistema de socorro móvel | 05  | André
+**US007** |Eu, como usuário, desejo ter um botão específico para cancelar a ligação de socorro antes desta ser efetuada para evitar ligações desnecessárias para o sistema de socorro móvel. | 05  | André
 
 
 
@@ -31,9 +31,9 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 ------------|------------
 **US001** | <ul><li>No mapa devem ser mostrados somente USs da região, excluindo clínicas e outros que não sejam de cunho emergencial</li><li>A rota deve ser feita para a US mais próxima do usuário, excluindo as demais que se encontram na região.</li><li>O Google Maps deve ser aberto com a rota traçada até a US de destino.</li></ul>
 **US003** | <ul><li>Essa ligação deve ser realizada após 3 segundos no modo de emergência.</li><li>Ao mesmo tempo em que a ligação é realizada, o aplicativo deve também traçar uma rota para a US mais próxima.</li></ul>
-**US004** |
-**US008** |
-**US007** |
+**US004** | <ul><li> Na tela que contém a lista de USs, deve existir um espaço onde o usuário entra com o texto e clica em pesquisar. </li><li>O aplicativo deve exibir todo os resultados para a pesquisa. </li><li>Se não existir a US pesquisada pelo usuário deverá ser exibida uma mensagem informando isso ao usuário.</li></ul>  
+**US008** | <ul><li>Deve existir uma tela onde o usuário pode visualizar, incluir, alterar ou editar seus contatos de emergência </li><li>O número máximo de contatos de emergência que podem ser adicionados deve ser 3.</li><li> O aplicativo não deve permitir que o usuário insira um contato que já exista.</li><li> O aplicativo deve exibir uma mensagem de sucesso ou de falha após inserção do contato. </li></ul> 
+**US007** | <ul><li> Esse botão deve ser visível, de preferência na cor vermelha.</li><li> Ao ser clicado deve parar a contagem regressiva, entretanto deve continuar dentro da tela de emergência exibindo a rota para a US mais próxima.</li></ul>  
 
 
 ### 2. Resultados
