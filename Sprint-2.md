@@ -50,6 +50,18 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 
 **3.2 Retrospectiva**
 
-**3.3 Presenças**
+**Bom** | **Ruim** | **Melhorar**
+------------|------------|------------
+<ul><li>Os quadros ficaram prontos</li></ul> | <ul><li>Estórias não finalizadas</li></ul> | <ul><li>A entrega das estórias implementadas e testadas</li></ul> 
+<ul><li>Instalação do Expresso e Jacoco</li></ul> | <ul><li>Falta de comunicação entre os pares</li></ul> | <ul><li>Produtividade e comunicação</li></ul>
+<ul><li>Conclusão da primeira estória de usuário com a cobertura de testes</li></ul> | <ul><li>Falta de organização na hora de determinar os pares</li></ul> | <ul><li>Seguir o processo mais a risca</li></ul>
+<ul><li>Número de commits aumentaram</li></ul> | <ul><li>Desenvolvimento das estórias</li></ul> | <ul><li>Melhorar a cobertura de testes</li></ul>
+<ul><li>Conhecimento de Android evoluiu</li></ul> | <ul><li>Testes não executados com frequência</li></ul> | <ul><li>Interesse dos desenvolvedores</li></ul>
+<ul><li>Problemas com o banco de dados resolvidos</li></ul> | <ul><li>Muitas pessoas adoeceram causando cancelamento de reunião</li></ul> | <ul><li>Participação nas reuniões diárias</li></ul>
+ | <ul><li>Problemas com o Gradle</li></ul> | <ul><li>Atualizar Firebase no projeto</li></ul>
+ | <ul><li>Processo no Zenhub não sendo seguido corretamente</li></ul> | <ul><li>Fazer as estórias mais rápidas para sobrar maior tempo com a parte de testes</li></ul>
+
+
+**3.3 Presenças** 
 
 ### 4. Qualidade do Produto
