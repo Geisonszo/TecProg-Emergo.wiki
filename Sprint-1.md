@@ -19,9 +19,9 @@ Identificador | História | Pontuação | Responsáveis
 ------------|------------|------------|------------
 US001 | Eu, como usuário, desejo visualizar uma rota para a US mais próxima, para chegar mais rápido a um hospital em caso de emergência | 40 | Leonardo e André, Gabriel e Marcos  
 US002 | Eu como usuário desejo manter meu cadastro (ficha médica) para que meus dados estejam sempre atualizados | 13 | Victor e Laura
-TS001 | Eu como desenvolvedor, desejo testar tudo que foi desenvolvido na release 1 para garantir a qualidade final do produto.  | 5 | Naiara e Matheus
+TS001 | Eu como desenvolvedor, desejo testar tudo que foi desenvolvido na release 1 para garantir a qualidade final do produto.  | 13 | Naiara e Matheus
 
-* Pontuação Total da Sprint: **58 pontos**
+* Pontuação Total da Sprint: **66 pontos**
 
 **Critérios de Aceitação das Histórias de Usuário**
 
@@ -35,7 +35,7 @@ TS001 | Eu como desenvolvedor, desejo testar tudo que foi desenvolvido na releas
 
 **2.1 Burndown**
 
-![](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/BurnDown_Sprint_1.png)
+![](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/BDS1.PNG)
 
 **2.2 Velocity**
 
