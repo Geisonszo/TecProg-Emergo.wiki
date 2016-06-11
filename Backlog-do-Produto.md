@@ -17,5 +17,5 @@
 
 **Histórias Técnicas**
 
-**US001** | Eu, como usuário, desejo visualizar uma rota para a US mais próxima, para chegar mais rápido a um hospital em caso de emergência | 40
-**US002** | Eu como usuário desejo manter meu cadastro (ficha médica) para que meus dados estejam sempre atualizados | 13
+**TS001** | Eu como desenvolvedor desejo refatorar o Banco de Dados para que o mesmo pare de salvar dados duplicados.| 08
+**TS002** | Eu como desenvolvedor desejo Melhorar o Design do Aplicativo para que o mesmo se torne mais atrativo para o usário. | 15
