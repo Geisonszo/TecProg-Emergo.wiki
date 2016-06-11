@@ -12,7 +12,7 @@ Release 2
 * Planejamento da Release
    > * [Backlog do Produto](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Backlog-do-Produto)
    > * Acompanhamento do Projeto
-   > * [Planejamento da Release e Papéis](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Papeis)
+   > * [Planejamento da Release e Papéis](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Planejamento-da-Release-2)
 
 * Sprints
    > * [Sprint 1 - 21/05 - 28/05](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Sprint-1)
