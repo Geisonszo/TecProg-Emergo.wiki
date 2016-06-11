@@ -21,7 +21,6 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 **US003** | Eu, como usuário, desejo iniciar uma ligação para o SAMU para garantir que eu tenha acesso a socorro emergencial | 20  | Gabriel e Matheus
 **US004** | Eu como usuário desejo pesquisar uma US específica para visualizar suas informações | 05  | André
 **US008** | Eu, como usuário, desejo manter 3 contatos de emergência para que meus contatos sejam notificados em casos de emergência. | 13  | Naiara e Victor
-**US007** |Eu, como usuário, desejo ter um botão específico para cancelar a ligação de socorro antes desta ser efetuada para evitar ligações desnecessárias para o sistema de socorro móvel. | 05  | André
 
 
 
