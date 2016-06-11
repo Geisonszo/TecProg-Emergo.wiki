@@ -22,6 +22,8 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 **US004** | Eu como usuário desejo pesquisar uma US específica para visualizar suas informações | 05 | Matheus e André
 **US006** | Eu como usuário desejo visualizar a rota para uma US específica, a partir das suas informações para conseguir chegar nela | 08 | Marcos e Naiara
 
+* Pontuação Total da Sprint: **73 pontos**
+
 **Critérios de Aceitação das Histórias de Usuário**
 
 **US** | **Critérios de Aceitação**
@@ -35,6 +37,8 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 ### 2. Resultados
 
 **2.1 Burndown**
+
+![Burndown](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/S02.PNG)
 
 **2.2 Velocity**
 
