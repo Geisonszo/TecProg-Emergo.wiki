@@ -1,0 +1,1 @@
+**US007** |Eu, como usuário, desejo ter um botão específico para cancelar a ligação de socorro antes desta ser efetuada para evitar ligações desnecessárias para o sistema de socorro móvel. | 05  | André
