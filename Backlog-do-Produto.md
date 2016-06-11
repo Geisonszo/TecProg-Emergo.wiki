@@ -21,3 +21,6 @@
 ------------|-----------|------------
 **TS001** | Eu como desenvolvedor desejo refatorar o Banco de Dados para que o mesmo pare de salvar dados duplicados.| 08
 **TS002** | Eu como desenvolvedor desejo Melhorar o Design do Aplicativo para que o mesmo se torne mais atrativo para o usário. | 15
+
+
+**Pontos Total:**
