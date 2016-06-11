@@ -15,3 +15,7 @@
 **US009** | Eu, como usuário, desejo que meus contatos de emergência sejam notificados via sms caso uma ligação para o SAMU seja realizada para que pessoas próximas a mim saibam quando eu estiver em situação de emergência. | 20
 **US010** | Eu, como usuário, desejo que minhas informações salvas apareçam na tela do celular para agilizar um possível atendimento médico. | 08
 
+**Histórias Técnicas**
+
+**US001** | Eu, como usuário, desejo visualizar uma rota para a US mais próxima, para chegar mais rápido a um hospital em caso de emergência | 40
+**US002** | Eu como usuário desejo manter meu cadastro (ficha médica) para que meus dados estejam sempre atualizados | 13
