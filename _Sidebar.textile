@@ -1,9 +1,10 @@
 *EmerGO*
 
 # "Detalhes da Equipe":https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Membros-da-Equipe
+# "Planejamento da Release e Papéis":https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Planejamento-da-Release-2
 # Sprints
 ## "Sprint 1":https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Sprint-1
-## "Sprint 2":https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Sprint-2
+## "Sprint 2":https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Sprint-2 
 ## "Sprint 3":https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Sprint-3
 ## "Sprint 4":https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Sprint-4
 ## "Sprint 5":https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Sprint-5
