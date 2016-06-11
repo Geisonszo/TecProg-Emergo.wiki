@@ -1,4 +1,29 @@
-# Papeis
+#Planejamento Release 2
+
+
+## 1. Cronograma 
+
+Número de Sprints: 5 
+
+Duração das Sprints: **7 dias**
+
+Início e fim das Sprints : **aos Sábados**
+
+Nome | Duração |Início |Fim | 
+------------ | ------------- | ------------ | ------------- 
+Relase 2 |45 dias| 15/05 | 28/06 
+Sprint 1 |7| 21/05 | 28/05 
+Sprint 2 |7| 29/05 | 04/06
+Sprint 3 |7| 05/06 | 11/06
+Sprint 4 |7| 12/06 | 18/06
+Sprint 5 |7| 19/06 | 25/06
+
+## 2. Histórias De Usuários e Histórias Técnicas
+Para a release 2 do projeto EmerGo, foram definidas 10 estórias de usuário e 3 estórias técnicas, ou seja um total de 13 estórias. 
+
+As estórias e pontuações podem ser vistas com mais detalhes no [Backlog do Produto](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Backlog-do-Produto)
+
+## 3. Pápeis
 
 Sprint | Scrum Master |	Product Owner | Updater | Tracker | Commiter | Desenvolvedor
 ------------ | ------------- | ------------ | ------------- | ------------ | ------------- | ------------
