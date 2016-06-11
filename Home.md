@@ -22,7 +22,7 @@ Release 2
    > * [Sprint 5 - 19/06 - 25/06](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Sprint-5)
 
 * Encerramento Release 2
-   > * Release Notes
+   > * [Release Notes] 
    > * [Postmortem](http://lappis.unb.br/redmine/projects/grupo-3-emergo/wiki/Postmortem)
 
 * Apresentação Release 2
