@@ -14,3 +14,4 @@
 **US008** | Eu, como usuário, desejo manter 3 contatos de emergência para que meus contatos sejam notificados em casos de emergência | 13
 **US009** | Eu, como usuário, desejo que meus contatos de emergência sejam notificados via sms caso uma ligação para o SAMU seja realizada para que pessoas próximas a mim saibam quando eu estiver em situação de emergência. | 20
 **US010** | Eu, como usuário, desejo que minhas informações salvas apareçam na tela do celular para agilizar um possível atendimento médico. | 08
+
