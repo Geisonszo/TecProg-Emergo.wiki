@@ -19,7 +19,7 @@ Sprint 4 |7| 12/06 | 18/06
 Sprint 5 |7| 19/06 | 25/06
 
 ## 2. Histórias De Usuários e Histórias Técnicas
-Para a release 2 do projeto EmerGo, foram definidas 10 estórias de usuário e 2 estórias técnicas, ou seja um total de 12 estórias. 
+Para a release 2 do projeto EmerGo, foram definidas 10 estórias de usuário e 2 estórias técnicas, totalizando 12 estórias. 
 
 As estórias e pontuações podem ser vistas com mais detalhes no [Backlog do Produto](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Backlog-do-Produto)
 
