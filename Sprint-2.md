@@ -33,7 +33,7 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 **US003** | <ul><li>Essa ligação deve ser realizada após 3 segundos no modo de emergência.</li><li>Ao mesmo tempo em que a ligação é realizada, o aplicativo deve também traçar uma rota para a US mais próxima.</li></ul>
 **US004** | <ul><li> Na tela que contém a lista de USs, deve existir um espaço onde o usuário entra com o texto e clica em pesquisar. </li><li>O aplicativo deve exibir todo os resultados para a pesquisa. </li><li>Se não existir a US pesquisada pelo usuário deverá ser exibida uma mensagem informando isso ao usuário.</li></ul>  
 **US006** | <ul><li>A partir da página que contém as informações da US, deve existir um botão que ao ser clicado traça uma rota para aquela US específica. </li></ul>
-**US006** | <ul><li>Deve ser mantido o uso do SQlite.  </li><li> O aplicativo deve baixar apenas uma vez,no caso na primeira, os dados das Unidades de saúde. </li><li> Todos os dados do aplicativo devem ser centralizados em um único Banco de Dados. </ul>  
+**TS001** | <ul><li>Deve ser mantido o uso do SQlite.  </li><li> O aplicativo deve baixar apenas uma vez,no caso na primeira, os dados das Unidades de saúde. </li><li> Todos os dados do aplicativo devem ser centralizados em um único Banco de Dados. </ul>  
 
 
 ### 2. Resultados
