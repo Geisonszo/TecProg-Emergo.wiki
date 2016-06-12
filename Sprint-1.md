@@ -19,7 +19,7 @@ Identificador | História | Pontuação | Responsáveis
 ------------|------------|------------|------------
 US001 | Eu, como usuário, desejo visualizar uma rota para a US mais próxima, para chegar mais rápido a um hospital em caso de emergência | 40 | Leonardo e André, Gabriel e Marcos  
 US002 | Eu como usuário desejo manter meu cadastro (ficha médica) para que meus dados estejam sempre atualizados | 13 | Victor e Laura
-TS001 | Eu como desenvolvedor, desejo testar tudo que foi desenvolvido na release 1 para garantir a qualidade final do produto.  | 13 | Naiara e Matheus
+TS003 | Eu como desenvolvedor, desejo testar tudo que foi desenvolvido na release 1 para garantir a qualidade final do produto.  | 13 | Naiara e Matheus
 
 * Pontuação Total da Sprint: **66 pontos**
 
