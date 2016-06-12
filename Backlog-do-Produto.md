@@ -23,4 +23,4 @@
 **TS002** | Eu como desenvolvedor desejo Melhorar o Design do Aplicativo para que o mesmo se torne mais atrativo para o usário. | 15
 
 
-**Pontos Total:**
+**Pontos Total:** 198
