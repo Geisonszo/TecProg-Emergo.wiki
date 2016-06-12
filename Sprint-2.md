@@ -17,7 +17,8 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 
 **Identificador** | **História** | **Pontuação** | **Responsáveis**
 ------------|------------|------------|------------
-**US001** | Eu, como usuário, desejo visualizar uma rota para a US mais próxima, para chegar mais rápido a um hospital em caso de emergência | 40 | Leonardo e Victor
+**US001** | Eu, como usuário, desejo visualizar uma rota para a US mais próxima, para chegar mais rápido a um hospital em caso de emergência | 40 | Leonardo 
+
 **US003** | Eu, como usuário, desejo iniciar uma ligação para o SAMU para garantir que eu tenha acesso a socorro emergencial | 20 | Gabriel e Laura
 **US004** | Eu como usuário desejo pesquisar uma US específica para visualizar suas informações | 05 | Matheus e André
 **US006** | Eu como usuário desejo visualizar a rota para uma US específica, a partir das suas informações para conseguir chegar nela | 08 | Marcos e Naiara
