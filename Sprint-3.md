@@ -46,9 +46,12 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 ### 3. Quadros
 
 **3.1 Pareamento**
+![pareamento3](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/Pareamento3.png)
 
 **3.2 Retrospectiva**
 
 **3.3 Presenças**
 
 ### 4. Qualidade do Produto
+
+### 5. Considerações e Resultados da Sprint3
