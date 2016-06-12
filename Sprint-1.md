@@ -39,6 +39,8 @@ TS003 | Eu como desenvolvedor, desejo testar tudo que foi desenvolvido na releas
 
 **2.2 Velocity**
 
+![Velocity1](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/V1.png)
+
 **2.3 EVM**
 
 ![EVM1](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/EVM1.png)
@@ -49,12 +51,18 @@ TS003 | Eu como desenvolvedor, desejo testar tudo que foi desenvolvido na releas
 
 **3.1 Pareamento**
 
+![pareamento1](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/Pareamento1.png)
+
 **3.2 Retrospectiva**
 
 ![](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/Retrospectiva.png)
 
 **3.3 Presenças**
 
+![Reuniões](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/DM1.png)
+
 ### 4. Qualidade do Produto
 
 ![](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/Strint01.PNG)
+
+### 4. Considerações e Resultados da Sprint1
