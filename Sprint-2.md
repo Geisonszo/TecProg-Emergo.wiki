@@ -40,7 +40,7 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 
 **2.1 Burndown**
 
-![Burndown](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/S02.PNG)
+![Burndown]()
 
 **2.2 Velocity**
 
