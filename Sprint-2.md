@@ -23,7 +23,7 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 **US006** | Eu como usuário desejo visualizar a rota para uma US específica, a partir das suas informações para conseguir chegar nela | 08 | Marcos e Naiara
 **TS001** | Eu como desenvolvedor desejo refatorar o Banco de Dados para que o mesmo pare de salvar dados duplicados. | 08 | Victor e Dandara
 
-* Pontuação Total da Sprint: **73 pontos**
+* Pontuação Total da Sprint: **81 pontos**
 
 **Critérios de Aceitação das Histórias de Usuário**
 
