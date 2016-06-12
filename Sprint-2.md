@@ -44,6 +44,8 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 
 **2.2 Velocity**
 
+![Velocity2](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/V2.png)
+
 **2.3 EVM**
 
 ![EVM2](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/EVM2.png)
@@ -53,6 +55,7 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 ### 3. Quadros
 
 **3.1 Pareamento**
+![Pareamento2](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/Pareamento2.png)
 
 **3.2 Retrospectiva**
 
@@ -68,6 +71,10 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
  | <ul><li>Processo no Zenhub não sendo seguido corretamente</li></ul> | <ul><li>Fazer as estórias mais rápidas para sobrar maior tempo com a parte de testes</li></ul>
 
 
-**3.3 Presenças** 
+**3.3 Presenças**
+
+![DM2](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/DM2.png)
 
 ### 4. Qualidade do Produto
+
+### 4. Considerações e Resultados da Sprint2
