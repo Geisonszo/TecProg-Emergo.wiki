@@ -77,4 +77,4 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 
 ### 4. Qualidade do Produto
 
-### 4. Considerações e Resultados da Sprint2
+### 5. Considerações e Resultados da Sprint2
