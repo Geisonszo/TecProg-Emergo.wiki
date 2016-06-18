@@ -2,7 +2,7 @@
 
 Em software, para se atingir o nível de qualidade desejado no processo de avaliação da qualidade de software, além de identificar que atributos determinam essa qualidade é também necessário identificar quais procedimentos adotar para controlar seu processo de desenvolvimento. Isso é feito através da aplicação de métricas, tornando os desenvolvedores mais conscientizados da relevância do gerenciamento e dos compromissos para com a qualidade. 
 
-Sendo assim, a equipe do EmerGO definiu 5 métricas para monitorar o desenvolvimento do software. Essas métricas e suas respectivas interpretações serão descritas abaixo: 
+Sendo assim, a equipe do EmerGO definiu 5 métricas para monitorar o desenvolvimento do software. As métricas serão coletadas sempre ao fim da sprint. Essas métricas e suas respectivas interpretações serão descritas abaixo: 
 
 ## 1.1 Cobertura de testes por teste automatizado 
 
@@ -22,8 +22,43 @@ Sendo assim, a equipe do EmerGO definiu 5 métricas para monitorar o desenvolvim
 **Estratégia de Controle e Solução:** Caso seja identificado que a cobertura de testes está Regular ou Preocupante, a equipe irá manejar os recursos para aumentar a cobertura de testes.
 
 
+## 1.2 Número de atributos públicos  
+
+ **Descrição** | **Forma de Medição**
+------------|-----------|------------
+ Representa o número de atributos públicos. Um alto número de atributos públicos significa que os atributos estão altamente acessíveis, e isso não é um bom sinal. | Mezuro
+
+O ferramenta Mezuro, após coletar fornece os seguintes indicadores: 
+
+> **Excelente (Excellent)**;
+
+> **Bom (Good)**;
+
+> **Regular (Regular)**;
+
+> **Preocupante (Worrying)** .
 
 
+**Estratégia de Controle e Solução:** Para que o código passe pelos padrões de qualidade estabelecidos para o projeto, todas as métricas acima listadas devem receber as classificações “Excelente” ou “Bom”. Caso o código não corresponda à essas notas, o grupo de desenvolvimento deverá refatorá-lo para aumentar sua classificação.
+
+## 1.3 Número médio de linhas por método
+
+ **Descrição** | **Forma de Medição**
+------------|-----------|------------
+ Representa o número médio de linhas dos métodos no código. Um alto número de linhas em métodos significa que os métodos não estão coesos e podem estar realizando várias atividades.  | Mezuro
+
+O ferramenta Mezuro, após coletar fornece os seguintes indicadores: 
+
+> **Excelente (Excellent)**;
+
+> **Bom (Good)**;
+
+> **Regular (Regular)**;
+
+> **Preocupante (Worrying)** .
+
+
+**Estratégia de Controle e Solução:** Para que o código passe pelos padrões de qualidade estabelecidos para o projeto, todas as métricas acima listadas devem receber as classificações “Excelente” ou “Bom”. Caso o código não corresponda à essas notas, o grupo de desenvolvimento deverá refatorá-lo para aumentar sua classificação.
 
 
 # 2. Custos
