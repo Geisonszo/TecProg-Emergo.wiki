@@ -32,7 +32,7 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 **US003** | <ul><li>Essa ligação deve ser realizada após 3 segundos no modo de emergência.</li><li>Ao mesmo tempo em que a ligação é realizada, o aplicativo deve também traçar uma rota para a US mais próxima.</li></ul>
 **US004** | <ul><li> Na tela que contém a lista de USs, deve existir um espaço onde o usuário entra com o texto e clica em pesquisar. </li><li>O aplicativo deve exibir todo os resultados para a pesquisa. </li><li>Se não existir a US pesquisada pelo usuário deverá ser exibida uma mensagem informando isso ao usuário.</li></ul>  
 **US008** | <ul><li>Deve existir uma tela onde o usuário pode visualizar, incluir, alterar ou editar seus contatos de emergência </li><li>O número máximo de contatos de emergência que podem ser adicionados deve ser 3.</li><li> O aplicativo não deve permitir que o usuário insira um contato que já exista.</li><li> O aplicativo deve exibir uma mensagem de sucesso ou de falha após inserção do contato. </li></ul> 
-**US007** | <ul><li> Esse botão deve ser visível, de preferência na cor vermelha.</li><li> Ao ser clicado deve parar a contagem regressiva, entretanto deve continuar dentro da tela de emergência exibindo a rota para a US mais próxima.</li></ul>  
+ 
 
 
 ### 2. Resultados
