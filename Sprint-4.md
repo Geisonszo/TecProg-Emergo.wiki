@@ -57,6 +57,8 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 
 **3.3 Presenças**
 
+![DM4](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/DM4.png)
+
 
 ### 4. Qualidade do Produto
 
