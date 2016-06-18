@@ -29,8 +29,7 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 ------------|------------
 **TS001** | <ul><li> No mapa devem ser mostrados somente USs da região, excluindo clínicas e outros que não sejam de cunho emergencial.</li><li> A rota deve ser feita para a US mais próxima do usuário, excluindo as demais que se encontram na região. </li><li>O Google Maps deve ser aberto com a rota traçada até a US de destino.</li></ul>
 **US007** | <ul><li> Esse botão deve ser visível, de preferência na cor vermelha.</li><li> Ao ser clicado deve parar a contagem regressiva, entretanto deve continuar dentro da tela de emergência exibindo a rota para a US mais próxima.</li></ul>
-**US009** | <ul><li> Os contatos cadastrados devem receber uma sms padrão. 
-</li><li> Caso o usuário não tenha os 3 contatos, só os cadastrados devem receber a sms.</li><li> Caso nenhum contato esteja cadastrado, essa funcionalidade não deve ser chamada.</li></ul>
+**US009** | <ul><li> Os contatos cadastrados devem receber uma sms padrão. </li><li> Caso o usuário não tenha os 3 contatos, só os cadastrados devem receber a sms.</li><li> Caso nenhum contato esteja cadastrado, essa funcionalidade não deve ser chamada.</li></ul>
 **US010** | <ul><li> Deve existir um botão para acessar as informações do usuário no mapa após selecionar o botão “go” como mostra o protótipo.</li><li> Quando o botão for apertado as informações devem aparecer por cima do mapa, se o usuário apertar de novo o botão as informações são minimizadas e o mapa fica visível novamente.
 </li></ul>
 
