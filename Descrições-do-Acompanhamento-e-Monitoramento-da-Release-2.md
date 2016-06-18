@@ -102,3 +102,17 @@ O ferramenta Mezuro, após coletar fornece os seguintes indicadores:
 # 2. Custos
 
 # 3. Quadros
+
+## 3.1 Burndown
+
+## 3.2 Velocity
+
+## 3.3 Competência
+
+## 3.4 Pareamento
+
+## 3.5 Frequência
+
+## 3.6 Retrospectiva
+
+## 3.7 Kanban
