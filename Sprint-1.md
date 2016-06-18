@@ -57,7 +57,7 @@ TS003 | Eu como desenvolvedor, desejo testar tudo que foi desenvolvido na releas
 
 **Bom** | **Ruim** | **Melhorar**
 ------------|------------|------------
-<ul><li>A integraç~ao da equipe foi boa, melhorando muito a comunicação interna</li></ul> | <ul><li>Reuniões diárias em horários ruins</li></ul> | <ul><li>Horário das reuniões diárias</li></ul> 
+<ul><li>A integração da equipe foi boa, melhorando muito a comunicação interna</li></ul> | <ul><li>Reuniões diárias em horários ruins</li></ul> | <ul><li>Horário das reuniões diárias</li></ul> 
 <ul><li>Equipe com um bom ritmo de trabalho</li></ul> | <ul><li>Falta de conhecimento de Android</li></ul> | <ul><li>Dividir tarefas de forma eficiente</li></ul>
 <ul><li>Independências dos times</li></ul> | <ul><li>Falta de comprometimento de alguns membros</li></ul> | <ul><li>Fechar User Stories com antecedência</li></ul>
 <ul><li>Git ++</li></ul> | <ul><li>Muito trabalho para GPP nas primeiras Sprints para estar pareando junto com MDS</li></ul> | <ul><li>Assiduidade</li></ul>
@@ -75,15 +75,6 @@ TS003 | Eu como desenvolvedor, desejo testar tudo que foi desenvolvido na releas
 <ul></ul> | <ul><li>Presença de alguns membros no Daily Scrum</li></ul> | <ul></ul>
 <ul></ul> | <ul><li>Falta de motivação</li></ul> | <ul></ul>
 <ul></ul> | <ul><li>Procrastinação</li></ul> | <ul></ul>
-
-
-
-
-
-
-
-
-![](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/Retrospectiva.png)
 
 **3.3 Presenças**
 
