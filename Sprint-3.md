@@ -52,6 +52,23 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 
 **3.2 Retrospectiva**
 
+**Bom** | **Ruim** | **Melhorar**
+------------|------------|------------
+<ul>Mais estórias encaminhadas e/ou terminadas<li></li></ul> | <ul><li>Falta de comprometimento de alguns membros</li></ul> | <ul><li>Maior assiduidade do time</li></ul>
+<ul><li></li></ul> | <ul><li>A comunicação tá fraca</li></ul> | <ul><li>Maior foco para finalizar antes do tempo</li></ul>
+<ul><li>Desenvolveremos mais estórias do que nas prévias sprints</li></ul> | <ul><li>Temos só 12 dias para fazer 6 US</li></ul> | <ul><li>Comunicação</li></ul>
+<ul><li>Mais interação das duplas</li></ul> | <ul><li>Ainda devemos entregar mais histórias do que estamos entregando</li></ul> | <ul><li>Agilizar trabalho</li></ul>
+<ul><li>Aprendizagem de testes</li></ul> | <ul><li>Ambiente</li></ul> | <ul><li>Ambiente</li></ul>
+<ul><li>Bastante pontos entregues</li></ul> | <ul><li>Demora de alguns membros a engajar nesta sprint</li></ul> | <ul><li>Testes com espresso e Jacoco</li></ul>
+<ul><li>Todos compareceram à reunião</li></ul> | <ul><li></li></ul> | <ul><li>Planejamento de tarefas</li></ul>
+<ul><li>A maior parte do grupo conseguiu entregar suas respectivas estórias</li></ul> | <ul><li>Consegui entregar todos os testes feitos</li></ul> | <ul><li>Participação de GPP no pareamento</li></ul>
+<ul><li>Maior produtividade nessa sprint</li></ul> | <ul><li>Desenvolvimento das estórias</li></ul> | <ul><li>Bugs</li></ul>
+<ul><li>Voltar ao Google Maps</li></ul> | <ul><li>Gerenciamento</li></ul> | <ul><li>Aprender melhor como testar as estórias</li></ul>
+<ul><li>Falta de tempo para estudo e programação</li></ul> | <ul><li>Estórias muito complexas</li></ul> | <ul><li>Foco da equipe</li></ul>
+<ul></ul> | <ul><li>Falta de comprometimento de alguns integrantes</li></ul> | <ul><li>Estudo dos testes</li></ul>
+<ul></ul> | <ul></ul> | <ul><li>Integração</li></ul>
+<ul></ul> | <ul></ul> | <ul><li>Organização e planejamento</li></ul>
+
 **3.3 Presenças**
 ![DM3](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/DM3.png)
 
