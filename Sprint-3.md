@@ -64,10 +64,11 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 <ul><li>A maior parte do grupo conseguiu entregar suas respectivas estórias</li></ul> | <ul><li>Consegui entregar todos os testes feitos</li></ul> | <ul><li>Participação de GPP no pareamento</li></ul>
 <ul><li>Voltar ao Google Maps</li></ul> | <ul><li>Desenvolvimento das estórias</li></ul> | <ul><li>Bugs</li></ul>
 <ul></ul> | <ul><li>Gerenciamento</li></ul> | <ul><li>Aprender melhor como testar as estórias</li></ul>
-<ul></ul>
 <ul></ul> | <ul><li>Falta de comprometimento de alguns integrantes</li></ul> | <ul><li>Estudo dos testes</li></ul>
-<ul></ul> | <ul><li>Falta de tempo para estudo e programação</li></ul> | <ul><li>Estórias muito complexas</li></ul> | <ul><li>Foco da equipe</ul> | <ul><li>Integração</li></ul>
-<ul></ul> | <ul></ul> | <ul><li>Organização e planejamento</li></ul>
+<ul></ul> | <ul><li>Falta de tempo para estudo e programação</li></ul> | <ul><li>Organização e planejamento</li></ul>
+<ul></ul> | <ul><li>Estórias muito complexas</li></ul> | <ul><li>Integração</li></ul>
+<ul></ul> | <ul></ul> | <ul><li>Foco da equipe</li></ul>
+
 
 **3.3 Presenças**
 ![DM3](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/DM3.png)
