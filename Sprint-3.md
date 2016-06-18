@@ -54,7 +54,7 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 
 **Bom** | **Ruim** | **Melhorar**
 ------------|------------|------------
-<ul>Mais estórias encaminhadas e/ou terminadas<li></li></ul> | <ul><li>Falta de comprometimento de alguns membros</li></ul> | <ul><li>Maior assiduidade do time</li></ul>
+<ul><li>Mais estórias encaminhadas e/ou terminadas<li></li></ul> | <ul><li>Falta de comprometimento de alguns membros</li></ul> | <ul><li>Maior assiduidade do time</li></ul>
 <ul><li>Maior produtividade nessa sprint</li></ul> | <ul><li>A comunicação tá fraca</li></ul> | <ul><li>Maior foco para finalizar antes do tempo</li></ul>
 <ul><li>Desenvolveremos mais estórias do que nas prévias sprints</li></ul> | <ul><li>Temos só 12 dias para fazer 6 US</li></ul> | <ul><li>Comunicação</li></ul>
 <ul><li>Mais interação das duplas</li></ul> | <ul><li>Ainda devemos entregar mais histórias do que estamos entregando</li></ul> | <ul><li>Agilizar trabalho</li></ul>
