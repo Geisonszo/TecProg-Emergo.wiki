@@ -60,6 +60,44 @@ O ferramenta Mezuro, após coletar fornece os seguintes indicadores:
 
 **Estratégia de Controle e Solução:** Para que o código passe pelos padrões de qualidade estabelecidos para o projeto, todas as métricas acima listadas devem receber as classificações “Excelente” ou “Bom”. Caso o código não corresponda à essas notas, o grupo de desenvolvimento deverá refatorá-lo para aumentar sua classificação.
 
+## 1.4 Número médio de parâmetros por método
+
+ **Descrição** | **Forma de Medição**
+------------|-----------|------------
+ Representa o número médio de parâmetros dos métodos no código. Um alto número de parâmetros em métodos significa que os métodos não estão coesos e podem estar realizando várias atividades. | Mezuro
+
+O ferramenta Mezuro, após coletar fornece os seguintes indicadores: 
+
+> **Excelente (Excellent)**;
+
+> **Bom (Good)**;
+
+> **Regular (Regular)**;
+
+> **Preocupante (Worrying)** .
+
+
+**Estratégia de Controle e Solução:** Para que o código passe pelos padrões de qualidade estabelecidos para o projeto, todas as métricas acima listadas devem receber as classificações “Excelente” ou “Bom”. Caso o código não corresponda à essas notas, o grupo de desenvolvimento deverá refatorá-lo para aumentar sua classificação.
+
+## 1.5 Número médio de Métodos por classe
+
+ **Descrição** | **Forma de Medição**
+------------|-----------|------------
+Representa o número médio de métodos por classe. Um alto número de métodos em uma classe significa que essa classe está com muita responsabilidade e coesão do código ruim. | Mezuro
+
+O ferramenta Mezuro, após coletar fornece os seguintes indicadores: 
+
+> **Excelente (Excellent)**;
+
+> **Bom (Good)**;
+
+> **Regular (Regular)**;
+
+> **Preocupante (Worrying)** .
+
+
+**Estratégia de Controle e Solução:** Para que o código passe pelos padrões de qualidade estabelecidos para o projeto, todas as métricas acima listadas devem receber as classificações “Excelente” ou “Bom”. Caso o código não corresponda à essas notas, o grupo de desenvolvimento deverá refatorá-lo para aumentar sua classificação.
+
 
 # 2. Custos
 
