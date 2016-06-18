@@ -60,7 +60,7 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 <ul><li>Mais interação das duplas</li></ul> | <ul><li>Ainda devemos entregar mais histórias do que estamos entregando</li></ul> | <ul><li>Agilizar trabalho</li></ul>
 <ul><li>Aprendizagem de testes</li></ul> | <ul><li>Ambiente</li></ul> | <ul><li>Ambiente</li></ul>
 <ul><li>Bastante pontos entregues</li></ul> | <ul><li>Demora de alguns membros a engajar nesta sprint</li></ul> | <ul><li>Testes com espresso e Jacoco</li></ul>
-<ul><li>Todos compareceram à reunião</li></ul> | <ul><li></li></ul> | <ul><li>Planejamento de tarefas</li></ul>
+<ul><li>Todos compareceram à reunião</li></ul> | <ul><li>Falta de tempo para estudo e programação</li></ul> | <ul><li>Estórias muito complexas</li></ul> | <ul><li>Foco da equipe</li></ul> | <ul><li>Planejamento de tarefas</li></ul>
 <ul><li>A maior parte do grupo conseguiu entregar suas respectivas estórias</li></ul> | <ul><li>Consegui entregar todos os testes feitos</li></ul> | <ul><li>Participação de GPP no pareamento</li></ul>
 <ul><li>Voltar ao Google Maps</li></ul> | <ul><li>Desenvolvimento das estórias</li></ul> | <ul><li>Bugs</li></ul>
 <ul></ul> | <ul><li>Gerenciamento</li></ul> | <ul><li>Aprender melhor como testar as estórias</li></ul>
