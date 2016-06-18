@@ -105,7 +105,11 @@ O ferramenta Mezuro, após coletar fornece os seguintes indicadores:
 
 ## 3.1 Burndown
 
+O gráfico de Burndown demonstra a performance da equipe comparando o que foi planejado ao que foi entregue. Através desse gráfico, é possível verificar se a equipe está à frente ou atrás do cronograma para que sejam tomadas as medidas necessárias para adaptação, se necessário.
+
 ## 3.2 Velocity
+
+
 
 ## 3.3 Competência
 
