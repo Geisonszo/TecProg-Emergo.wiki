@@ -55,6 +55,34 @@ TS003 | Eu como desenvolvedor, desejo testar tudo que foi desenvolvido na releas
 
 **3.2 Retrospectiva**
 
+**Bom** | **Ruim** | **Melhorar**
+------------|------------|------------
+<ul><li>A integraç~ao da equipe foi boa, melhorando muito a comunicação interna</li></ul> | <ul><li>Reuniões diárias em horários ruins</li></ul> | <ul><li>Horário das reuniões diárias</li></ul> 
+<ul><li>Equipe com um bom ritmo de trabalho</li></ul> | <ul><li>Falta de conhecimento de Android</li></ul> | <ul><li>Dividir tarefas de forma eficiente</li></ul>
+<ul><li>Independências dos times</li></ul> | <ul><li>Falta de comprometimento de alguns membros</li></ul> | <ul><li>Fechar User Stories com antecedência</li></ul>
+<ul><li>Git ++</li></ul> | <ul><li>Muito trabalho para GPP nas primeiras Sprints para estar pareando junto com MDS</li></ul> | <ul><li>Assiduidade</li></ul>
+<ul><li>Time mais integrado</li></ul> | <ul><li>Horário das reuniões diárias ficou muito tarde</li></ul> | <ul><li>Horário da Daily Scrum</li></ul>
+<ul><li>Agora sabemos o que GPP faz</li></ul> | <ul><li>O meio do semestre prejudicou o ritmo de alguns membros</li></ul> | <ul><li>Horário de desenvolvimento conjunto das equipes de pareamento</li></ul>
+<ul><li>Melhora na comunicação/interação</li></ul> | <ul><li>Pouca frequência de pareamento presencial</li></ul> | <ul><li>Organização no tempo dedicado as matérias</li></ul>
+<ul><li>Introdução a testes</li></ul> | <ul><li>Espaço de tempo curto(Coisa da metodologia)</li></ul> | <ul><li>Comunicação</li></ul>
+<ul><li>Mais comprometimento da equipe</li></ul> | <ul><li>Banco de dados</li></ul> | <ul><li>Trabalho durante a semana</li></ul>
+<ul><li>Commits melhorando</li></ul> | <ul><li>Comunicação péssima</li></ul> | <ul><li>Reunião</li></ul>
+<ul><li>Participação de MDS em reunião</li></ul> | <ul><li>Prazos, mais atenção nos prazos</li></ul> | <ul><li>Organização</li></ul>
+<ul><li>Horário da Daily Scrum</li></ul> | <ul><li>Organização</li></ul> | <ul><li>Estudo da API</li></ul>
+<ul><li>Progresso</li></ul> | <ul><li>Tempo disponível</li></ul> | <ul><li>Melhorar minha comunicação e ser um pouco mais sincero</li></ul>
+<ul><li>Aprendi a mexer no SQLite e aprendi melhor a utilizar as mecânicas do Android Studio</li></ul> | <ul><li>Falta de conhecimento da API</li></ul> | <ul><li>O que ta de ruim</li></ul>
+<ul><li>Melhor contato com Git em geral</li></ul> | <ul><li>Não possui ajuda do meu parceiro na Sprint, quando nos reunimos em um hangout foi mais para resolver problemas de ambiente</li></ul> | <ul></ul>
+<ul></ul> | <ul><li>Presença de alguns membros no Daily Scrum</li></ul> | <ul></ul>
+<ul></ul> | <ul><li>Falta de motivação</li></ul> | <ul></ul>
+<ul></ul> | <ul><li>Procrastinação</li></ul> | <ul></ul>
+
+
+
+
+
+
+
+
 ![](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/Retrospectiva.png)
 
 **3.3 Presenças**
