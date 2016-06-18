@@ -27,7 +27,7 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 
 **US** | **Critérios de Aceitação**
 ------------|------------
-**TS001.** |<ul><li> No mapa devem ser mostrados somente USs da região, excluindo clínicas e outros que não sejam de cunho emergencial.</li><li> A rota deve ser feita para a US mais próxima do usuário, excluindo as demais que se encontram na região. </li><li>O Google Maps deve ser aberto com a rota traçada até a US de destino.
+**TS001** | <ul><li> No mapa devem ser mostrados somente USs da região, excluindo clínicas e outros que não sejam de cunho emergencial.</li><li> A rota deve ser feita para a US mais próxima do usuário, excluindo as demais que se encontram na região. </li><li>O Google Maps deve ser aberto com a rota traçada até a US de destino.
  </li></ul>
 **US007** | <ul><li>No mapa devem ser mostrados somente USs da região, excluindo clínicas e outros que não sejam de cunho emergencial</li><li>A rota deve ser feita para a US mais próxima do usuário, excluindo as demais que se encontram na região.</li><li>O Google Maps deve ser aberto com a rota traçada até a US de destino.</li></ul>
 
