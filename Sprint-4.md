@@ -6,11 +6,11 @@
 
 Papel | Integrante
 ----------|----------
-Scrum Master | Marcos
-Product Owner | Dandara
-Updater | Isaac
-Tracker | Geison
-Commiter | Laura
+Scrum Master | Geison
+Product Owner | Laura
+Updater | Marcos
+Tracker | Dandara
+Commiter | Isaac
 Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</li><li>Gabriel</li><li>Victor</li></ul>
 
 **1.2 Backlog da Sprint**
