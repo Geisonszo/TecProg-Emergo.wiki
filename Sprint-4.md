@@ -18,7 +18,7 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 **Identificador** | **História** | **Pontuação** | **Responsáveis**
 ------------|------------|------------|------------
 **US009** |Eu, como usuário, desejo que meus contatos de emergência sejam notificados via sms caso uma ligação para o SAMU seja realizada para que pessoas próximas a mim saibam quando eu estiver em situação de emergência. | 20  | Gabriel e Naiara
-
+**US010** |Eu, como usuário, desejo que minhas informações salvas apareçam na tela do celular para agilizar um possível atendimento médico. | 8  | Victor e Matheus
 * Pontuação Total da Sprint: ** pontos**
 
 **Critérios de Aceitação das Histórias de Usuário**
