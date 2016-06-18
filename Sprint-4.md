@@ -19,7 +19,7 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 ------------|------------|------------|------------
 **US007** |Eu, como usuário, desejo ter um botão específico para cancelar a ligação de socorro antes desta ser efetuada para evitar ligações desnecessárias para o sistema de socorro móvel. | 05  | André
 
-* Pontuação Total da Sprint: **81 pontos**
+* Pontuação Total da Sprint: ** pontos**
 
 **Critérios de Aceitação das Histórias de Usuário**
 
