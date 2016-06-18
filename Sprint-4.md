@@ -31,8 +31,6 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 
 **2.1 Burndown**
 
-![Burndown]()
-
 **2.2 Velocity**
 
 
