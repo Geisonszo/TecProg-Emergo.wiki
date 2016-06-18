@@ -6,6 +6,7 @@
 Número de Sprints: 5 
 
 Duração das Sprints: **7 dias**
+Exceto a sprint 5 que terá 5 dias, que devido a data de entrega estipulada pela Professora Carla. 
 
 Início e fim das Sprints : **aos Sábados**
 
@@ -16,7 +17,7 @@ Sprint 1 |7| 21/05 | 28/05
 Sprint 2 |7| 29/05 | 04/06
 Sprint 3 |7| 05/06 | 11/06
 Sprint 4 |7| 12/06 | 18/06
-Sprint 5 |7| 19/06 | 25/06
+Sprint 5 |7| 19/06 | 23/06
 
 ## 2. Histórias De Usuários e Histórias Técnicas
 Para a release 2 do projeto EmerGo, foram definidas 10 estórias de usuário e 2 estórias técnicas, totalizando 12 estórias. 
