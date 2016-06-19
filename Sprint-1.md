@@ -35,7 +35,7 @@ TS003 | Eu como desenvolvedor, desejo testar tudo que foi desenvolvido na releas
 
 **2.1 Burndown**
 
-![](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/BDS1.PNG)
+![](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/S01.PNG)
 
 **2.2 Velocity**
 
