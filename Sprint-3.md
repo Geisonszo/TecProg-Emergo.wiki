@@ -22,7 +22,7 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 **US004** | Eu como usuário desejo pesquisar uma US específica para visualizar suas informações | 05  | André
 **US008** | Eu, como usuário, desejo manter 3 contatos de emergência para que meus contatos sejam notificados em casos de emergência. | 13  | Naiara e Victor
 
-
+* Pontuação Total da Sprint: **78 pontos**
 
 **Critérios de Aceitação das Histórias de Usuário**
 
