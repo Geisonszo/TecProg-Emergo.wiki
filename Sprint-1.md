@@ -19,9 +19,11 @@ Identificador | História | Pontuação | Responsáveis
 ------------|------------|------------|------------
 US001 | Eu, como usuário, desejo visualizar uma rota para a US mais próxima, para chegar mais rápido a um hospital em caso de emergência | 40 | Leonardo e André, Gabriel e Marcos  
 US002 | Eu como usuário desejo manter meu cadastro (ficha médica) para que meus dados estejam sempre atualizados | 13 | Victor e Laura
-TS003 | Eu como desenvolvedor, desejo testar tudo que foi desenvolvido na release 1 para garantir a qualidade final do produto.  | 13 | Naiara e Matheus
+TS003 | Eu como desenvolvedor desejo testar a funcionalidade “Mostrar Us’s no mapa”, desenvolvida na primeira release, para garantir que a mesma esteja funcionando corretamente e assim ter um produto final de qualidade. | 8 | Naiara e Matheus
+TS004 | Eu como desenvolvedor desejo testar a funcionalidade “Exibir Listas de US's”, desenvolvida na primeira release, para garantir que a mesma esteja funcionando corretamente e assim ter um produto final de qualidade.| 8 | Naiara e Matheus
 
-* Pontuação Total da Sprint: **66 pontos**
+
+* Pontuação Total da Sprint: **69 pontos**
 
 **Critérios de Aceitação das Histórias de Usuário**
 
@@ -29,7 +31,8 @@ TS003 | Eu como desenvolvedor, desejo testar tudo que foi desenvolvido na releas
 ------------|------------
 **US001** | <ul><li>No mapa devem ser mostrados somente USs da região, excluindo clínicas e outros que não sejam de cunho emergencial</li><li>A rota deve ser feita para a US mais próxima do usuário, excluindo as demais que se encontram na região.</li><li>O Google Maps deve ser aberto com a rota traçada até a US de destino.</li></ul>
 **US002.** |<ul><li>Para cadastrar as informações deve ser exibido um formulário  com os campos necessários.</li><li>Após preencher os campos e clicar no botão de salvar, os dados devem ser validados.</li><li>Caso algum campo tenha entrada inválida, os campos em questão devem ser destacados. Caso contrário, os dados serão salvos no banco de dados e uma mensagem de sucesso deve ser emitida ao usuário.</li><li>Para editar as informações, o usuário deve  clicar na opção de editar sua ficha médica e os campos do formulário devem ser exibidos.</li><li>Após editar os campos e clicar no botão de salvar, os dados devem ser validados.</li><li>Caso algum campo tenha entrada inválida, os campos em questão devem ser destacados. Caso contrário, os dados serão salvos no banco de dados e uma mensagem de sucesso deve ser emitida ao usuário.</li><li>Para excluir a ficha médica, o usuário deve clicar na opção de Excluir Ficha Médica.</li><li>O usuário será perguntando se realmente deseja excluir a ficha e confirma mais uma vez</li><li>A ficha médica é excluída do sistema e uma mensagem é emitida ao usuário.</li></ul>
-**TS001.** |<ul><li> Devem ser criados testes unitários para todas as classes implementadas na release 1.</li><li> A cobertura de testes deve ser de no mínimo 90%. </li><li>Devem ser feitos também os testes de integração e aceitação. </li></ul>
+**TS003.** |<ul><li> Devem ser criados testes unitários para todas as classes implementadas para criação dessa funcionalidade.</li><li> A cobertura de testes deve ser de no mínimo 90%. </li><li>Devem ser feitos também os testes de de aceitação automatizados. </li></ul>
+**TS004.** |<ul><li> Devem ser criados testes unitários para todas as classes implementadas para criação dessa funcionalidade.</li><li> A cobertura de testes deve ser de no mínimo 90%. </li><li>Devem ser feitos também os testes de de aceitação automatizados. </li></ul>
 
 ### 2. Resultados
 
