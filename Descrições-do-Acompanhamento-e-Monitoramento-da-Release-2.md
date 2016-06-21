@@ -101,6 +101,20 @@ O ferramenta Mezuro, após coletar fornece os seguintes indicadores:
 
 # 2. Custos
 
+Scrum é uma metodologia ágil para gestão e planejamento de projetos de software. Entretanto, não é definido em Scrum uma maneira de gerenciar e controlar os custos do projeto. Sendo assim, o grupo utilizou o EVM(Earned Value Management) adaptado para a metodologia Ágil chamado de AgileEVM (Agile Earned Value Management) descrito no artigo "AgileEVM – Earned Value Management in Scrum Projects" criado pelos autores Tamara Sulaiman, Brent Barton e Thomas Blackburn, para controle e monitoramento dos custos da Release 2 do projeto EmerGo. 
+
+Abaixo estão os significados de cada Sigla e a forma de Cálculo de cada indicador. Essas tabelas foram retiradas do artigo citado anteriormente: 
+
+![Siglas_EVM](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/SiglasEVM.png)
+
+
+
+**Controle:** A análise será realizada toda semana ao fim da sprint. Se identificado que algum dos índices estão fora do esperado, como o CPI ou SPI, o grupo de gestão deverá tomar as seguintes atitudes: 
+
+- Identificar onde está o problema e porque o time não alcançou o resultado esperado.
+- Convocar o time para uma rápida reunião extra e expor a situação.   
+- Traçar junto ao time de desenvolvimento uma estratégia para contorno do problema na próxima sprint. 
+
 # 3. Quadros
 
 ## 3.1 Burndown
