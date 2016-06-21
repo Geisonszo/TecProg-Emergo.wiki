@@ -30,13 +30,13 @@ Sendo assim, a equipe do EmerGO definiu 5 métricas para monitorar o desenvolvim
 
 O ferramenta Mezuro, após coletar fornece os seguintes indicadores: 
 
-> **Excelente (Excellent)**;
+> **Excelente (Excellent)** = [0 , 1];
 
-> **Bom (Good)**;
+> **Bom (Good)** = [1 , 2];
 
-> **Regular (Regular)**;
+> **Regular (Regular)** = [2 , 3];
 
-> **Preocupante (Worrying)** .
+> **Preocupante (Worrying)** = [ maior que 3] .
 
 
 **Estratégia de Controle e Solução:** Para que o código passe pelos padrões de qualidade estabelecidos para o projeto, todas as métricas acima listadas devem receber as classificações “Excelente” ou “Bom”. Caso o código não corresponda à essas notas, o grupo de desenvolvimento deverá refatorá-lo para aumentar sua classificação.
@@ -45,36 +45,36 @@ O ferramenta Mezuro, após coletar fornece os seguintes indicadores:
 
  **Descrição** | **Forma de Medição**
 ------------|-----------|------------
- Representa o número médio de linhas dos métodos no código. Um alto número de linhas em métodos significa que os métodos não estão coesos e podem estar realizando várias atividades.  | Mezuro
+ Representa o número médio de linhas dos métodos no código. Um alto número de linhas em métodos significa que os métodos não estão coesos e podem estar realizando várias atividades.| Mezuro
 
 O ferramenta Mezuro, após coletar fornece os seguintes indicadores: 
 
-> **Excelente (Excellent)**;
+> **Excelente (Excellent)** = [0 , 8];
 
-> **Bom (Good)**;
+> **Bom (Good)** = [8 , 19];
 
-> **Regular (Regular)**;
+> **Regular (Regular)** = [19 , 37];
 
-> **Preocupante (Worrying)** .
+> **Preocupante (Worrying)** = [ maior que 37].
 
 
-**Estratégia de Controle e Solução:** Para que o código passe pelos padrões de qualidade estabelecidos para o projeto, todas as métricas acima listadas devem receber as classificações “Excelente” ou “Bom”. Caso o código não corresponda à essas notas, o grupo de desenvolvimento deverá refatorá-lo para aumentar sua classificação.
+**Estratégia de Controle e Solução:** Para que o código passe pelos padrões de qualidade estabelecidos para o projeto, todas as métricas acima listadas devem receber as classificações “Excelente” ou “Bom”. Caso o código não corresponda à essas notas, o grupo de desenvolvimento deverá refatorá-lo para aumentar sua classificação. Os desenvolvedores deverão quebrar os métodos, tornando-os menores e mais simples. 
 
 ## 1.4 Número médio de parâmetros por método
 
  **Descrição** | **Forma de Medição**
 ------------|-----------|------------
- Representa o número médio de parâmetros dos métodos no código. Um alto número de parâmetros em métodos significa que os métodos não estão coesos e podem estar realizando várias atividades. | Mezuro
+ Representa o número médio de parâmetros dos métodos no código. Um alto número de parâmetros em métodos sugere a criação de uma classe contendo esses dados, e transferência dos métodos para essa classe.| Mezuro
 
 O ferramenta Mezuro, após coletar fornece os seguintes indicadores: 
 
-> **Excelente (Excellent)**;
+> **Excelente (Excellent)** = [0 , 2];
 
-> **Bom (Good)**;
+> **Bom (Good)** = [2 , 3];
 
-> **Regular (Regular)**;
+> **Regular (Regular)** = [3 , 5];
 
-> **Preocupante (Worrying)** .
+> **Preocupante (Worrying)** = [ Maior que 5].
 
 
 **Estratégia de Controle e Solução:** Para que o código passe pelos padrões de qualidade estabelecidos para o projeto, todas as métricas acima listadas devem receber as classificações “Excelente” ou “Bom”. Caso o código não corresponda à essas notas, o grupo de desenvolvimento deverá refatorá-lo para aumentar sua classificação.
@@ -83,17 +83,17 @@ O ferramenta Mezuro, após coletar fornece os seguintes indicadores:
 
  **Descrição** | **Forma de Medição**
 ------------|-----------|------------
-Representa o número médio de métodos por classe. Um alto número de métodos em uma classe significa que essa classe está com muita responsabilidade e coesão do código ruim. | Mezuro
+Representa o número médio de métodos por classe. Um alto número de métodos em uma classe significa que essa classe está com muita responsabilidade, logo o princípio de responsabilidade única foi violado. | Mezuro
 
 O ferramenta Mezuro, após coletar fornece os seguintes indicadores: 
 
-> **Excelente (Excellent)**;
+> **Excelente (Excellent)** = [0 , 10];
 
-> **Bom (Good)**;
+> **Bom (Good)** = [10 , 17];
 
-> **Regular (Regular)**;
+> **Regular (Regular)** = [17 , 27] ;
 
-> **Preocupante (Worrying)** .
+> **Preocupante (Worrying)** = [ maior que 27].
 
 
 **Estratégia de Controle e Solução:** Para que o código passe pelos padrões de qualidade estabelecidos para o projeto, todas as métricas acima listadas devem receber as classificações “Excelente” ou “Bom”. Caso o código não corresponda à essas notas, o grupo de desenvolvimento deverá refatorá-lo para aumentar sua classificação.
