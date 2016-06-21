@@ -6,7 +6,8 @@
 Número de Sprints: 5 
 
 Duração das Sprints: **7 dias**
-Exceto a sprint 5 que terá 5 dias, que devido a data de entrega estipulada pela Professora Carla. 
+
+Exceto a sprint 5 que terá 5 dias, devido a data de entrega estipulada pela Professora Carla. 
 
 Início e fim das Sprints : **aos Sábados**
 
@@ -20,7 +21,7 @@ Sprint 4 |7| 12/06 | 18/06
 Sprint 5 |7| 19/06 | 23/06
 
 ## 2. Histórias De Usuários e Histórias Técnicas
-Para a release 2 do projeto EmerGo, foram definidas 10 estórias de usuário e 2 estórias técnicas, totalizando 12 estórias. 
+Para a release 2 do projeto EmerGo, foram definidas 10 estórias de usuário e 5 estórias técnicas, totalizando 15 estórias. 
 
 As estórias e pontuações podem ser vistas com mais detalhes no [Backlog do Produto](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Backlog-do-Produto)
 
