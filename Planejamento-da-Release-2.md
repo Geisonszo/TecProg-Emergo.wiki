@@ -13,7 +13,7 @@ Início e fim das Sprints : **aos Sábados**
 
 Nome | Duração |Início |Fim | 
 ------------ | ------------- | ------------ | ------------- 
-Relase 2 |45 dias| 15/05 | 28/06 
+Relase 2 |40 dias| 15/05 | 23/06 
 Sprint 1 |7| 21/05 | 28/05 
 Sprint 2 |7| 29/05 | 04/06
 Sprint 3 |7| 05/06 | 11/06
