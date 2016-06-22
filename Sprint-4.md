@@ -56,7 +56,17 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 
 **Bom** | **Ruim** | **Melhorar**
 ------------|------------|------------
-<ul><li>Todos entregaram as histórias novamente</li> <li>Desenvolveram mais rápido as histórias</li></ul> | <ul><li>Computadores ruins de alguns integrantes</li> <li>Merge muito complicado e demorado</li> <li>Confusão sobre os tipos de testes</li></ul> | <ul><li>Comunicação</li> <li>Testes</li> <li>Unisão do time</li></ul>
+<ul><li>Todos entregaram as histórias novamente</li> <li>Desenvolveram mais rápido as histórias</li></ul> | <ul><li>Computadores ruins de alguns integrantes</li> <li>Merge muito complicado e demorado</li> <li>Confusão sobre os tipos de testes</li></ul> | <ul><li>Comunicação</li> <li>Testes</li> <li>União do time</li></ul>
+<ul><li>Histórias entregues</li> <li>União para finalização das tarefas</li></ul> | <ul><li>Falta de integrantes</li></ul> | <ul><li>Finalização dos testes</li></ul>
+<ul><li>As histórias estão sendo terminadas</li></ul> | <ul><li>O time de desenvolvedores espera até sábado para terminar as histórias</li></ul> | <ul><li>Comuniação</li></ul>
+<ul><li>Mais histórias termimadas</li> <li>Desenvolvimento maior em relação as anteriores</li> <li>O grupo produziu mais no final</li></ul> | <ul><li>Falta de tempo para pareamento, organização e conhecimento de testes</li></ul> | <ul><li>Organização</li> <li>Elaboração das histórias</li> <li>Agilidade do merge e deixar MDS fazer por conhecerem o codigo</li></ul>
+<ul><li>Terminamos todas as histórias</li></ul> | <ul><li>A nossa reunião do sábado está muito grande</li></ul> | <ul><li>Distribuir melhor o trabalho ao longo da semana</li></ul>
+<ul><li>User stories finalizadas</li></ul> | <ul><li>Demora de fazer o merge das branches dificultando colheita de métricas</li></ul> | <ul><li>Comunicação do grupo</li></ul>
+<ul><li>User stories finalizadas</li></ul> | <ul><li>Demora de fazer o merge das branches dificultando colheita de métricas</li></ul> | <ul><li>Comunicação do grupo</li></ul>
+<ul><li>Comunicação um pouco melhor</li> <li>Desenvolvimento melhor por parte do grupo</li></ul> | <ul><li>O Completo desinteresse por parte de um membro da equipe</li></ul> | <ul><li>Testes</li></ul>
+<ul><li>Mais histórias prontas</li> <li>Cobertura de testes boa, porém, ainda não está excelente</li></ul> | <ul><li>Deixar as coisas para a última hora</li> <li>A participação de um membro de MDS deixou a desejar</li></ul> | <ul><li></li></ul>
+<ul><li>Produtividade maior por parte dos membros</li></ul> | <ul><li>Mudanças de ultima hora</li> <li>Trabalho não caracterizado como história(refatorar código, por exemplo)</li> <li>Membro não confiável</li> <li>Merge</li></ul> | <ul><li>Atenção de MDS ao que GPP está pedindo</li> <li>Atenção de GPP ao que MDS está desenvolvendo</li> <li>Comunicação e presença nos daily meetings</li></ul>
+
 
 
 **3.3 Presenças**
