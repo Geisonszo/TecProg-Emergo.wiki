@@ -25,7 +25,8 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 
 **US** | **Critérios de Aceitação**
 ------------|------------
-
+**US005** | <ul><li>Deverá ter um botão de pânico, um widget, disponível na tela inicial e na tela de bloqueio;</li><li>Quando o usuário pressionar o botão do pânico o aplicativo deve ser aberto sem a necessidade de inserir a senha;</li><li>O usuário deverá ser direcionado para tela de _"countdown"_ de ligação para o SAMU, a ligação deve ser realizada após 3 segundos no modo de emergência;</li><li>Ao mesmo tempo em que a ligação é realizada, o aplicativo deve também traçar uma rota para a US mais próxima.
+</li></ul>**US007** | <ul><li>Deverá ter um botão disponível para cancelar a ligação ;</li><li>O usuário poderá cancelar a ligação em até 3 segundos antes dela ser iniciada;</li><li>Um _“countdown”_ de 3 segundos na tela deverá informar o tempo que o usuário tem para cancelar o início da ligação.</li></ul>
 
 ### 2. Resultados
 
