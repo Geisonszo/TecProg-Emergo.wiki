@@ -20,9 +20,10 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 **US007** |Eu como usuário desejo visualizar a rota para uma US específica, a partir das suas informações para conseguir chegar nela. | 8  | Leonardo e Laura
 **US009** |Eu, como usuário, desejo que meus contatos de emergência sejam notificados via sms caso uma ligação para o SAMU seja realizada para que pessoas próximas a mim saibam quando eu estiver em situação de emergência. | 20  | Gabriel e Naiara
 **US010** |Eu, como usuário, desejo que minhas informações salvas apareçam na tela do celular para agilizar um possível atendimento médico. | 8  | Victor e Matheus
-**TS001** |Eu como desenvolvedor, desejo testar tudo que foi desenvolvido na release 1 para garantir a qualidade final do produto. | 13 | André
+**TS003** |Eu como desenvolvedor desejo testar a funcionalidade “Mostrar Us’s no mapa”, desenvolvida na primeira release, para garantir que a mesma esteja funcionando corretamente e assim ter um produto final de qualidade. | 8 | André
+**TS004** |Eu como desenvolvedor desejo testar a funcionalidade “Exibir Listas de US's”, desenvolvida na primeira release, para garantir que a mesma esteja funcionando corretamente e assim ter um produto final de qualidade. | 8 | André
 
-* Pontuação Total da Sprint: **49 pontos**
+* Pontuação Total da Sprint: **52 pontos**
 
 **Critérios de Aceitação das Histórias de Usuário**
 
@@ -31,7 +32,8 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 **US007** | <ul><li> Esse botão deve ser visível, de preferência na cor vermelha.</li><li> Ao ser clicado deve parar a contagem regressiva, entretanto deve continuar dentro da tela de emergência exibindo a rota para a US mais próxima.</li></ul>
 **US009** | <ul><li> Os contatos cadastrados devem receber uma sms padrão. </li><li> Caso o usuário não tenha os 3 contatos, só os cadastrados devem receber a sms.</li><li> Caso nenhum contato esteja cadastrado, essa funcionalidade não deve ser chamada.</li></ul>
 **US010** | <ul><li> Deve existir um botão para acessar as informações do usuário no mapa após selecionar o botão “go” como mostra o protótipo.</li><li> Quando o botão for apertado as informações devem aparecer por cima do mapa, se o usuário apertar de novo o botão as informações são minimizadas e o mapa fica visível novamente.
-</li></ul>**TS001** | <ul><li> Devem ser criados testes unitários para todas as classes implementadas na release 1.</li><li> A cobertura de testes deve ser de no mínimo 90%. </li><li>Devem ser feitos também os testes de integração e aceitação. </li></ul>
+**TS003.** |<ul><li> Devem ser criados testes unitários para todas as classes implementadas para criação dessa funcionalidade.</li><li> A cobertura de testes deve ser de no mínimo 90%. </li><li>Devem ser feitos também os testes de de aceitação automatizados. </li></ul>
+**TS004.** |<ul><li> Devem ser criados testes unitários para todas as classes implementadas para criação dessa funcionalidade.</li><li> A cobertura de testes deve ser de no mínimo 90%. </li><li>Devem ser feitos também os testes de de aceitação automatizados. </li></ul>
 
 ### 2. Resultados
 
