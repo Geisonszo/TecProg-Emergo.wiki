@@ -56,7 +56,7 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 
 **Bom** | **Ruim** | **Melhorar**
 ------------|------------|------------
-
+<ul><li>Todos entregaram as histórias novamente</li> <li>Desenvolveram mais rápido as histórias</li></ul> | <ul><li>Computadores ruins de alguns integrantes</li> <li>Merge muito complicado e demorado</li> <li>Confusão sobre os tipos de testes</li></ul> | <ul><li>Comunicação</li> <li>Testes</li> <li>Unisão do time</li></ul>
 
 
 **3.3 Presenças**
