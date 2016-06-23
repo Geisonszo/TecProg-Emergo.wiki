@@ -22,4 +22,4 @@ alt="Logo" width="200" border="10" />
 
 [Relatório de Fechamento do Projeto](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Relat%C3%B3rio-de-Fechamento-do-Projeto)
 
-[PostMortem]
+[PostMortem](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/PostMortem)
