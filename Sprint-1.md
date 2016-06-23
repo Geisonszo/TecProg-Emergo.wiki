@@ -40,11 +40,12 @@ TS004 | Eu como desenvolvedor desejo testar a funcionalidade “Exibir Listas de
 
 ![Acompanhamento S01](https://raw.githubusercontent.com/fga-gpp-mds/2016.1-Emergo/a8f81a60b97a9a446a6e9e70107e8c4cf898b4e7/EmerGo/imagens/A-S01.PNG)
 
-\* Para maiores informações, clique na imagem.
 
 **2.1 Burndown**
 
 <a href="https://docs.google.com/spreadsheets/d/1N5r7tyeCPgOZCIBjbfQtPS2ubxr1cSLS6robmHFninM/edit?usp=sharing" > <img src="https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/S01.PNG"> </a>
+
+\* Para maiores informações, clique na imagem.
 
 **2.2 Velocity**
 
