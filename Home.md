@@ -9,29 +9,51 @@
 
 Release 2
 
-* Planejamento da Release
-   > * [Backlog do Produto](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Backlog-do-Produto)
-   > * [Descrição do Acompanhamento e Monitoramento da Release 2](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Descri%C3%A7%C3%B5es-do-Acompanhamento-e-Monitoramento-da-Release-2)
-   > * [Planejamento da Release e Papéis](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Planejamento-da-Release-2)
+<html>
+    <body > 
+        <table border=0 > 
+            <tr> 
+                <td rowspan = 3> Planejamento da Release </td> 
+                <td > [Backlog do Produto](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Backlog-do-Produto) </td>
+            </tr> 
+            <tr> 
+                <td> [Descrição do Acompanhamento e Monitoramento da Release 2](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Descri%C3%A7%C3%B5es-do-Acompanhamento-e-Monitoramento-da-Release-2) </td>
+            </tr>
+            <tr> 
+                <td> [Planejamento da Release e Papéis](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Planejamento-da-Release-2) </td>
+            </tr>
+            <tr>
+                <td rowspan = 5> Sprints </td>
+                <td> [01 - 21/05 - 28/05](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Sprint-1) </td>
+            </tr>
+            <tr>
+                <td> [02 - 29/05 - 04/06](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Sprint-2)</td>
+            </tr>
+            <tr>
+                <td> [03 - 05/06 - 11/06](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Sprint-3)</td>
+            </tr>
+            <tr>
+                <td> [04 - 12/06 - 18/06](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Sprint-4)</td>
+            </tr>
+            <tr>
+                <td> [05 - 19/06 - 25/06](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Sprint-5)</td>
+            </tr>
+            <tr>
+                <td>Encerramento Release 2 </td>
+                <td>[Postmortem](http://lappis.unb.br/redmine/projects/grupo-3-emergo/wiki/Postmortem) </td>
+            </tr>
+            <tr>
+                <td>Apresentação Release 2 </td>
+                <td> </td>
+            </tr>
+            <tr>
+                <td>Relatório de Fechamento do Projeto </td>
+                <td> </td>
+            </tr>
+        </table> 
+    </body> 
+</html>
 
-* Sprints
-   > * [Sprint 1 - 21/05 - 28/05](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Sprint-1)
-   > * [Sprint 2 - 29/05 - 04/06](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Sprint-2)
-   > * [Sprint 3 - 05/06 - 11/06](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Sprint-3)
-   > * [Sprint 4 - 12/06 - 18/06](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Sprint-4)
-   > * [Sprint 5 - 19/06 - 25/06](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Sprint-5)
-
-|/4. teste | 1|
-|2|
-|3|
-|4|
-
-* Encerramento Release 2
-   > * [Postmortem](http://lappis.unb.br/redmine/projects/grupo-3-emergo/wiki/Postmortem)
-
-* Apresentação Release 2
-
-* Relatório de Fechamento do Projeto
 
 ### Aplicação
 A aplicação, quando finalizada, será disponibilizada na Google Play Store com link neste espaço.
