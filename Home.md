@@ -32,3 +32,8 @@ Release 2
 A aplicação, quando finalizada, será disponibilizada na Google Play Store com link neste espaço.
 
 
+
+- [x] @mentions, #refs, [links](), **formatting**, and <del>tags</del> supported
+- [x] list syntax required (any unordered or ordered list supported)
+- [x] this is a complete item
+- [ ] this is an incomplete item
