@@ -72,3 +72,5 @@ TS005 |Eu como desenvolvedor desejo testar a funcionalidade “Exibir informaç�
 
 ### 5. Considerações e Resultados da Sprint 5
 
+Nesta Sprint o time alocou duas historias de usuário e duas histórias técnicas que totalizaram 69 pontos. O critério de escolha das estórias foi definido de acordo com as prioridades definidas pelo PO desta sprint.
+
