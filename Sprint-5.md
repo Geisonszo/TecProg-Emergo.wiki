@@ -41,7 +41,10 @@ TS005 |Eu como desenvolvedor desejo testar a funcionalidade “Exibir informaç�
 ![Acompanhamento S05](https://raw.githubusercontent.com/fga-gpp-mds/2016.1-Emergo/a8f81a60b97a9a446a6e9e70107e8c4cf898b4e7/EmerGo/imagens/A-S05.PNG)
 
 **2.1 Burndown**
-![Burndown S05](https://raw.githubusercontent.com/fga-gpp-mds/2016.1-Emergo/a8f81a60b97a9a446a6e9e70107e8c4cf898b4e7/EmerGo/imagens/S05.PNG)
+
+<a href="https://docs.google.com/spreadsheets/d/1N5r7tyeCPgOZCIBjbfQtPS2ubxr1cSLS6robmHFninM/edit#gid=2022900398"><img src="https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/S05.PNG"></a>
+
+\* Para maiores informações, clique na imagem.
 
 **2.2 Velocity**
 
