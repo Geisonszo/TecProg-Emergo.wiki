@@ -19,10 +19,10 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 ------------|------------|------------|------------
 US007 | Eu, como usuário, desejo ter um botão específico para cancelar a ligação de socorro antes desta ser efetuada para evitar ligações desnecessárias para o sistema de socorro móvel; | 08 | Leonardo e Nayara
 US005 |Eu como usuário desejo ter um botão de pânico que eu consiga acessar sem precisar inserir a minha senha para realizar em um clique as funções de ligar para o SAMU e traçar rota para o hospital mais próximo.  | 40 | Gabriel
-TS002 |Eu como desenvolvedor desejo Melhorar o Design do Aplicativo.  | 15 | Matheus e Laura
+TS002 |Eu como desenvolvedor desejo Melhorar o Design do Aplicativo.  | 13 | Matheus e Laura
 TS005 |Eu como desenvolvedor desejo testar a funcionalidade “Exibir informações de uma US”, desenvolvida na primeira release, para garantir que a mesma esteja funcionando corretamente e assim ter um produto final de qualidade.  | 08 | Victor e André
 
-* Pontuação Planejada para a Sprint: **71 pontos**
+* Pontuação Planejada para a Sprint: **69 pontos**
 * Débito da Sprint anterior para essa sprint: **0 pontos**
 
 **Critérios de Aceitação das Histórias de Usuário**
