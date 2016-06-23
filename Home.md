@@ -72,6 +72,6 @@ _(Clique na imagem para ser redirecionado)_
 
 * [Relatório](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Relat%C3%B3rio-de-Fechamento-do-Projeto)
 
-### Aplicação
+### Aplicação Disponível para uso: 
 A aplicação está disponibilizada na Google Play Store no link: https://play.google.com/store/apps/details?id=unlv.erc.emergo
 
