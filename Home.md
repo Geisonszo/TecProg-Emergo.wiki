@@ -50,7 +50,7 @@ alt="Equipe" width="450" border="10" /></a>
                 <td> [04 - 12/06 - 18/06](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Sprint-4)</td>
             </tr>
             <tr>
-                <td> [05 - 19/06 - 25/06](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Sprint-5)</td>
+                <td> [05 - 19/06 - 23/06](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Sprint-5)</td>
             </tr>
         </table> 
     </body> 
@@ -62,9 +62,12 @@ alt="Equipe" width="450" border="10" /></a>
 
 <img src="https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/apresentacao.PNG?raw=true" alt="Apresentação" width="230" border="10" /> 
 
-<a href="https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Relat%C3%B3rio-de-Fechamento-do-Projeto" target="_blank"><img src="https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/relatorio.PNG?raw=true" alt="Relatorio de Fechamento" width="230" border="10" /> 
+* [Apresentação](https://drive.google.com/drive/u/0/folders/0B3PVP4l1a1k8QXo4aXVnc0RFeVE)
+
 
 ![Relatório de Fechamento do Projeto](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/relatorio.PNG?raw=true)
+
+* [Relatório](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Relat%C3%B3rio-de-Fechamento-do-Projeto)
 
 ### Aplicação
 A aplicação, quando finalizada, será disponibilizada na Google Play Store com link neste espaço.
