@@ -5,6 +5,7 @@
 
 <a href="https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Membros-da-Equipe" target="_blank"><img src="https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/membros.PNG?raw=true" 
 alt="Equipe" width="450" border="10" /></a>
+
 _(Clique na imagem para ser redirecionado)_
 
 --------
