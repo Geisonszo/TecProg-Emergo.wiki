@@ -49,6 +49,8 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 
 <a href="https://docs.google.com/spreadsheets/d/1N5r7tyeCPgOZCIBjbfQtPS2ubxr1cSLS6robmHFninM/edit#gid=1259720967"><img src="https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/S03.PNG"></a>
 
+\* Para maiores informações, clique na imagem.
+
 **2.2 Velocity**
 
 ![V3](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/V3.png)
