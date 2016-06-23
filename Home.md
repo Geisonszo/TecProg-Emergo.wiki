@@ -13,7 +13,7 @@ Release 2
     <body > 
         <table border=0 > 
             <tr> 
-                <td rowspan = 3> Planejamento da Release </td> 
+                <td rowspan = 3> ![Planejamento da Release](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/planejamento.PNG?raw=true) </td> 
                 <td > [Backlog do Produto](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Backlog-do-Produto) </td>
             </tr> 
             <tr> 
@@ -23,7 +23,7 @@ Release 2
                 <td> [Planejamento da Release e Papéis](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Planejamento-da-Release-2) </td>
             </tr>
             <tr>
-                <td rowspan = 5> Sprints </td>
+                <td rowspan = 5> ![Sprints](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/sprints.PNG?raw=true) </td>
                 <td> [01 - 21/05 - 28/05](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Sprint-1) </td>
             </tr>
             <tr>
@@ -39,15 +39,15 @@ Release 2
                 <td> [05 - 19/06 - 25/06](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Sprint-5)</td>
             </tr>
             <tr>
-                <td>Encerramento Release 2 </td>
+                <td>![Encerramento Release 2](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/encerramento.PNG?raw=true) </td>
                 <td>[Postmortem](http://lappis.unb.br/redmine/projects/grupo-3-emergo/wiki/Postmortem) </td>
             </tr>
             <tr>
-                <td>Apresentação Release 2 </td>
+                <td>![Apresentação Release 2](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/apresentacao.PNG?raw=true) </td>
                 <td> </td>
             </tr>
             <tr>
-                <td>Relatório de Fechamento do Projeto </td>
+                <td>![Relatório de Fechamento do Projeto](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/relatorio.PNG?raw=true) </td>
                 <td> </td>
             </tr>
         </table> 
