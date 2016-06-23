@@ -81,6 +81,8 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 
 ### 4. Qualidade do Produto
 
+![](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/cobertura_sprint_4.png)
+
 ### 5. Considerações e Resultados da Sprint4
 
 Para a quarta sprint, o time alocou para o desenvolvimento as estórias de usuário US007, US009 e US010, e as estorias técnicas T003 e T004 totalizando 52 pontos. O critério de escolhas das estórias foi definido pelo PO da sprint.
