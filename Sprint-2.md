@@ -23,7 +23,10 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 **US006** | Eu como usuário desejo visualizar a rota para uma US específica, a partir das suas informações para conseguir chegar nela | 08 | Marcos e Naiara
 **TS001** | Eu como desenvolvedor desejo refatorar o Banco de Dados para que o mesmo pare de salvar dados duplicados. | 08 | Victor e Dandara
 
-* Pontuação Total da Sprint: **81 pontos**
+
+* Pontuação Planejada para a Sprint: **41 pontos**
+* Débito da Sprint anterior para essa sprint: ** 40 pontos**
+* Arquivadas: ** 16 pontos**
 
 **Critérios de Aceitação das Histórias de Usuário**
 
@@ -81,7 +84,7 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 
 ### 5. Considerações e Resultados da Sprint 2
 
-Para a segunda sprint, o time alocou para o desenvolvimento a estória de usuário US001 que ficou de pendência da sprint 1, com o acréscimo de mais 3 estórias de usuários e 1 estória técnica, totalizando 81 pontos. O critério de escolhas das estórias foi definido pelo PO da sprint.
+Para a segunda sprint, o time alocou para o desenvolvimento a estória de usuário US001 que ficou de pendência da sprint 1, com o acréscimo de mais 3 estórias de usuários e 1 estória técnica, totalizando 81 pontos. O critério de escolha das estórias foi definido de acordo com as prioridades definidas pelo PO da sprint.
 
 Analisando o gráfico de burndown, observa-se que desde o início da sprint o burndown realizado se difere bastante do planejado, e ao término da sprint somente 1 estória de 8 pontos foi entregue no segundo dia da sprint. Apesar de todo o esforço e trabalho realizado nas outras estórias, as mesmas não poderiam ser consideradas prontas pois não estavam testadas e/ou de acordo com os critérios de aceitação estabelecidos pelo PO. Sendo assim, tais estórias ficam como débitos para as próximas sprints.
 
