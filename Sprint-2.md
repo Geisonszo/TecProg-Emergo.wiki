@@ -84,6 +84,8 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 
 ### 4. Qualidade do Produto
 
+![](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/development/EmerGo/imagens/Sprint01.png)
+
 ![](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/cobertura_sprint2.png)
 
 ### 5. Considerações e Resultados da Sprint 2
