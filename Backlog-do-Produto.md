@@ -20,7 +20,7 @@
 **US** | **História de Usuário** | **Pontuação**
 ------------|-----------|------------
 **TS001** | Eu como desenvolvedor desejo refatorar o Banco de Dados para que o mesmo pare de salvar dados duplicados.| 08
-**TS002** | Eu como desenvolvedor desejo Melhorar o Design do Aplicativo para que o mesmo se torne mais atrativo para o usário. | 15
+**TS002** | Eu como desenvolvedor desejo Melhorar o Design do Aplicativo para que o mesmo se torne mais atrativo para o usário. | 13
 **TS003** | Eu como desenvolvedor desejo testar a funcionalidade  “Mostrar Us’s no mapa”, desenvolvida na primeira release, para garantir que a mesma esteja funcionando corretamente e assim ter um produto final de qualidade.| 08
 **TS004** | Eu como desenvolvedor desejo testar a funcionalidade  “Exibir Listas de US's”, desenvolvida na primeira release, para garantir que a mesma esteja funcionando corretamente e assim ter um produto final de qualidade.| 08
 **TS005** | Eu como desenvolvedor desejo testar a funcionalidade  “Exibir informações de uma US”, desenvolvida na primeira release, para garantir que a mesma esteja funcionando corretamente e assim ter um produto final de qualidade.| 08
