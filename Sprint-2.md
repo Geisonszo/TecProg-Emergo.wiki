@@ -94,5 +94,5 @@ Analisando o gráfico de burndown, observa-se que desde o início da sprint o bu
 
 Em relação ao velocity, a sprint 2 teve um velocity abaixo do que foi feito na sprint 1. Isso se deve ao fato de que apenas 1 estória de 8 pontos foi entregue, logo o velocity da equipe foi de 10.5 pontos
 
-Como 4 estórias não foram entregues, a equipe agregou apenas R$1.230,63 dos R$5.203,52 planejados. Os índices CPI e SPI tiveram queda em relação a sprint 1 sendo os dois de 0.24, ou seja, mostrando que o projeto não está dentro dos prazos e custos planejados.
+Como 4 estórias não foram entregues, a equipe agregou apenas R$1.241,03 dos R$5.203,52 planejados. Os índices CPI e SPI tiveram queda em relação a sprint 1 sendo os dois de 0.24, ou seja, mostrando que o projeto não está dentro dos prazos e custos planejados.
 
