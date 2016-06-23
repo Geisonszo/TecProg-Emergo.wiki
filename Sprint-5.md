@@ -17,6 +17,10 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 
 **Identificador** | **História** | **Pontuação** | **Responsáveis**
 ------------|------------|------------|------------
+US007 | Eu, como usuário, desejo ter um botão específico para cancelar a ligação de socorro antes desta ser efetuada para evitar ligações desnecessárias para o sistema de socorro móvel; | 08 | Leonardo e Nayara
+US005 |Eu como usuário desejo ter um botão de pânico que eu consiga acessar sem precisar inserir a minha senha para realizar em um clique as funções de ligar para o SAMU e traçar rota para o hospital mais próximo.  | 40 | Gabriel
+TS002 |Eu como desenvolvedor desejo Melhorar o Design do Aplicativo.  | 15 | Matheus e Laura
+TS005 |Eu como desenvolvedor desejo testar a funcionalidade “Exibir informações de uma US”, desenvolvida na primeira release, para garantir que a mesma esteja funcionando corretamente e assim ter um produto final de qualidade.  | 08 | Victor e André
 
 
 * Pontuação Total da Sprint: **pontos**
@@ -25,8 +29,8 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 
 **US** | **Critérios de Aceitação**
 ------------|------------
-**US005** | <ul><li>Deverá ter um botão de pânico, um widget, disponível na tela inicial e na tela de bloqueio;</li><li>Quando o usuário pressionar o botão do pânico o aplicativo deve ser aberto sem a necessidade de inserir a senha;</li><li>O usuário deverá ser direcionado para tela de _"countdown"_ de ligação para o SAMU, a ligação deve ser realizada após 3 segundos no modo de emergência;</li><li>Ao mesmo tempo em que a ligação é realizada, o aplicativo deve também traçar uma rota para a US mais próxima.</li></ul>
 **US007** | <ul><li>Deverá ter um botão disponível para cancelar a ligação ;</li><li>O usuário poderá cancelar a ligação em até 3 segundos antes dela ser iniciada;</li><li>Um _“countdown”_ de 3 segundos na tela deverá informar o tempo que o usuário tem para cancelar o início da ligação.</li></ul>
+**US005** | <ul><li>Deverá ter um botão de pânico, um widget, disponível na tela inicial e na tela de bloqueio;</li><li>Quando o usuário pressionar o botão do pânico o aplicativo deve ser aberto sem a necessidade de inserir a senha;</li><li>O usuário deverá ser direcionado para tela de _"countdown"_ de ligação para o SAMU, a ligação deve ser realizada após 3 segundos no modo de emergência;</li><li>Ao mesmo tempo em que a ligação é realizada, o aplicativo deve também traçar uma rota para a US mais próxima.</li></ul>
 **TS002** | <ul><li><li></ul>
 **TS005** | <ul><li>Devem ser criados testes unitários para todas as classes implementadas para criação dessa funcionalidade.</li><li>A cobertura de testes deve ser de no mínimo 90%.</li><li>Devem ser feitos também os testes de de aceitação automatizados.</li></ul>
 
