@@ -41,7 +41,7 @@ TS005 |Eu como desenvolvedor desejo testar a funcionalidade “Exibir informaç�
 
 **2.2 Velocity**
 
-
+![V5](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/V5.png)
 
 **2.3 EVM**
 ![EVM4](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/EVM5.png)
