@@ -25,8 +25,8 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 
 
 * Pontuação Planejada para a Sprint: **41 pontos**
-* Débito da Sprint anterior para essa sprint: ** 40 pontos**
-* Arquivadas: ** 16 pontos**
+* Débito da Sprint anterior para essa sprint: **40 pontos**
+* Arquivadas: **16 pontos**
 
 **Critérios de Aceitação das Histórias de Usuário**
 
