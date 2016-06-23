@@ -8,9 +8,9 @@ alt="Equipe" width="450" border="10" /></a>
 
 --------
 
-<img src="https://github.com/fga-gpp-mds/2016.1-Emergo/blob/327e3d0aa9ff253c6f5d8ad079f461c01ead1c17/EmerGo/imagens/R01.PNG?raw=true" alt="Release01" Width="450" border="10" />
+<a href="http://lappis.unb.br/redmine/projects/grupo-3-emergo/wiki"><img src="https://github.com/fga-gpp-mds/2016.1-Emergo/blob/327e3d0aa9ff253c6f5d8ad079f461c01ead1c17/EmerGo/imagens/R01.PNG?raw=true" alt="Release01" Width="450" border="10" /></a>
 
-[Release 1](http://lappis.unb.br/redmine/projects/grupo-3-emergo/wiki)
+* [Release 1](http://lappis.unb.br/redmine/projects/grupo-3-emergo/wiki)
 
 --------
 
@@ -29,6 +29,13 @@ alt="Equipe" width="450" border="10" /></a>
             <tr> 
                 <td> [Planejamento da Release e Papéis](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Planejamento-da-Release-2) </td>
             </tr>
+        </table> 
+    </body> 
+</html>
+
+<html>
+    <body > 
+        <table border=0 > 
             <tr>
                 <td rowspan = 5> <img src="https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/sprints.PNG?raw=true" alt="Apresentação" width="250" border="10" /> </td>
                 <td> [01 - 21/05 - 28/05](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Sprint-1) </td>
@@ -45,22 +52,17 @@ alt="Equipe" width="450" border="10" /></a>
             <tr>
                 <td> [05 - 19/06 - 25/06](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Sprint-5)</td>
             </tr>
-            <tr>
-                <td>![Encerramento Release 2](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/encerramento.PNG?raw=true) </td>
-                <td>[Postmortem](http://lappis.unb.br/redmine/projects/grupo-3-emergo/wiki/Postmortem) </td>
-            </tr>
-            <tr>
-                <td><img src="https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/apresentacao.PNG?raw=true" alt="Apresentação" width="230" border="10" /> </td>
-                <td> </td>
-            </tr>
-            <tr>
-                <td>![Relatório de Fechamento do Projeto](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/relatorio.PNG?raw=true) </td>
-                <td> </td>
-            </tr>
         </table> 
     </body> 
 </html>
 
+<a href="http://lappis.unb.br/redmine/projects/grupo-3-emergo/wiki/Postmortem" target="_blank"><img src="https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/encerramento.PNG?raw=true" alt="Encerramento Release 2"border="10" /></a>
+
+* [Postmortem](http://lappis.unb.br/redmine/projects/grupo-3-emergo/wiki/Postmortem)
+
+<img src="https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/apresentacao.PNG?raw=true" alt="Apresentação" width="230" border="10" /> 
+
+![Relatório de Fechamento do Projeto](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/relatorio.PNG?raw=true)
 
 ### Aplicação
 A aplicação, quando finalizada, será disponibilizada na Google Play Store com link neste espaço.
