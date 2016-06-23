@@ -91,6 +91,14 @@ TS004 | Eu como desenvolvedor desejo testar a funcionalidade “Exibir Listas de
 
 ### 4. Considerações e Resultados da Sprint1
 
-Para a primeira Sprint, o time alocou para o desenvolvimento 2 estórias de usuário e 2 estórias técnicas, totalizando 69 pontos. O critério para escolha foi baseado nas prioridades definidas pelo PO, que definiu como prioridade 1 a estória que mais agrega valor para o negócio e assim por diante. 
+  Para a primeira Sprint, o time alocou para o desenvolvimento 2 estórias de usuário e 2 estórias técnicas, totalizando 69 pontos. O critério para escolha foi baseado nas prioridades definidas pelo PO, que definiu como prioridade 1 a estória que mais agrega valor para o negócio e assim por diante. 
 
-No Burndown dessa sprint pode-se ver que apenas 1 estória de 13 pontos foi entregue no sexto dia da sprint. Apesar de esforço e trabalho terem sido gastos nas outras estórias elas não poderiam ainda serem consideradas prontas, pois não estavam testadas e de acordo com os critérios de aceitação. Logo o gráfico não ficou próximo ao ideal, e débitos foram deixados para a próxima sprint. 
+  No Burndown dessa sprint pode-se ver que apenas 1 estória de 13 pontos foi entregue no sexto dia da sprint. Apesar de esforço e trabalho terem sido gastos nas outras estórias elas não poderiam ainda serem consideradas prontas, pois não estavam testadas e de acordo com os critérios de aceitação. Logo o gráfico não ficou próximo ao ideal, e débitos foram deixados para a próxima sprint.
+
+  O Velocity é a quantidade média de pontos que a equipe entrega por Sprint. A sprint 1 é a primeira, logo o velocity da equipe é total de pontos entregues na Sprint 1: 13 pontos. 
+
+  Como 3 estórias não foram entregues, a equipe agregou apenas R$ 761,01 dos R$ 2.601,76 planejados. Os índices CPI e SPI também não foram bons. Os dois ficaram abaixo de 1, logo o projeto não está dentro dos prazos e custos planejados.  
+
+  As métricas foram colhidas utilizando a ferramenta Mezuro, e de acordo com os índices definidos anteriormente a estória entregue está dentro do padrão de qualidade exigida e definida pelo grupo. Todas as métricas dessa sprint, como número médio de linhas e parâmetros por método,  foram excelentes ou boas. Entretanto a cobertura de testes está baixa com um total de 41% apenas, sendo que o mínimo aceito e definido pelo grupo é 85%. 
+
+ Na reunião de Retrospectiva foram descutidos aspectos bons, ruins e a melhorar da sprint. Entre o bons podemos citar Melhora na comunicação/interação do time, o uso e organização do repositório do repositório entre outros. Como aspectos ruins temos: Horário das reuniões diárias , Falta de conhecimento da API para traçar a rota, e responsabilidade de alguns membros da equipe. Sendo assim os aspectos a serem melhorados são: Horário das reuniões diárias, Assiduidade, organização do tempo para entregar estórias mais rapidamente. 
