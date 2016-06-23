@@ -43,7 +43,7 @@ Release 2
                 <td>[Postmortem](http://lappis.unb.br/redmine/projects/grupo-3-emergo/wiki/Postmortem) </td>
             </tr>
             <tr>
-                <td>![Apresentação Release 2](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/apresentacao.PNG?raw=true) </td>
+                <td><img src="https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/apresentacao.PNG?raw=true" alt="Logo" width="230" border="10" /> </td>
                 <td> </td>
             </tr>
             <tr>
