@@ -23,7 +23,7 @@ TS003 | Eu como desenvolvedor desejo testar a funcionalidade “Mostrar Us’s n
 TS004 | Eu como desenvolvedor desejo testar a funcionalidade “Exibir Listas de US's”, desenvolvida na primeira release, para garantir que a mesma esteja funcionando corretamente e assim ter um produto final de qualidade.| 8 | Naiara e Matheus
 
 
-* Pontuação Total da Sprint: **69 pontos**
+* Pontuação Planejada para a Sprint: **69 pontos**
 
 **Critérios de Aceitação das Histórias de Usuário**
 
