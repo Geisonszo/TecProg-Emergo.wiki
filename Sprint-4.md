@@ -97,5 +97,5 @@ Analisando o gráfico de burndown, observa-se que ele difere bastante do ideal, 
 
 O velocity da equipe foi de 33,7 pontos o maior em relação as outras Sprints. Isso significa que a velocidade de desenvolvimento da equipe aumentou.  
 
-A equipe agregou R$ 8.847,28 dos R$10.407,04 planejados, isso se deve ao fato de uma quantidade grande de pontos terem sido planejados para a última sprint. Os índices CPI e SPI tiveram uma alta em relação a sprint 3 sendo os dois de 0.85, ou seja, mostrando que o projeto está um pouco abaixo do ideal em relação aos prazos e custos planejados, entretanto mostra também que vem melhorando de a cada sprint.
+A equipe agregou R$ 8.927,93 dos R$10.407,04 planejados, isso se deve ao fato de uma quantidade grande de pontos terem sido planejados para a última sprint. Os índices CPI e SPI tiveram uma alta em relação a sprint 3 sendo os dois de 0.85, ou seja, mostrando que o projeto está um pouco abaixo do ideal em relação aos prazos e custos planejados, entretanto mostra também que vem melhorando de a cada sprint.
 
