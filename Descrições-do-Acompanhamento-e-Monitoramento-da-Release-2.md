@@ -125,12 +125,16 @@ O gráfico de Burndown demonstra a performance da equipe comparando o que foi pl
 
 
 
-## 3.3 Competência
+## 3.3 Pareamento
 
-## 3.4 Pareamento
+A metodologia XP (Extreme Programing) tem como um de seus fundamentos a programação em pares. Toda Sprint, um par de desenvolvedores deverá trabalhar em conjunto na solução de um mesmo problema, alternando quem está codificando e quem está observando. As duplas devem rotacionar para manter a visão imparcial dos desenvolvedores, e as duplas de cada Sprint são registradas no quadro de pareamento.
 
-## 3.5 Frequência
+## 3.4 Frequência
 
-## 3.6 Retrospectiva
+A presença dos integrantes nas reuniões é de suma importância para uma comunicação eficiente e para medir o nível de compromisso de cada um com o projeto. As presenças de cada um durante as reuniões, e isto inclui as *stant-up meetings*, é registrada no quadro de frequência.
 
-## 3.7 Kanban
+## 3.5 Retrospectiva
+
+A retrospectiva é feita ao final de cada sprint para coletar as perspectivas de cada membro da equipe de o que foi bom e ruim durante a sprint e o que deve melhorar. Ela é feita de forma anônima, para que cada integrante possa falar livremente. Ao final todas as opiniões são compiladas e disponibilizadas no quadro de retrospectiva, que é atualizado a cada fim de Sprint. 
+
+## 3.6 Kanban
