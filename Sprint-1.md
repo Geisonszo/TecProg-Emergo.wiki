@@ -50,7 +50,7 @@ TS004 | Eu como desenvolvedor desejo testar a funcionalidade “Exibir Listas de
 
 **2.3 EVM**
 
-![EVM1](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/EVM1.png)
+![EVM1](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/6f7072abfb652491363d4aab438429f464a154ad/EmerGo/imagens/EVM1.png)
 
 ![Siglas](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/SiglasEVM.png)
 
