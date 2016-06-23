@@ -80,3 +80,9 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 ![](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/cobertura_sprint2.png)
 
 ### 5. Considerações e Resultados da Sprint2
+
+Para a segunda sprint, o time alocou para o desenvolvimento a estória de usuário US001 que ficou de pendência da sprint 1, com o acréscimo de mais 3 estórias de usuários e 1 estória técnica, totalizando 81 pontos. O critério de escolhas das estórias foi definido pelo PO da sprint.
+
+Analisando o gráfico de burndown, observa-se que desde o início da sprint o burndown realizado se difere bastante do planejado, e ao término da sprint somente 1 estória de 8 pontos foi entregue no segundo dia da sprint. Apesar de todo o esforço e trabalho realizado nas outras estórias, as mesmas não poderiam ser consideradas prontas pois não estavam testadas e/ou de acordo com os critérios de aceitação estabelecidos pelo PO. Sendo assim, tais estórias ficam como débitos para as próximas sprints.
+
+Em relação ao velocity, a sprint 2 teve um velocity abaixo do que foi feito na sprint 1. Isso se deve ao fato de que apenas 1 estória de 8 pontos foi entregue, logo o velocity da equipe foi de 10.5 pontos
