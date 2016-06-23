@@ -61,7 +61,7 @@ alt="Equipe" width="450" border="10" /></a>
 
 <a href="http://lappis.unb.br/redmine/projects/grupo-3-emergo/wiki/Postmortem" target="_blank"><img src="https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/encerramento.PNG?raw=true" alt="Encerramento Release 2"border="10" /></a>
 
-* [Postmortem](http://lappis.unb.br/redmine/projects/grupo-3-emergo/wiki/Postmortem)
+* [Postmortem](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/PostMortem)
 
 <img src="https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/apresentacao.PNG?raw=true" alt="Apresentação" width="230" border="10" /> 
 
