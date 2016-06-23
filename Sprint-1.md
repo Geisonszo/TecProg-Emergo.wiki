@@ -100,7 +100,7 @@ TS004 | Eu como desenvolvedor desejo testar a funcionalidade “Exibir Listas de
 
   O Velocity é a quantidade média de pontos que a equipe entrega por Sprint. A sprint 1 é a primeira, logo o velocity da equipe é total de pontos entregues na Sprint 1: 13 pontos. 
 
-  Como 3 estórias não foram entregues, a equipe agregou apenas R$ 761,01 dos R$ 2.601,76 planejados. Os índices CPI e SPI também não foram bons. Os dois ficaram abaixo de 1, logo o projeto não está dentro dos prazos e custos planejados.  
+  Como 3 estórias não foram entregues, a equipe agregou apenas R$ 767,51 dos R$ 2.601,76 planejados. Os índices CPI e SPI também não foram bons. Os dois ficaram abaixo de 1, logo o projeto não está dentro dos prazos e custos planejados.  
 
   As métricas foram colhidas utilizando a ferramenta Mezuro, e de acordo com os índices definidos anteriormente a estória entregue está dentro do padrão de qualidade exigida e definida pelo grupo. Todas as métricas dessa sprint, como número médio de linhas e parâmetros por método,  foram excelentes ou boas. Entretanto a cobertura de testes está baixa com um total de 29% apenas, sendo que o mínimo aceito e definido pelo grupo é 85%. 
 
