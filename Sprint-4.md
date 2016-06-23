@@ -82,3 +82,12 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 ### 4. Qualidade do Produto
 
 ### 5. Considerações e Resultados da Sprint4
+
+Para a quarta sprint, o time alocou para o desenvolvimento as estórias de usuário US007, US009 e US010, e as estorias técnicas T003 e T004 totalizando 52 pontos. O critério de escolhas das estórias foi definido pelo PO da sprint.
+
+Analisando o gráfico de burndown, observa-se que o esforço realizado se difere do esforço planejado para a Sprint, a causa disso foi a não entrega das 2 estórias técnicas alocada para essa Sprint. Foram finalizadas as 3 estórias de usuário, totalizando 36 pontos entregues, as 2 estórias técnicas não foram finalizadas, totalizando 16 pontos de débito, sendo essas alocadas para a próxima sprint.
+
+O velocity da equipe foi de 33,7 pontos o maior em relação as outras Sprints. 
+
+Como 2 estórias técnicas não foram entregues, a equipe agregou apenas R$ 8.847,28 dos R$10.407,04 planejados. Os índices CPI e SPI tiveram uma alta em relação a sprint 3 sendo os dois de 0.85, ou seja, mostrando que o projeto está um pouco abaixo do ideal em relação aos prazos e custos planejados.
+
