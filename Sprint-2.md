@@ -55,7 +55,7 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 
 **2.3 EVM**
 
-![EVM2](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/EVM2.png)
+![EVM2](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/6f7072abfb652491363d4aab438429f464a154ad/EmerGo/imagens/EVM2.png)
 
 ![Siglas](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/SiglasEVM.png)
 
