@@ -109,7 +109,7 @@ Abaixo estão os significados de cada Sigla e a forma de Cálculo de cada indica
 
 
 
-**Controle:** A análise será realizada toda semana ao fim da sprint. Se identificado que algum dos índices estão fora do esperado, como o CPI ou SPI, o grupo de gestão deverá tomar as seguintes atitudes: 
+**Controle:** A análise será realizada toda semana ao fim da sprint. Se identificado que algum dos índices estão fora do esperado, como o EV, CPI e SPI, o grupo de gestão deverá tomar as seguintes atitudes: 
 
 - Identificar onde está o problema e porque o time não alcançou o resultado esperado.
 - Convocar o time para uma rápida reunião extra e expor a situação.   
