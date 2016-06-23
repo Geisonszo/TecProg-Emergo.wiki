@@ -11,7 +11,7 @@ alt="Logo" width="200" border="10" />
 
 * [Descrição do Acompanhamento e Controle](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Descri%C3%A7%C3%B5es-do-Acompanhamento-e-Monitoramento-da-Release-2)
 
-Sprints
+## Sprints
 - [x] [Sprint 1](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Sprint-1)
 - [x] [Sprint 2](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Sprint-2)
 - [x] [Sprint 3](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Sprint-3)
