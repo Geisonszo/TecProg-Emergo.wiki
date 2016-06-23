@@ -87,4 +87,6 @@ TS004 | Eu como desenvolvedor desejo testar a funcionalidade “Exibir Listas de
 
 ![](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/Strint01.PNG)
 
+![](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/cobertura_sprint1.png)
+
 ### 4. Considerações e Resultados da Sprint1
