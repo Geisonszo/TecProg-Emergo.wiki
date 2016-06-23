@@ -103,3 +103,5 @@ Em relação ao velocity, a sprint 2 teve um velocity abaixo do que foi feito na
 
 Como 4 estórias não foram entregues, a equipe agregou apenas R$1.241,03 dos R$5.203,52 planejados. Os índices CPI e SPI tiveram queda em relação a sprint 1 sendo os dois de 0.24, ou seja, mostrando que o projeto não está dentro dos prazos e custos planejados.
 
+As métricas continuam com os mesmos valores da sprint 1, ou seja, estão dentro dos parâmetros aceitados não sendo necessário gerar tomadas de decisões para as próximas sprints em relação ao código com base nas métricas. A cobertura de código continua igual a 29%, o que é um fator agravante visto que o mínimo aceito pelo grupo é de 85%.
+
