@@ -6,9 +6,15 @@
 <a href="https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Membros-da-Equipe" target="_blank"><img src="https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/membros.PNG?raw=true" 
 alt="Equipe" width="450" border="10" /></a>
 
+--------
+
+<img src="https://github.com/fga-gpp-mds/2016.1-Emergo/blob/327e3d0aa9ff253c6f5d8ad079f461c01ead1c17/EmerGo/imagens/R01.PNG?raw=true" alt="Release01" Width="450" border="10" />
+
 [Release 1](http://lappis.unb.br/redmine/projects/grupo-3-emergo/wiki)
 
-Release 2
+--------
+
+<img src="https://github.com/fga-gpp-mds/2016.1-Emergo/blob/327e3d0aa9ff253c6f5d8ad079f461c01ead1c17/EmerGo/imagens/R02.PNG?raw=true" alt="Release01" Width="450" border="10" />
 
 <html>
     <body > 
