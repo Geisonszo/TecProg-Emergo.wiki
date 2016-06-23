@@ -23,8 +23,8 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 **TS003** |Eu como desenvolvedor desejo testar a funcionalidade “Mostrar Us’s no mapa”, desenvolvida na primeira release, para garantir que a mesma esteja funcionando corretamente e assim ter um produto final de qualidade. | 8 | André
 **TS004** |Eu como desenvolvedor desejo testar a funcionalidade “Exibir Listas de US's”, desenvolvida na primeira release, para garantir que a mesma esteja funcionando corretamente e assim ter um produto final de qualidade. | 8 | André
 
-* Pontuação Planejada para a Sprint: **36 pontos**
-* Débito da Sprint anterior para essa sprint: **16 pontos**
+* Pontuação Planejada para a Sprint: **28 pontos**
+* Débito da Sprint anterior para essa sprint: **24 pontos**
 
 
 **Critérios de Aceitação das Histórias de Usuário**
