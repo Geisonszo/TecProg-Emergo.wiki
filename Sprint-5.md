@@ -23,7 +23,7 @@ TS002 |Eu como desenvolvedor desejo Melhorar o Design do Aplicativo.  | 15 | Mat
 TS005 |Eu como desenvolvedor desejo testar a funcionalidade “Exibir informações de uma US”, desenvolvida na primeira release, para garantir que a mesma esteja funcionando corretamente e assim ter um produto final de qualidade.  | 08 | Victor e André
 
 
-* Pontuação Total da Sprint: ** 71 pontos**
+* Pontuação Total da Sprint: **71 pontos**
 
 **Critérios de Aceitação das Histórias de Usuário**
 
