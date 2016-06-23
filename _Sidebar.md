@@ -1,4 +1,5 @@
-*EmerGO*
+<img src="https://github.com/fga-gpp-mds/2016.1-Emergo/raw/master/EmerGo/imagens/emergo.png" 
+alt="Logo" width="40" border="10" />
 
 [Home](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki)
 
