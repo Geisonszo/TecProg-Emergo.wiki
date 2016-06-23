@@ -81,4 +81,7 @@ Analisando o gráfico de burndown podemos verificar que foram entregues todas as
 
 O Velocity dessa sprint foi igual a 44.4, o maior comparado com as sprints anteriores, isto aconteceu pois todas as histórias, que totalizam 69 pontos, foram entregues.
 
+Como todas as histórias de usuário foram entregues então os R$13.008,80 planejados. Verificando os indices CPI e SPI, que são iguais 1, podemos concluir que o custo e as funcionalidades entregues estão exatamente dentro do planejado. 
+ 
+
  
