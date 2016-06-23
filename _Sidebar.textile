@@ -6,8 +6,8 @@
 # "Planejamento da Release e Papéis":https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Planejamento-da-Release-2
 # "Descrição do Acompanhamento e Controle":https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Descri%C3%A7%C3%B5es-do-Acompanhamento-e-Monitoramento-da-Release-2
 # Sprints
-## "Sprint 1":https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Sprint-1
-## "Sprint 2":https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Sprint-2 
-## "Sprint 3":https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Sprint-3
-## "Sprint 4":https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Sprint-4
-## "Sprint 5":https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Sprint-5
+[x] "Sprint 1":https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Sprint-1
+[x] "Sprint 2":https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Sprint-2 
+[x] "Sprint 3":https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Sprint-3
+[x] "Sprint 4":https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Sprint-4
+[x] "Sprint 5":https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Sprint-5
