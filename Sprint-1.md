@@ -42,7 +42,7 @@ TS004 | Eu como desenvolvedor desejo testar a funcionalidade “Exibir Listas de
 
 **2.1 Burndown**
 
-![](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/S01.PNG)
+<a href="https://docs.google.com/spreadsheets/d/1N5r7tyeCPgOZCIBjbfQtPS2ubxr1cSLS6robmHFninM/edit?usp=sharing" > <img src="https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/S01.PNG"> </a>
 
 **2.2 Velocity**
 
