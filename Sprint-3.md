@@ -45,7 +45,7 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 
 **2.1 Burndown**
 
-![BD03](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/S03.PNG)
+<a href="https://docs.google.com/spreadsheets/d/1N5r7tyeCPgOZCIBjbfQtPS2ubxr1cSLS6robmHFninM/edit#gid=1259720967"><img src="https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/S03.PNG"></a>
 
 **2.2 Velocity**
 
@@ -92,6 +92,6 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 ### 5. Considerações e Resultados da Sprint3
 
 Embora tenham sido planejados apenas 13 pontos para a Sprint 3, muitas histórias estavam atrasadas e o time focou em terminar estas histórias. No total, 78 pontos foram realizados, então o time descontou 65 pontos dos pontos atrasados. 
-Quanto às métricas, houve um grande problema no número médio de linhas por método. Existia um método de 400 linhas que foi commitado por erro de um integrante, pois deveria ter sido apagado, e outro método “On create” onde são definidos os componentes da tela que não deveriam ser separados, o que resultou em um método muito grande. De resto, todos os valores foram excelentes, o que sugere que as classes estão fáceis de entender (um bom número de métodos por classe), que seus métodos não precisam se transformar em outra classe pois recebem poucos parâmetros o código está sem ou quase sem atributos públicos.
+Quanto às métricas, houve um grande problema no número médio de linhas por método. Existia um método de 400 linhas que foi commitado por erro de um integrante, pois deveria ter sido apagado, e outro método “On create” onde são definidos os componentes da tela que não deveriam ser separados, o que resultou em um método muito grande. De resto, todos os valores foram excelentes, o que sugere que as classes estão fáceis de entender (um bom número de métodos por classe), que seus métodos não precisam se transformar em outra classe pois recebem poucos parâmetros o código está com um número de atributos públicos irrisório.
 
 Em respeito ao custos, é visível a melhoria em relação às sprints passadas, mas ainda assim deixa a desejar. O valor agregado está abaixo do planejado e do real porque haviam muitas estórias atrasadas, o que sugere que a equipe era muito inexperiente quando começaram a planejar os pontos e as estórias por sprint, pegando mais estórias do que realmente eram capazes de desenvolver, e os índices SPI e CPI retratam este atraso e prejuízo respectivamente. Esta Sprint focou em diminuir este atraso e preparar melhor o terreno para que as próximas sprints tenham sucesso.
