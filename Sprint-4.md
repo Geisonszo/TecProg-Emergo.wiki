@@ -47,7 +47,7 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 
 **2.1 Burndown**
 
-![BD04](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/S04.PNG)
+<a href=""><img src="https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/S04.PNG"></a>
 
 \* Para maiores informações, clique na imagem.
 
