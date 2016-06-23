@@ -41,6 +41,10 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 
 ### 2. Resultados
 
+**Acompanhamento do projeto**
+
+![Acompanhamento S02](https://raw.githubusercontent.com/fga-gpp-mds/2016.1-Emergo/a8f81a60b97a9a446a6e9e70107e8c4cf898b4e7/EmerGo/imagens/A-S02.PNG)
+
 **2.1 Burndown**
 
 ![Burndown](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/S02.PNG)
