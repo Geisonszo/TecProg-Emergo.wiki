@@ -30,4 +30,4 @@
 
 
 
-**Pontos Total:** 222
+**Pontos Total:** 220
