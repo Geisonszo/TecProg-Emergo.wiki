@@ -36,6 +36,7 @@ TS005 |Eu como desenvolvedor desejo testar a funcionalidade “Exibir informaç�
 
 ### 2. Resultados
 
+
 **2.1 Burndown**
 
 
