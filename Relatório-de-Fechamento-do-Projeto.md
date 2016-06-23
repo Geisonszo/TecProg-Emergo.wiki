@@ -35,9 +35,19 @@ Monitoramento| O monitoramento da equipe de GPP com a equipe de MDS sobre o anda
 Apresentação| Apresentação não sair como o desejado ou esperado.| A maior valorização da apresentação quanto aos slides e o ensaio antes com todos os membros.
 Ambiente de Desenvolvimento| Conseguir com que todos do time tivessem o mesmo ambiente para desenvolverem a aplicação| Apesar de alguns computadores de membros do time não possibilitarem que o Android Studio rodasse corretamente, o grupo conseguiu encontrar maneiras para contorno do problema. 
 
-5. Melhorias
+# 5. Melhorias
 
 Aspectos que poderiam ser melhores: 
+
+**Elemento** | **Desafio** 
+------------|------------
+Commits e a utilização do Git| Treinamentos específicos de uso do Git no início e um acompanhamento mais constante e próximo de gpp dos commits dados por mds.
+Documento de Arquitetura| Ajuda constantes de alunos dos semestres anteriores. Estudo dedicado a parte arquitetural do software.
+Desinteresse de membros| Motivação dos outros membros do grupo. Distribuição de brindes a medida que metas são cumpridas.
+Divisão do trabalho | Reuniões feitas para que cada integrante pudesse ficar com a parte que mais se sentisse a vontade do trabalho.
+Comunicação| GPP incentivando o grupo de MDS deixar um pouco a timidez de lado e falar com todos do grupo sobre suas reais dificuldades e aflições.
+Monitoramento| Questionamentos constantes a respeito da evolução do grupo de MDS em relação ao projeto.
+Apresentação| Construção conjunta da apresentação. Ensaios realizados dias antes da apresentação da release.
 
 
 
