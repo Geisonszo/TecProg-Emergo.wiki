@@ -17,3 +17,9 @@ alt="Logo" width="200" border="10" />
 - [x] [Sprint 3](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Sprint-3)
 - [x] [Sprint 4](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Sprint-4)
 - [x] [Sprint 5](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Sprint-5)
+
+## Encerramento
+
+[Relatório de Fechamento do Projeto]
+
+[PostMortem]
