@@ -31,7 +31,7 @@ TS005 |Eu como desenvolvedor desejo testar a funcionalidade “Exibir informaç�
 ------------|------------
 **US007** | <ul><li>Deverá ter um botão disponível para cancelar a ligação ;</li><li>O usuário poderá cancelar a ligação em até 3 segundos antes dela ser iniciada;</li><li>Um _“countdown”_ de 3 segundos na tela deverá informar o tempo que o usuário tem para cancelar o início da ligação.</li></ul>
 **US005** | <ul><li>Deverá ter um botão de pânico, um widget, disponível na tela inicial e na tela de bloqueio;</li><li>Quando o usuário pressionar o botão do pânico o aplicativo deve ser aberto sem a necessidade de inserir a senha;</li><li>O usuário deverá ser direcionado para tela de _"countdown"_ de ligação para o SAMU, a ligação deve ser realizada após 3 segundos no modo de emergência;</li><li>Ao mesmo tempo em que a ligação é realizada, o aplicativo deve também traçar uma rota para a US mais próxima.</li></ul>
-**TS002** | <ul><li><li></ul>
+**TS002** | <ul><li>Destacar botões de ação com cores constrastantes.</li><li>Design minimalista nos botões</li><ul>
 **TS005** | <ul><li>Devem ser criados testes unitários para todas as classes implementadas para criação dessa funcionalidade.</li><li>A cobertura de testes deve ser de no mínimo 90%.</li><li>Devem ser feitos também os testes de de aceitação automatizados.</li></ul>
 
 ### 2. Resultados
