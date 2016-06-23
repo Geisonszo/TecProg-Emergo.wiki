@@ -23,7 +23,7 @@ Release 2
                 <td> [Planejamento da Release e Papéis](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Planejamento-da-Release-2) </td>
             </tr>
             <tr>
-                <td rowspan = 5> ![Sprints](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/sprints.PNG?raw=true) </td>
+                <td rowspan = 5> <img src="https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/sprints.PNG?raw=true" alt="Apresentação" width="250" border="10" /> </td>
                 <td> [01 - 21/05 - 28/05](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Sprint-1) </td>
             </tr>
             <tr>
@@ -43,7 +43,7 @@ Release 2
                 <td>[Postmortem](http://lappis.unb.br/redmine/projects/grupo-3-emergo/wiki/Postmortem) </td>
             </tr>
             <tr>
-                <td><img src="https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/apresentacao.PNG?raw=true" alt="Logo" width="230" border="10" /> </td>
+                <td><img src="https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/apresentacao.PNG?raw=true" alt="Apresentação" width="230" border="10" /> </td>
                 <td> </td>
             </tr>
             <tr>
