@@ -22,8 +22,8 @@ US005 |Eu como usuário desejo ter um botão de pânico que eu consiga acessar s
 TS002 |Eu como desenvolvedor desejo Melhorar o Design do Aplicativo.  | 15 | Matheus e Laura
 TS005 |Eu como desenvolvedor desejo testar a funcionalidade “Exibir informações de uma US”, desenvolvida na primeira release, para garantir que a mesma esteja funcionando corretamente e assim ter um produto final de qualidade.  | 08 | Victor e André
 
-
-* Pontuação Total da Sprint: **71 pontos**
+* Pontuação Planejada para a Sprint: **71 pontos**
+* Débito da Sprint anterior para essa sprint: **0 pontos**
 
 **Critérios de Aceitação das Histórias de Usuário**
 
