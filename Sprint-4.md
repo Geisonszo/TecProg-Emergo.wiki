@@ -63,16 +63,16 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 
 **Bom** | **Ruim** | **Melhorar**
 ------------|------------|------------
-<ul><li>Todos entregaram as histórias novamente e desenvolveram mais rápido.</li></ul> | <ul><li>Computadores ruins de alguns integrantes</li> | <ul><li>Comunicação</li> <li>Testes</li> <li>União do time</li></ul>
+<ul><li>Todos entregaram as histórias novamente e desenvolveram mais rápido.</li></ul> | <ul><li>Computadores ruins de alguns integrantes</li> | <li>Cobertura por Testes</li> 
 <ul><li>Finalização dos testes</li> | <ul><li>Falta de integrantes</li></ul> | <ul><li>Finalização dos testes</li></ul>
-<ul><li>Comunicação</li></ul> | <ul><li>O time de desenvolvedores espera até sábado para terminar as histórias</li></ul> | <ul><li></li></ul>
-<ul><li>Desenvolvimento maior em relação as anteriores</li> | <ul><li>Falta de tempo para pareamento, organização e conhecimento de testes</li></ul> | <ul><li>Organização</li>  
-<ul><li><li>União </li></ul></li></ul> | <ul><li>A nossa reunião do sábado está muito grande</li></ul> | <ul><li>Distribuir melhor o trabalho ao longo da semana</li></ul>
+<ul><li>Comunicação</li></ul> | <ul><li>O time de desenvolvedores espera até sábado para terminar as histórias</li></ul> | <ul><li>Organização</li>  
+<ul><li>Desenvolvimento maior em relação as anteriores</li> | <ul><li>Falta de tempo para pareamento, organização e conhecimento de testes</li></ul> | <ul><li>Presença nas DM</li>  
+<ul><li><li>União </li></ul> | <ul><li>A nossa reunião do sábado está muito grande</li></ul> | <ul><li>Distribuir melhor o trabalho ao longo da semana</li></ul>
 <ul></ul> | <ul><li>Demora de fazer o merge das branches dificultando colheita de métricas</li></ul> | <li>Agilidade do merge e deixar MDS fazer por conhecerem o codigo</li></ul>
 <ul></ul> |  <li>Confusão sobre os tipos de testes</li></ul>  | <ul><li>Comunicação do grupo</li></ul>
 <ul></ul> | <ul><li>O Completo desinteresse por parte de um membro da equipe</li></ul> | <ul><li>Testes</li></ul>
-<ul></ul> | <ul><li>Deixar as coisas para a última hora</li></ul> | <ul><li></li></ul>
-<ul></ul> | <ul><li>Mudanças de ultima hora e trabalho não caracterizado como história(refatorar código, por exemplo)| <ul><li>Atenção de MDS ao que GPP está pedindo e atenção de GPP ao que MDS está desenvolvendo</li> 
+<ul></ul> | <ul><li>Deixar as coisas para a última hora</li></ul> | <ul><li>Atenção de MDS ao que GPP está pedindo e atenção de GPP ao que MDS está desenvolvendo</li> 
+<ul></ul> | <ul><li>Mudanças de ultima hora e trabalho não caracterizado como história(refatorar código, por exemplo)| 
 
 
 
