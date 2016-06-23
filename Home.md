@@ -1,4 +1,4 @@
-![](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/emergo.png)
+![Logo](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/emergo.png)
 
 
 > É um aplicativo que visa agilizar o processo de pedir ajuda ou de encontrar o hospital mais próximo, com o objetivo de auxiliar usuários em situação de emergência, enquanto disponibiliza os dados médicos deste para quem operar seu aparelho caso a função de emergência tenha sido ativada. O aplicativo também organiza todas as Unidades de Saúde do Brasil para que o usuário possa pesquisar as informações que deseja em um só aplicativo, otimizando seu tempo de pesquisa. Esperamos que este aplicativo seja um item básico para dispositivos Android no Brasil, assim como um quite de primeiros socorros é para uma casa.
