@@ -41,7 +41,9 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 
 **Acompanhamento do projeto**
 
-![Acompanhamento S04](https://raw.githubusercontent.com/fga-gpp-mds/2016.1-Emergo/a8f81a60b97a9a446a6e9e70107e8c4cf898b4e7/EmerGo/imagens/A-S04.PNG)
+<a href="https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Backlog-do-Produto"><img src="https://raw.githubusercontent.com/fga-gpp-mds/2016.1-Emergo/a8f81a60b97a9a446a6e9e70107e8c4cf898b4e7/EmerGo/imagens/A-S04.PNG"></a>
+
+*Clique na imagem para acessar o Backlog do Projeto*
 
 \* Histórias arquivadas foram retomadas nesta Sprint.
 
