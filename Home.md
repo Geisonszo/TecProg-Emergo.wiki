@@ -7,7 +7,7 @@
 
 ---------------
 
-### Nesta wiki, ao clicar em uma imagem você poderá ser redirecionado para outra página com mais informações a respeito do assunto da imagem. Sempre que quiser mais informações, veja se a imagem é um item clicável. 
+#### Nesta wiki, ao clicar em uma imagem você poderá ser redirecionado para outra página com mais informações a respeito do assunto da imagem. Sempre que quiser mais informações, veja se a imagem é um item clicável. 
 
 --------------
 
@@ -74,6 +74,6 @@ alt="Equipe" width="450" border="10" /></a>
 
 <a href="https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Relat%C3%B3rio-de-Fechamento-do-Projeto"><img src="https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/relatorio.PNG?raw=true" alt="Relatório de Fechamento do Projeto"></a>
 
-# Aplicação Disponível para uso: 
+### Aplicação Disponível para uso: 
 A aplicação está disponibilizada na Google Play Store no link: https://play.google.com/store/apps/details?id=unlv.erc.emergo
 
