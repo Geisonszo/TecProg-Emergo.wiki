@@ -51,7 +51,7 @@ GPP:
 
 MDS: 
 
-**Quadros:**
+**Quadros:** A utilização dos quadros não foi tão eficiente para a equipe, já que houve um pequeno atraso na impressão dos mesmos.
 
 
 **EVM:**
