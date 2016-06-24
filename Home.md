@@ -7,7 +7,7 @@
 
 ---------------
 
-## Nesta wiki, ao clicar em uma imagem você poderá ser redirecionado para outra página com mais informações a respeito do assunto da imagem. Sempre que quiser mais informações, veja se a imagem é um item clicável. 
+### Nesta wiki, ao clicar em uma imagem você poderá ser redirecionado para outra página com mais informações a respeito do assunto da imagem. Sempre que quiser mais informações, veja se a imagem é um item clicável. 
 
 --------------
 
