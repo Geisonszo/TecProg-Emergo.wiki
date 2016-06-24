@@ -123,7 +123,7 @@ O gráfico de Burndown demonstra a performance da equipe comparando o que foi pl
 
 ## 3.2 Velocity
 
-
+Em prol de medir a velocidade de desenvolvimento do time, ou sua produtividade, é somada a quantidade de pontos entregues e se divide esta soma pela quantidade de sprints consideradas. Estas métricas são registradas no quadro de acompanhamento de Velocity
 
 ## 3.3 Pareamento
 
@@ -139,5 +139,13 @@ A retrospectiva é feita ao final de cada sprint para coletar as perspectivas de
 
 ## 3.6 Kanban
 
+O Kanban é um framework desenvolvido pela Toyota, por volta da década de 50, para apoiar o controle de produção da empresa (Ohno, 1997). Baseada no sistema de fabricação Just in Time, que tem como objetivo à fabricação somente da quantidade necessária para o momento, evitando assim estoques excedentes (Anderson, 2010).
 
+Após cinco décadas, Anderson (2010) percebeu que o Kanban possuía um potencial para sanar alguns dos problemas que ocorrem durante o desenvolvimento de software. Este framework visa expor e identificar os gargalos no fluxo de trabalho para que assim seja possível aperfeiçoar este fluxo. 
+
+O Kanban é geralmente um quadro branco, dividido em várias colunas onde se colam post-it nele. Esses post-it são os itens que irão caminhar no fluxo do Kanban, isto é, pelas colunas. Os post-it no contexto de software geralmente são tarefas que devem ser realizadas para completar um objetivo maior, como uma história de usuário  por exemplo, e as colunas geralmente são as situações dessas tarefas.
+
+No quadro Kanban do time Emergo existem quatro colunas, a de backlog do produto, backlog da sprint, itens já sendo tratados e itens completos. O processo é que cada dupla de desenvolvedores puxe uma história para si em vez de ter uma história atribuída a ele seguindo a ordem de prioridade.
+
+O quadro dá  uma maior visibilidade do andamento do projeto e possui todas as estórias de  usuário. 
 **4. Integração Contínua **
