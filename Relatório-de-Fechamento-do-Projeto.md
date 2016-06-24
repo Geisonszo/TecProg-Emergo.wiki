@@ -49,7 +49,7 @@ A Release 1 foi desenvolvido seguindo o RUP(Rational Unified Process) e PMBok. J
 GPP:
 
 
-MDS: 
+MDS: É uma disciplina bastante puxada, mas muito interessante pela metodologia aplicada juntamente com a junção da disciplina de GPP. Por ser muita prática, e estar em constante contato com todo o grupo, a disciplina ensina mais do que qualquer teoria que o trabalho em equipe, a união e a comunicação devem ser prezadas para que se obtenha o sucesso do projeto, tanto pessoal quanto acadêmico.
 
 **Quadros:** A utilização dos quadros não foi tão eficiente para a equipe, já que houve um pequeno atraso na impressão dos mesmos.
 
