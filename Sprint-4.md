@@ -95,9 +95,11 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 
 ![](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/Sprint4.png)
 
+**Cobertura:**
+
 ![](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/cobertura_sprint_4.png)
 
-**A cobertura da sprint foi de 48%**
+**A cobertura da sprint foi de 44%**
 
 ### 5. Considerações e Resultados da Sprint4
 
