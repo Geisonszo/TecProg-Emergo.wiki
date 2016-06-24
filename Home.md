@@ -3,10 +3,17 @@
 
 > É um aplicativo que visa agilizar o processo de pedir ajuda ou de encontrar o hospital mais próximo, com o objetivo de auxiliar usuários em situação de emergência, enquanto disponibiliza os dados médicos deste para quem operar seu aparelho caso a função de emergência tenha sido ativada. O aplicativo também organiza todas as Unidades de Saúde do DF para que o usuário possa pesquisar as informações que deseja em um só aplicativo, otimizando seu tempo de pesquisa. Esperamos que este aplicativo seja um item básico para dispositivos Android no DF, assim como um quite de primeiros socorros é para uma casa.
 
+
+
+---------------
+
+## Nesta wiki, ao clicar em uma imagem você poderá ser redirecionado para outra página com mais informações a respeito do assunto da imagem. Sempre que quiser mais informações, veja se a imagem é um item clicável. 
+
+--------------
+
+
 <a href="https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Membros-da-Equipe" target="_blank"><img src="https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/membros.PNG?raw=true" 
 alt="Equipe" width="450" border="10" /></a>
-
-_(Clique na imagem para ser redirecionado)_
 
 --------
 
@@ -61,17 +68,12 @@ _(Clique na imagem para ser redirecionado)_
 
 <a href="https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/PostMortem"> <img src="https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/encerramento.PNG?raw=true" alt="Encerramento Release 2"border="10" /></a>
 
-* [Postmortem](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/PostMortem)
 
 <a href="https://drive.google.com/drive/u/0/folders/0B3PVP4l1a1k8QXo4aXVnc0RFeVE"><img src="https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/apresentacao.PNG?raw=true" alt="Apresentação" width="230" border="10" /> </a>
-
-* [Apresentação](https://drive.google.com/drive/u/0/folders/0B3PVP4l1a1k8QXo4aXVnc0RFeVE)
 
 
 <a href="https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Relat%C3%B3rio-de-Fechamento-do-Projeto"><img src="https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/relatorio.PNG?raw=true" alt="Relatório de Fechamento do Projeto"></a>
 
-* [Relatório](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Relat%C3%B3rio-de-Fechamento-do-Projeto)
-
-### Aplicação Disponível para uso: 
+# Aplicação Disponível para uso: 
 A aplicação está disponibilizada na Google Play Store no link: https://play.google.com/store/apps/details?id=unlv.erc.emergo
 
