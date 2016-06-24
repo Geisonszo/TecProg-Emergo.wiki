@@ -92,6 +92,19 @@ TS005 |Eu como desenvolvedor desejo testar a funcionalidade “Exibir informaç�
 
 Devido a problemas com o site mezuro.org não foi possível colher métricas nessa sprint da mesma maneira que nas anteriores. O time tentou por vários dias, mas o sistema não forneceu o cálculo final.  
 
+Como alternativa o time pesquisou uma outra ferramenta para coleta da métricas. Foi utilizada então a ferramenta CheckStyle para coletar apenas métricas da sprint 5. Essa ferramenta indica quais classes métodos estão fora do limite aceito e definido pelo grupo. Esses limites podem ser vistos do documento de descrição do monitoramento do projeto. 
+
+Abaixo o link para o documento com as classes com problema e que deveriam ser refatoradas em uma sprint futuras, nele veremos o: 
+
+**Número de linhas por método. **
+
+**Número de Parâmetros por método. **
+
+**O número de métodos da classe.**
+
+Documento gerado pelo CheckStyle: https://drive.google.com/drive/u/0/folders/0B0T2tpT6C_6BeDkxaVhtRUJsYjg
+
+**Cobertura: **
 
 ### 5. Considerações e Resultados da Sprint 5
 
