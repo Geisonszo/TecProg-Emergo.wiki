@@ -97,6 +97,9 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 
 ![](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/cobertura_sprint3.png)
 
+**A cobertura da Sprint foi de:** 41%
+
+
 ### 5. Considerações e Resultados da Sprint3
 
 Embora tenham sido planejados apenas 13 pontos para a Sprint 3, muitas histórias estavam atrasadas e o time focou em terminar estas histórias. No total, 78 pontos foram realizados, então o time descontou 65 pontos dos pontos atrasados. 
