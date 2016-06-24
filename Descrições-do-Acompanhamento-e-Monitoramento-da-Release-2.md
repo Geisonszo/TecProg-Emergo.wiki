@@ -150,3 +150,6 @@ No quadro Kanban do time Emergo existem quatro colunas, a de backlog do produto,
 O quadro dá  uma maior visibilidade do andamento do projeto e possui todas as estórias de  usuário. 
 
 # 4. Integração Contínua 
+
+Integração contínua é uma prática utilizada no desenvolvimento de software onde posibilita que membros de uma equipe integram seu trabalho frequentemente, possibilitando a detecção de erros o mais rápido possível, assim assegurando que o código continue consistente. A ferramenta usada utilizada no projeto Emergo foi o Jenkins. Jenkins é uma ferramenta multiplataforma Open Source baseada no projeto Hudson. Basicamente o Jenkins funciona como um servidor de integração continua onde é possível executar builds para diversos projetos automaticamente.
+
