@@ -149,4 +149,4 @@ No quadro Kanban do time Emergo existem quatro colunas, a de backlog do produto,
 
 O quadro dá  uma maior visibilidade do andamento do projeto e possui todas as estórias de  usuário. 
 
-**4. Integração Contínua **
+# 4. Integração Contínua 
