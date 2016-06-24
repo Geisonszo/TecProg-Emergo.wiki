@@ -32,13 +32,13 @@ A Release 1 foi desenvolvido seguindo o RUP(Rational Unified Process) e PMBok. J
 
 * Android Studio: Esta ferramenta possui várias funcionalidades que facilitam no desenvolvimento do aplicativo, tais como, criação automática de métodos e constantes. Todavia, é uma ferramenta instável pelo fato de que constantemente a Google lança uma nova versão deste e algumas funcionalidades, por exemplo, a conexão com o nova versão do Firebase só funciona na versão 2.2 ou mais novas. Se o código for gerado em diferentes versões diferentes desta ferramenta podem conter bugs por incompatibilidade de versões.
 
-Mezuro: 
+* Mezuro: 
 
-Git: 
+* Git: 
 
-Jacoco: 
+* Jacoco: 
 
-Jenkins: 
+* Jenkins: 
 
 
 **Disciplina:**
