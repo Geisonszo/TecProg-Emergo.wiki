@@ -34,7 +34,7 @@ A Release 1 foi desenvolvido seguindo o RUP(Rational Unified Process) e PMBok. J
 
 * Mezuro: 
 
-* Git: 
+* Git: A ferramenta de gerenciamento de controle de versão mais utilizada no mundo. Usado por todos os membros do grupo para que o código feito pudesse ser compartilhado e desenvolvido. Como fora a primeira experiência com a ferramenta para alguns integrantes do grupo, no começo do projeto a experiência com a ferramenta não foi de muita ajuda, em certas situações chegou a atrapalhar. Contudo com o desenrolar do projeto a habilidade para com a ferramenta fora melhorada e foi de grande ajuda para o término do mesmo.
 
 * Espresso: Ferramenta utilizada para testes de interface, é de fácil instalação e utilização. Os testes são automatizados que refletem um usuário real. De grande importância para a cobertura e qualidade do código.
 
