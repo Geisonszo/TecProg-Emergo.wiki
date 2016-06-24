@@ -36,6 +36,8 @@ A Release 1 foi desenvolvido seguindo o RUP(Rational Unified Process) e PMBok. J
 
 * Mezuro: É uma ferramenta _open source_ utilizada para colher métricas do projeto. A ferramenta funcionou durante 3 sprints, porém, demorava muito para retornar as informações de métricas para o usuário que o utilizava. Por algum motivo o Mezuro parou de funcionar nas duas últimas sprints impossibilitando a colheita das métricas.
 
+* Espresso: Ferramenta utilizada para testes de interface e possui fácil instalação e utilização. Os testes são automatizados e refletem um usuário real. De grande importância para a cobertura, qualidade do código e para o relatório de cobertura de teste. 
+
 * Jacoco: Ferramenta utilizada para gerar relatório de cobertura de teste, que tem a importância de mensurar a cobertura do código. O relatório é bem específico e cobre todas classes do código, e mostra quais métodos foram e não foram testados. De grande importância por situar toda a equipe, entretanto, se teve algumas dificuldades por as vezes ter os mesmos testes rodados, e se obter diferentes relatórios com variação de cobertura. As vezes ocorria a varia
 
 * Jenkins: É servidor open-source de Integração Contínua e pode ser rodado de forma standalone (como uma aplicação isolada) ou como uma web aplicação dentro de um servidor web com suporte Java.
