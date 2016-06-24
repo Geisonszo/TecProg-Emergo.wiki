@@ -60,7 +60,7 @@ TS005 |Eu como desenvolvedor desejo testar a funcionalidade “Exibir informaç�
 
 **3.1 Pareamento**
 
-![pareamento](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/development/EmerGo/imagens/Pareamento5.png)
+![pareamento](https://raw.githubusercontent.com/fga-gpp-mds/2016.1-Emergo/25590a6215a53df36bd8b011e46bbd0ae8bc556d/EmerGo/imagens/Pareamento5.png)
 
 **3.2 Retrospectiva**
 
