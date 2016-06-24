@@ -104,9 +104,11 @@ Abaixo o link para o documento com as classes com problema e que deveriam ser re
 
 Documento gerado pelo CheckStyle: https://drive.google.com/file/d/0B0T2tpT6C_6BcXI1Y2d2enQ0WWs/view?usp=sharing
 
-** Cobertura: **
+**Cobertura:**
 
 ![cobertura](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/coberturafinal.png)
+
+**A cobertura da sprint foi de 65%**
 
 ### 5. Considerações e Resultados da Sprint 5
 
