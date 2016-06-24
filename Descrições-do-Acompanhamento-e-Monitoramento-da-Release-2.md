@@ -138,3 +138,6 @@ A presença dos integrantes nas reuniões é de suma importância para uma comun
 A retrospectiva é feita ao final de cada sprint para coletar as perspectivas de cada membro da equipe de o que foi bom e ruim durante a sprint e o que deve melhorar. Ela é feita de forma anônima, para que cada integrante possa falar livremente. Ao final todas as opiniões são compiladas e disponibilizadas no quadro de retrospectiva, que é atualizado a cada fim de Sprint. 
 
 ## 3.6 Kanban
+
+
+**4. Integração Contínua **
