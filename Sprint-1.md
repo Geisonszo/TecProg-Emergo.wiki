@@ -97,7 +97,7 @@ TS004 | Eu como desenvolvedor desejo testar a funcionalidade “Exibir Listas de
 
 ![](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/cobertura_sprint1.png)
 
-A cobertura da Sprint foi de: 29%
+**A cobertura da Sprint foi de:** 29%
 
 ### 4. Considerações e Resultados da Sprint1
 
