@@ -148,4 +148,5 @@ O Kanban é geralmente um quadro branco, dividido em várias colunas onde se col
 No quadro Kanban do time Emergo existem quatro colunas, a de backlog do produto, backlog da sprint, itens já sendo tratados e itens completos. O processo é que cada dupla de desenvolvedores puxe uma história para si em vez de ter uma história atribuída a ele seguindo a ordem de prioridade.
 
 O quadro dá  uma maior visibilidade do andamento do projeto e possui todas as estórias de  usuário. 
+
 **4. Integração Contínua **
