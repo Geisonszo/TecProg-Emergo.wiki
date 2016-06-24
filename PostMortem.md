@@ -50,4 +50,8 @@ Monitoramento| Questionamentos constantes a respeito da evolução do grupo de M
 Apresentação| Construção conjunta da apresentação. Ensaios realizados dias antes da apresentação da release.
 
 
+# 6. Recomendações para os próximos grupos
+
+* Coletar horas de trabalho desde o primeiro dia de criação do grupo, e preferencialmente criar uma planilha com uma aba para cada membro do time colocar suas horas para facilitar a coleta individual. Informações necessárias: Data, horas trabalhadas, tarefa que foi feita.
+* Configurar o ambiente no começo igualmente e permanecer com uma comunicação ativa e efetiva sobre qualquer mudança que um membro ficar neste ambiente (mesmo sistema operacional, mesma versão de ferramentas, mesmos plugins etc).
 
