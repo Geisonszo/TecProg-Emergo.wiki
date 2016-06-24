@@ -97,6 +97,8 @@ TS004 | Eu como desenvolvedor desejo testar a funcionalidade “Exibir Listas de
 
 ![](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/cobertura_sprint1.png)
 
+A cobertura da Sprint foi de: 29%
+
 ### 4. Considerações e Resultados da Sprint1
 
   Para a primeira Sprint, o time alocou para o desenvolvimento 2 estórias de usuário e 2 estórias técnicas, totalizando 69 pontos. O critério para escolha foi baseado nas prioridades definidas pelo PO, que definiu como prioridade 1 a estória que mais agrega valor para o negócio e assim por diante. 
