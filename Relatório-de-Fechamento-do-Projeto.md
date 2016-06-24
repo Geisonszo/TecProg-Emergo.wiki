@@ -50,6 +50,7 @@ GPP:
 
 
 MDS: É uma disciplina bastante puxada, mas muito interessante pela metodologia aplicada juntamente com a junção da disciplina de GPP. Por ser muita prática, e estar em constante contato com todo o grupo, a disciplina ensina mais do que qualquer teoria que o trabalho em equipe, a união e a comunicação devem ser prezadas para que se obtenha o sucesso do projeto, tanto pessoal quanto acadêmico.
+Como feedback os testes passados em sala de aula não deveriam ter o peso que tem na matéria, já que por ter bastante coisa para fazer durante todo o semestre, estudar direito para os testes se torna inviável. E as alterações da Wiki da primeira release deveriam valer pontuação como incentivo e para obrigar todos os grupos corrigirem os principais erros e não induzir os próximos nos mesmos erros. Situação que ocorreu com o nosso projeto na primeira release no caso, pelo pouco conhecimento em arquitetura de software, se cometeu os mesmos erros de grupos anteriores que não corrigiram os mesmos.
 
 **Quadros:** A utilização dos quadros não foi tão eficiente para a equipe, já que houve um pequeno atraso na impressão dos mesmos.
 
