@@ -26,6 +26,15 @@ A Release 1 foi desenvolvido seguindo o RUP(Rational Unified Process) e PMBok. J
 
 **Widget na tela de bloqueio:** mesmo com a tela bloqueada o usuário pode entrar no aplicativo pelo widget, sendo que ao entrar pela tela de bloqueio já entra como opção de “emergência” e já traça a rota para a US mais próxima e efetua a ligação para o SAMU.
 
+# 5. Resultado final do acompanhamento do Backlog do Projeto
+
+<a href="https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Backlog-do-Produto"><img src="https://raw.githubusercontent.com/fga-gpp-mds/2016.1-Emergo/273871587efceee960b7f1eb0a27b06a48364528/EmerGo/imagens/A-Proj.PNG"></a>
+
+*Clique para acessar o Backlog do Produto*
+
+
+
+
 # 5. Burndown final do projeto:
 
 <a href="https://docs.google.com/spreadsheets/d/1N5r7tyeCPgOZCIBjbfQtPS2ubxr1cSLS6robmHFninM/edit#gid=390303214"><img src="https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/Burndown_projeto.PNG?raw=true"></a>
