@@ -86,6 +86,9 @@ TS005 |Eu como desenvolvedor desejo testar a funcionalidade “Exibir informaç�
 
 ### 4. Qualidade do Produto
 
+Devido a problemas com o site mezuro.org não foi possível colher métricas nessa sprint da mesma maneira que nas anteriores. O time tentou por vários dias, mas o sistema não forneceu o cálculo final.  
+
+
 ### 5. Considerações e Resultados da Sprint 5
 
 Nesta Sprint o time alocou duas historias de usuário e duas histórias técnicas que totalizaram 69 pontos. O critério de escolha das estórias foi definido de acordo com as prioridades definidas pelo PO desta sprint.
