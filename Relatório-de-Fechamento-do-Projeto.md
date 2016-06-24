@@ -36,7 +36,9 @@ A Release 1 foi desenvolvido seguindo o RUP(Rational Unified Process) e PMBok. J
 
 * Git: 
 
-* Jacoco: 
+* Espresso: Ferramenta de testes instrumentados
+
+* Jacoco: Ferramenta utilizada para gerar relatório de cobertura de teste, que tem a importância de mensurar a cobertura do código. O relatório é bem específico e cobre todas classes do código, e mostra quais métodos foram e não foram testados. De grande importância por situar toda a equipe, entretanto, se teve algumas dificuldades por as vezes ter os mesmos testes rodados, e se obter diferentes relatórios com variação de cobertura. As vezes ocorria a varia
 
 * Jenkins: 
 
