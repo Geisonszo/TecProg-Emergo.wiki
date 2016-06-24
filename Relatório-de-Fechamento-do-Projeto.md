@@ -35,12 +35,12 @@ A Release 1 foi desenvolvido seguindo o RUP(Rational Unified Process) e PMBok. J
 
 
 
-# 5. Burndown final do projeto:
+# 6. Burndown final do projeto:
 
 <a href="https://docs.google.com/spreadsheets/d/1N5r7tyeCPgOZCIBjbfQtPS2ubxr1cSLS6robmHFninM/edit#gid=390303214"><img src="https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/Burndown_projeto.PNG?raw=true"></a>
 
 
-# 6. Feedback do Time 
+# 7. Feedback do Time 
 
 **Ferramentas de Desenvolvimento:**
 
