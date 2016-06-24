@@ -67,7 +67,7 @@ TS005 |Eu como desenvolvedor desejo testar a funcionalidade “Exibir informaç�
 <ul><li>Entrega do produto com todas as funcionalidades</li></ul> | <ul><li>Sobrecarga de trabalho pela ausência de um membro</li></ul> | <ul><li>Organização da equipe</li></ul> 
 <ul><li>Aprendizado da linguagem</li></ul> | <ul><li>Cobertura de Testes</li></ul> | <ul><li>Refatoração</li></ul>
 <ul><li>Todas as estórias prontas</li></ul> | <ul><li>Retrabalho</li></ul> | <ul><li>Comunicação</li></ul>
-<ul><li>Qualidade do design do app</li></ul> | <ul><li>Membro do grupo desmotivado e inútil</li></ul> | <ul><li>Entendimento da ferramenta de testes</li></ul>
+<ul><li>Qualidade do design do app</li></ul> | <ul><li>Membro do grupo desmotivado</li></ul> | <ul><li>Entendimento da ferramenta de testes</li></ul>
 <ul><li>Organização da wiki</li></ul> | <ul><li>Coach de GPP ausente até o último dia da release</li></ul> | <ul><li>Otimismo de alguns membros</li></ul>
 <ul><li>Trabalho em equipe</li></ul> | <ul><li>Wiki muito chata de mexer</li></ul> | 
 <ul><li>União do grupo</li></ul> | <ul><li>Problemas com Mezuro para recolher mas métricas</li></ul> | 
