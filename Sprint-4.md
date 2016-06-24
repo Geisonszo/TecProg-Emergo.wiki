@@ -65,7 +65,7 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 ### 3. Quadros
 
 **3.1 Pareamento**
-![pareamento](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/development/EmerGo/imagens/Pareamento4.png)
+![pareamento](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/25590a6215a53df36bd8b011e46bbd0ae8bc556d/EmerGo/imagens/Pareamento4.png?raw=true)
 
 **3.2 Retrospectiva**
 
