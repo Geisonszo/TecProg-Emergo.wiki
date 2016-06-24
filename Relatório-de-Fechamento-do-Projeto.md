@@ -32,8 +32,6 @@ A Release 1 foi desenvolvido seguindo o RUP(Rational Unified Process) e PMBok. J
 
 * Android Studio: Esta ferramenta possui várias funcionalidades que facilitam no desenvolvimento do aplicativo, tais como, criação automática de métodos e constantes. Todavia, é uma ferramenta instável pelo fato de que constantemente a Google lança uma nova versão deste e algumas funcionalidades, por exemplo, a conexão com o nova versão do Firebase só funciona na versão 2.2 ou mais novas. Se o código for gerado em diferentes versões diferentes desta ferramenta podem conter bugs por incompatibilidade de versões.
 
-* Mezuro: 
-
 * Git: A ferramenta de gerenciamento de controle de versão mais utilizada no mundo. Usado por todos os membros do grupo para que o código feito pudesse ser compartilhado e desenvolvido. Como fora a primeira experiência com a ferramenta para alguns integrantes do grupo, no começo do projeto a experiência com a ferramenta não foi de muita ajuda, em certas situações chegou a atrapalhar. Contudo com o desenrolar do projeto a habilidade para com a ferramenta fora melhorada e foi de grande ajuda para o término do mesmo.
 
 * Mezuro: É uma ferramenta _open source_ utilizada para colher métricas do projeto. A ferramenta funcionou durante 3 sprints, porém, demorava muito para retornar as informações de métricas para o usuário que o utilizava. Por algum motivo o Mezuro parou de funcionar nas duas últimas sprints impossibilitando a colheita das métricas.
