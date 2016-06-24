@@ -96,15 +96,17 @@ Como alternativa o time pesquisou uma outra ferramenta para coleta da métricas.
 
 Abaixo o link para o documento com as classes com problema e que deveriam ser refatoradas em uma sprint futuras, nele veremos o: 
 
-**Número de linhas por método. **
+**Número de linhas por método.**
 
-**Número de Parâmetros por método. **
+**Número de Parâmetros por método.**
 
 **O número de métodos da classe.**
 
 Documento gerado pelo CheckStyle: https://drive.google.com/file/d/0B0T2tpT6C_6BcXI1Y2d2enQ0WWs/view?usp=sharing
 
-**Cobertura: **
+** Cobertura: **
+
+![cobertura](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/coberturafinal.png)
 
 ### 5. Considerações e Resultados da Sprint 5
 
