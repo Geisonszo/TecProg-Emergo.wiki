@@ -40,6 +40,7 @@ A Release 1 foi desenvolvido seguindo o RUP(Rational Unified Process) e PMBok. J
 
 * Jenkins: 
 
+* Firebase: É uma ferramenta utilizada como Banco de Dados _real-time_ e é mantida na nuvem. Isso facilita a atualização dos dados utilizados no nosso contexto. Se os dados no portal publico forem atualizados eles serão convertidos pelo _Parser_ e mantidos no Firebase o que atualizará os dados no app. Isto facilita a atualização dos dados, pois, não será necessário a atualização do aplicativo no Google Play para atualizar os dados nos celulares dos clientes.
 
 **Disciplina:**
 
