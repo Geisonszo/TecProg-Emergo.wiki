@@ -82,7 +82,7 @@ TS005 |Eu como desenvolvedor desejo testar a funcionalidade “Exibir informaç�
 
 **3.3 Presenças**
 
-
+![](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/presencaSprint5.png)
 
 ### 4. Qualidade do Produto
 
