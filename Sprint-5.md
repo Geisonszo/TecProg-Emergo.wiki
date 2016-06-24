@@ -98,6 +98,7 @@ Analisando o gráfico de burndown podemos verificar que foram entregues todas as
 O Velocity dessa sprint foi igual a 44.4, o maior comparado com as sprints anteriores, isto aconteceu pois todas as histórias, que totalizam 69 pontos, foram entregues.
 
 Como todas as histórias de usuário foram entregues então os R$13.008,80 planejados. Verificando os indices CPI e SPI, que são iguais 1, podemos concluir que o custo e as funcionalidades entregues estão exatamente dentro do planejado. 
- 
+
+Na reunião da retrospectiva foram discutidos os itens bons, ruins e o que poderíamos melhoras. Concluímos que tivemos muitos resultados que foram bons, tais como, todas as histórias foram entregues, a união do time e o conhecimento geral sobre as ferramentas utilizadas. Todavia, o retrabalho, a cobertura de testes e a sobrecarga de trabalho pela ausência de um membro foram pontos ruins nessa sprint como um todo. Logo, deveríamos melhorar o entendimento da ferramenta de testes, a refatoração e a comunicação da equipe.
 
  
