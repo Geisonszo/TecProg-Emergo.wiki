@@ -54,5 +54,6 @@ Apresentação| Construção conjunta da apresentação. Ensaios realizados dias
 
 * Coletar horas de trabalho desde o primeiro dia de criação do grupo, e preferencialmente criar uma planilha com uma aba para cada membro do time colocar suas horas para facilitar a coleta individual. Informações necessárias: Data, horas trabalhadas, tarefa que foi feita.
 * Configurar o ambiente no começo igualmente e permanecer com uma comunicação ativa e efetiva sobre qualquer mudança que um membro ficar neste ambiente (mesmo sistema operacional, mesma versão de ferramentas, mesmos plugins etc).
-*Se escolherem trabalhar com Android, verifique antes se todos os integrantes do grupo possuem um bom computador, com um excelente processador, pois esse foi um dos fatores que mais atrapalharam o desenvolvimento do time, pois os computadores de alguns integrantes não suportava rodar a aplicação ou emular a aplicação utilizando o Android Studio. 
+
+* Se escolherem trabalhar com Android, verifique antes se todos os integrantes do grupo possuem um bom computador, com um excelente processador, pois esse foi um dos fatores que mais atrapalharam o desenvolvimento do time, pois os computadores de alguns integrantes não suportava rodar a aplicação ou emular a aplicação utilizando o Android Studio. 
 
