@@ -36,7 +36,7 @@ A Release 1 foi desenvolvido seguindo o RUP(Rational Unified Process) e PMBok. J
 
 * Git: A ferramenta de gerenciamento de controle de versão mais utilizada no mundo. Usado por todos os membros do grupo para que o código feito pudesse ser compartilhado e desenvolvido. Como fora a primeira experiência com a ferramenta para alguns integrantes do grupo, no começo do projeto a experiência com a ferramenta não foi de muita ajuda, em certas situações chegou a atrapalhar. Contudo com o desenrolar do projeto a habilidade para com a ferramenta fora melhorada e foi de grande ajuda para o término do mesmo.
 
-* Espresso: Ferramenta utilizada para testes de interface, é de fácil instalação e utilização. Os testes são automatizados que refletem um usuário real. De grande importância para a cobertura e qualidade do código.
+* Mezuro: É uma ferramenta _open source_ utilizada para colher métricas do projeto. A ferramenta funcionou durante 3 sprints, porém, demorava muito para retornar as informações de métricas para o usuário que o utilizava. Por algum motivo o Mezuro parou de funcionar nas duas últimas sprints impossibilitando a colheita das métricas.
 
 * Jacoco: Ferramenta utilizada para gerar relatório de cobertura de teste, que tem a importância de mensurar a cobertura do código. O relatório é bem específico e cobre todas classes do código, e mostra quais métodos foram e não foram testados. De grande importância por situar toda a equipe, entretanto, se teve algumas dificuldades por as vezes ter os mesmos testes rodados, e se obter diferentes relatórios com variação de cobertura. As vezes ocorria a varia
 
