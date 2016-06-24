@@ -68,7 +68,7 @@ alt="Equipe" width="450" border="10" /></a>
 
 * [Postmortem](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/PostMortem)
 
-<a href="https://drive.google.com/drive/u/0/folders/0B3PVP4l1a1k8QXo4aXVnc0RFeVE"><img src="https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/apresentacao.PNG?raw=true" alt="Apresentação" width="230" border="10" /> </a>
+<a href="https://drive.google.com/file/d/0B3PVP4l1a1k8NUx5NkhmQlhHZVU/view?usp=sharing"><img src="https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/apresentacao.PNG?raw=true" alt="Apresentação" width="230" border="10" /> </a>
 
 * [Apresentação](https://drive.google.com/file/d/0B3PVP4l1a1k8NUx5NkhmQlhHZVU/view?usp=sharing)
 
