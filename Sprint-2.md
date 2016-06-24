@@ -96,6 +96,9 @@ Desenvolvedor | <ul><li>André</li><li>Naiara</li><li>Leonardo</li><li>Matheus</
 
 ![](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/cobertura_sprint2.png)
 
+**A cobertura da Sprint foi de:** 29%
+
+
 ### 5. Considerações e Resultados da Sprint 2
 
 Para a segunda sprint, o time alocou para o desenvolvimento a estória de usuário US001 que ficou de pendência da sprint 1, com o acréscimo de mais 3 estórias de usuários e 1 estória técnica, totalizando 81 pontos. O critério de escolha das estórias foi definido de acordo com as prioridades definidas pelo PO da sprint.
