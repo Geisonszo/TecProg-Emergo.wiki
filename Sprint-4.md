@@ -107,3 +107,4 @@ O velocity da equipe foi de 33,7 pontos o maior em relação as outras Sprints. 
 
 A equipe agregou R$ 8.927,93 dos R$10.407,04 planejados, isso se deve ao fato de uma quantidade grande de pontos terem sido planejados para a última sprint. Os índices CPI e SPI tiveram uma alta em relação a sprint 3 sendo os dois de 0.85, ou seja, mostrando que o projeto está um pouco abaixo do ideal em relação aos prazos e custos planejados, entretanto mostra também que vem melhorando de a cada sprint.
 
+Em relação as métricas nota-se uma melhoria na média de linhas por método (Average Method Lines of Code). A média da Sprint 3 foi de 39.31 e o Mezuro acusou como preocupante. O time decidiu então que refatoração precisava ser feita nas classes em que possuiam métodos com mais de 20 linhas. Logo nota-se uma melhora na métrica da Sprint 4.
