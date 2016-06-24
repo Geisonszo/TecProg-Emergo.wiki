@@ -70,7 +70,7 @@ alt="Equipe" width="450" border="10" /></a>
 
 <a href="https://drive.google.com/drive/u/0/folders/0B3PVP4l1a1k8QXo4aXVnc0RFeVE"><img src="https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/apresentacao.PNG?raw=true" alt="Apresentação" width="230" border="10" /> </a>
 
-* [Apresentação](https://drive.google.com/drive/u/0/folders/0B3PVP4l1a1k8QXo4aXVnc0RFeVE)
+* [Apresentação](https://drive.google.com/file/d/0B3PVP4l1a1k8NUx5NkhmQlhHZVU/view?usp=sharing)
 
 <a href="https://github.com/fga-gpp-mds/2016.1-Emergo/wiki/Relat%C3%B3rio-de-Fechamento-do-Projeto"><img src="https://github.com/fga-gpp-mds/2016.1-Emergo/blob/master/EmerGo/imagens/relatorio.PNG?raw=true" alt="Relatório de Fechamento do Projeto"></a>
 
@@ -78,4 +78,3 @@ alt="Equipe" width="450" border="10" /></a>
 
 ### Aplicação Disponível para uso: 
 A aplicação está disponibilizada na Google Play Store no link: https://play.google.com/store/apps/details?id=unlv.erc.emergo
-
