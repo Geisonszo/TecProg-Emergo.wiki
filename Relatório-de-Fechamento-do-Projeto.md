@@ -40,7 +40,7 @@ A Release 1 foi desenvolvido seguindo o RUP(Rational Unified Process) e PMBok. J
 
 * Jacoco: Ferramenta utilizada para gerar relatório de cobertura de teste, que tem a importância de mensurar a cobertura do código. O relatório é bem específico e cobre todas classes do código, e mostra quais métodos foram e não foram testados. De grande importância por situar toda a equipe, entretanto, se teve algumas dificuldades por as vezes ter os mesmos testes rodados, e se obter diferentes relatórios com variação de cobertura. As vezes ocorria a varia
 
-* Jenkins: 
+* Jenkins: É servidor open-source de Integração Contínua e pode ser rodado de forma standalone (como uma aplicação isolada) ou como uma web aplicação dentro de um servidor web com suporte Java.
 
 * Firebase: É uma ferramenta utilizada como Banco de Dados _real-time_ e é mantida na nuvem. Isso facilita a atualização dos dados utilizados no nosso contexto. Se os dados abertos forem atualizados eles serão convertidos pelo _Parser_ e mantidos no Firebase. Isto facilita a atualização dos dados, pois, não será necessário a atualização do aplicativo no Google Play para atualizar os dados nos celulares dos clientes.
 
