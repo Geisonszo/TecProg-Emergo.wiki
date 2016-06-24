@@ -7,7 +7,7 @@ O objetivo desse documento é fazer uma análise geral do projeto. Aqui será ab
 A Release 1 foi desenvolvido seguindo o RUP(Rational Unified Process) e PMBok. Já a Release 2 foi desenvolvida baseada nas metodologias Scrum e XP. 
 
 # 3. Visão Geral do Projeto:
-![Canvas](https://github.com/fga-gpp-mds/2016.1-Emergo/blob/a5ac086786ed0bfaa1a7f605ca2046094cf31271/EmerGo/imagens/EmerGO_ProjectModelCanvas.PNG?raw=true)
+<a href="https://docs.google.com/presentation/d/1DFJ2HQwHmQzca3y7gKxebTRtDNtrz-DrfVrpDmCHmYc/edit?usp=sharing"><img src="https://github.com/fga-gpp-mds/2016.1-Emergo/blob/a5ac086786ed0bfaa1a7f605ca2046094cf31271/EmerGo/imagens/EmerGO_ProjectModelCanvas.PNG?raw=true" /></a>
 
 
 # 4. Escopo 
