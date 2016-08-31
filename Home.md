@@ -1,16 +1,6 @@
-StyleSheet
+Programming Techniques
+------------------------
+<img src="https://raw.githubusercontent.com/fga-gpp-mds/2016.1-Emergo/master/EmerGo/imagens/emergo.png" height="150" width="340">
 
-1. Naming Files
-2. Classes
-3. Methods
-4. Attributes/Variables
-5. Line Length
-6. Comments
-7. Keys & Indent
-8. Test
-9. Exceptions
-10. Asserts
 
-# 1. Naming Files
-
-Oh yeeh, testing
+This is a project by students from University of Brasília, about ..
