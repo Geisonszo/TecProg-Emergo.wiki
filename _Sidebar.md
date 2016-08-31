@@ -2,7 +2,5 @@
 
 ## [Home]
 
-* [Detalhes da Equipe]
+* [StyleSheet](https://github.com/Geisonszo/Emergo/wiki/StyleSheet)
 
-## Sprints
-- [x] [Sprint 1]
