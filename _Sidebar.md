@@ -2,5 +2,6 @@
 
 ## [Home]
 
-* [StyleSheet](https://github.com/Geisonszo/Emergo/wiki/StyleSheet)
+* [StyleSheet](https://github.com/Geisonszo/Emergo/wiki)
+* [About](https://github.com/Geisonszo/Emergo/wiki/About)
 
