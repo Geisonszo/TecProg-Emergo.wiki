@@ -7,8 +7,8 @@
 5. <a href="https://github.com/Geisonszo/Emergo/wiki/StyleSheet#5-line-length">Line Length</a>
 6. <a href="https://github.com/Geisonszo/Emergo/wiki/StyleSheet#6-comments">Comments</a>
 7. <a href="https://github.com/Geisonszo/Emergo/wiki/StyleSheet#7-keys--indent">Keys & Indent</a>
-8. <a href="">Test</a>
-9. <a href="">Exceptions</a>
+8. <a href="https://github.com/Geisonszo/Emergo/wiki/StyleSheet#8-test">Test</a>
+9. <a href="https://github.com/Geisonszo/Emergo/wiki/StyleSheet#9-exceptions">Exceptions</a>
 10. <a href="">Asserts</a>
 
 # 1. Naming Files
