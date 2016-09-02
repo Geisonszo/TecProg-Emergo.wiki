@@ -1,7 +1,7 @@
 # StyleSheet
 
-1. Naming Files
-2. Classes
+1. <a href="https://github.com/Geisonszo/Emergo/wiki/StyleSheet/_edit#1-naming-files">Naming Files</a> 
+2. <a href="https://github.com/Geisonszo/Emergo/wiki/StyleSheet/_edit#2-classes">Classes</a>
 3. Methods
 4. Attributes/Variables
 5. Line Length
