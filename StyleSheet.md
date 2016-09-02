@@ -1,15 +1,15 @@
 # StyleSheet
 
-1. <a href="https://github.com/Geisonszo/Emergo/wiki/StyleSheet/_edit#1-naming-files">Naming Files</a> 
-2. <a href="https://github.com/Geisonszo/Emergo/wiki/StyleSheet/_edit#2-classes">Classes</a>
-3. Methods
-4. Attributes/Variables
-5. Line Length
-6. Comments
-7. Keys & Indent
-8. Test
-9. Exceptions
-10. Asserts
+1. <a href="https://github.com/Geisonszo/Emergo/wiki/StyleSheet#1-naming-files">Naming Files</a> 
+2. <a href="https://github.com/Geisonszo/Emergo/wiki/StyleSheet#2-classes">Classes</a>
+3. <a href="https://github.com/Geisonszo/Emergo/wiki/StyleSheet#3-methods">Methods</a>
+4. <a href="https://github.com/Geisonszo/Emergo/wiki/StyleSheet#4-attributesvariables">Attributes/Variables</a>
+5. <a href="https://github.com/Geisonszo/Emergo/wiki/StyleSheet#5-line-length">Line Length</a>
+6. <a href="https://github.com/Geisonszo/Emergo/wiki/StyleSheet#6-comments">Comments</a>
+7. <a href="https://github.com/Geisonszo/Emergo/wiki/StyleSheet#7-keys--indent">Keys & Indent</a>
+8. <a href="">Test</a>
+9. <a href="">Exceptions</a>
+10. <a href="">Asserts</a>
 
 # 1. Naming Files
 
