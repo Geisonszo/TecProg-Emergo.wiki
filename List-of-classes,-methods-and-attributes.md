@@ -1,5 +1,4 @@
 # List of classes, methods and attributes
--------------------------------------------
 
 * **Pacote: main/java/unlv/erc/emergo/controller**
  * Class: AboutApp.java
