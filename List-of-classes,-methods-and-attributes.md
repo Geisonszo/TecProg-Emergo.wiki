@@ -2,30 +2,32 @@
 -------------------------------------------
 
 * **Pacote: main/java/unlv/erc/emergo/controller**
- * Class: AboutApp
- * Class: ConfigController
- * Class: EmergencyContactController
- * Class: EmerGoWidgetProvider
- * Class: HealthUnitController
- * Class: InformationSearchScreenController
- * Class: InformationUsScreenController
- * Class: ListOfHealthUnitsController
- * Class: LoadingScreenController
- * Class: MainScreenController
- * Class: MapScreenController
- * Class: MedicalRecordsController
- * Class: RouteActivity
- * Class: SearchUsController
+ * Class: AboutApp.java
+ * Class: ConfigController.java
+ * Class: EmergencyContactController.java
+ * Class: EmerGoWidgetProvider.java
+ * Class: HealthUnitController.java
+ * Class: InformationSearchScreenController.java
+ * Class: InformationUsScreenController.java
+ * Class: ListOfHealthUnitsController.java
+ * Class: LoadingScreenController.java
+ * Class: MainScreenController.java
+ * Class: MapScreenController.java
+ * Class: MedicalRecordsController.java
+ * Class: RouteActivity.java
+ * Class: SearchUsController.java
+
 * **Pacote: main/java/unlv/erc/emergo/model**
- * Classe: EmergencyContact
- * Classe: HealthUnit
- * Classe: User
- * Pacote: helper
- * Classe: DirectionsJSONParser
- * Classe: MaskHelper
- * Classe: Services
+ * Classe: EmergencyContact.java
+ * Classe: HealthUnit.java
+ * Classe: User.java
+ * Pacote: helper.java
+ * Classe: DirectionsJSONParser.java
+ * Classe: MaskHelper.java
+ * Classe: Services.java
+
 * **Pacote: main/java/unlv/erc/emergo/dao**
- * Class: DataAccessObject
- * Class: EmergencyContactDao
- * Class: UserDao
+ * Class: DataAccessObject.java
+ * Class: EmergencyContactDao.java
+ * Class: UserDao.java
 * XML: AndroidManifest
