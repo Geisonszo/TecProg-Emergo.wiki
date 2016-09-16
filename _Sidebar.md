@@ -4,4 +4,4 @@
 * [Home](https://github.com/Geisonszo/TecProg-Emergo/wiki)
 * [StyleSheet](https://github.com/Geisonszo/Emergo/wiki/StyleSheet)
 * [List of classes, methods and attibutes](https://github.com/Geisonszo/TecProg-Emergo/wiki/List-of-classes,-methods-and-attributes)
-* [Ferramentas de análise estática](https://github.com/Geisonszo/TecProg-Emergo/wiki/Ferramentas-de-an%C3%A1lise-est%C3%A1tica)
+* [Code analysis tools](https://github.com/Geisonszo/TecProg-Emergo/wiki/Ferramentas-de-an%C3%A1lise-est%C3%A1tica)
