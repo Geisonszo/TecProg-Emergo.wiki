@@ -16,7 +16,7 @@ Example:
  
     } else {
  
-      // nothing to do.
+      // Nothing to do.
     }
 
 
@@ -27,19 +27,19 @@ Example:
 
     void method1() {
 
-      variable2 = 42;
+      int variable2 = 42;
     }
 
     void method2() {
     
-      variable1 = "";
+      String variable1 = "";
     }
 
 
 All variables in a single block.
 
-    String variable1;
-    int variable2;
+    String variable1 = "";
+    int variable2 = 42;
 
     method1();
     method2();
