@@ -191,52 +191,58 @@ Optional grouping parentheses are omitted only when author and reviewer agree th
 
 ## Specific constructs
 
- Enum classes
+### Enum classes
 
 After each comma that follows an enum constant, a line break is optional. Additional blank lines (usually just one) are also allowed. This is one possibility:
 
-private enum Answer {
-  YES {
-    @Override public String toString() {
-      return "yes";
-    }
-  },
+    private enum Answer {
+      YES {
+        @Override public String toString() {
+          return "yes";
+        }
+      },
 
-  NO,
-  MAYBE
-}
+      NO,
+      MAYBE
+    }
 
 An enum class with no methods and no documentation on its constants may optionally be formatted as if it were an array initializer (see Section 4.8.3.1 on array initializers).
 
-private enum Suit { CLUBS, HEARTS, SPADES, DIAMONDS }
+    private enum Suit { CLUBS, HEARTS, SPADES, DIAMONDS }
 
 Since enum classes are classes, all other rules for formatting classes apply.
-4.8.2 Variable declarations
-4.8.2.1 One variable per declaration
+
+### Variable declarations
+
+**One variable per declaration**
 
 Every variable declaration (field or local) declares only one variable: declarations such as int a, b; are not used.
-4.8.2.2 Declared when needed
+
+**Declared when needed**
 
 Local variables are not habitually declared at the start of their containing block or block-like construct. Instead, local variables are declared close to the point they are first used (within reason), to minimize their scope. Local variable declarations typically have initializers, or are initialized immediately after declaration.
-4.8.3 Arrays
-4.8.3.1 Array initializers: can be "block-like"
+
+### Arrays
+
+**Array initializers: can be "block-like"**
 
 Any array initializer may optionally be formatted as if it were a "block-like construct." For example, the following are all valid (not an exhaustive list):
 
-new int[] {           new int[] {
-  0, 1, 2, 3            0,
-}                       1,
+    new int[] {           new int[] {
+      0, 1, 2, 3            0,
+    }                       1,
                         2,
-new int[] {             3,
-  0, 1,               }
-  2, 3
-}                     new int[]
-                          {0, 1, 2, 3}
+    new int[] {             3,
+      0, 1,               }
+      2, 3
+    }                     new int[]
+                              {0, 1, 2, 3}
 
-4.8.3.2 No C-style array declarations
+**No C-style array declarations**
 
 The square brackets form a part of the type, not the variable: String[] args, not String args[].
-4.8.4 Switch statements
+
+### Switch statements
 
 Terminology Note: Inside the braces of a switch block are one or more statement groups. Each statement group consists of one or more switch labels (either case FOO: or default:), followed by one or more statements.
 4.8.4.1 Indentation
@@ -244,64 +250,70 @@ Terminology Note: Inside the braces of a switch block are one or more statement 
 As with any other block, the contents of a switch block are indented +2.
 
 After a switch label, a newline appears, and the indentation level is increased +2, exactly as if a block were being opened. The following switch label returns to the previous indentation level, as if a block had been closed.
-4.8.4.2 Fall-through: commented
+
+**Fall-through: commented**
 
 Within a switch block, each statement group either terminates abruptly (with a break, continue, return or thrown exception), or is marked with a comment to indicate that execution will or might continue into the next statement group. Any comment that communicates the idea of fall-through is sufficient (typically // fall through). This special comment is not required in the last statement group of the switch block. Example:
 
-switch (input) {
-  case 1:
-  case 2:
-    prepareOneOrTwo();
-    // fall through
-  case 3:
-    handleOneTwoOrThree();
-    break;
-  default:
-    handleLargeNumber(input);
-}
+    switch (input) {
+      case 1:
+      case 2:
+        prepareOneOrTwo();
+        // fall through
+      case 3:
+        handleOneTwoOrThree();
+        break;
+      default:
+        handleLargeNumber(input);
+    }
 
 Notice that no comment is needed after case 1:, only at the end of the statement group.
-4.8.4.3 The default case is present
+
+**The default case is present**
 
 Each switch statement includes a default statement group, even if it contains no code.
-4.8.5 Annotations
 
-Annotations applying to a class, method or constructor appear immediately after the documentation block, and each annotation is listed on a line of its own (that is, one annotation per line). These line breaks do not constitute line-wrapping (Section 4.5, Line-wrapping), so the indentation level is not increased. Example:
+### Annotations
 
-@Override
-@Nullable
-public String getNameIfPresent() { ... }
+Annotations applying to a class, method or constructor appear immediately after the documentation block, and each annotation is listed on a line of its own (that is, one annotation per line). These line breaks do not constitute line-wrapping (see: Line-wrapping), so the indentation level is not increased. Example:
+
+    @Override
+    @Nullable
+    public String getNameIfPresent() { ... }
 
 Exception: A single parameterless annotation may instead appear together with the first line of the signature, for example:
 
-@Override public int hashCode() { ... }
+    @Override public int hashCode() { ... }
 
 Annotations applying to a field also appear immediately after the documentation block, but in this case, multiple annotations (possibly parameterized) may be listed on the same line; for example:
 
-@Partial @Mock DataLoader loader;
+    @Partial @Mock DataLoader loader;
 
 There are no specific rules for formatting annotations on parameters, local variables, or types.
-4.8.6 Comments
 
-This section addresses implementation comments. Javadoc is addressed separately in Section 7, Javadoc.
-4.8.6.1 Block comment style
+### Comments
+
+This section addresses implementation comments. Javadoc is addressed separately in Section Javadoc.
+
+**Block comment style**
 
 Block comments are indented at the same level as the surrounding code. They may be in /* ... */ style or // ... style. For multi-line /* ... */ comments, subsequent lines must start with * aligned with the * on the previous line.
 
-/*
- * This is          // And so           /* Or you can
- * okay.            // is this.          * even do this. */
- */
+    /*
+     * This is          // And so           /* Or you can
+     * okay.            // is this.          * even do this. */
+     */
 
 Comments are not enclosed in boxes drawn with asterisks or other characters.
 
-Tip: When writing multi-line comments, use the /* ... */ style if you want automatic code formatters to re-wrap the lines when necessary (paragraph-style). Most formatters don't re-wrap lines in // ... style comment blocks.
-4.8.7 Modifiers
+    Tip: When writing multi-line comments, use the /* ... */ style if you want automatic code formatters to re-wrap the lines when necessary (paragraph-style). Most formatters don't re-wrap lines in // ... style comment blocks.
+
+### Modifiers
 
 Class and member modifiers, when present, appear in the order recommended by the Java Language Specification:
 
-public protected private abstract default static final transient volatile synchronized native strictfp
+    public protected private abstract default static final transient volatile synchronized native strictfp
 
-4.8.8 Numeric Literals
+### Numeric Literals
 
 long-valued integer literals use an uppercase L suffix, never lowercase (to avoid confusion with the digit 1). For example, 3000000000L rather than 3000000000l.
