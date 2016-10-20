@@ -41,5 +41,5 @@ When a reference to a static class member must be qualified, it is qualified wit
 
 It is extremely rare to override ```Object.finalize```.
 
-    Tip: Don't do it. If you absolutely must, first read and understand [Effective Java](https://www.google.com.br/search?tbo=p&tbm=bks&q=isbn:8131726592&gws_rd=cr&ei=GTcJWPjlBsapwAScn47IDQ) Item 7, "Avoid Finalizers," very carefully, and then don't do it.
+``` Tip: Don't do it. If you absolutely must, first read and understand [Effective Java](https://www.google.com.br/search?tbo=p&tbm=bks&q=isbn:8131726592&gws_rd=cr&ei=GTcJWPjlBsapwAScn47IDQ) Item 7, "Avoid Finalizers," very carefully, and then don't do it. ```
 
