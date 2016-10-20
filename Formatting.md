@@ -85,9 +85,9 @@ Exceptions:
 
 There is no comprehensive, deterministic formula showing exactly how to line-wrap in every situation. Very often there are several valid ways to line-wrap the same piece of code.
 
-```Note: While the typical reason for line-wrapping is to avoid overflowing the column limit, even code that would in fact fit within the column limit may be line-wrapped at the author's discretion.```
+    Note: While the typical reason for line-wrapping is to avoid overflowing the column limit, even code that would in fact fit within the column limit may be line-wrapped at the author's discretion.
 
-```Tip: Extracting a method or local variable may solve the problem without the need to line-wrap.```
+    Tip: Extracting a method or local variable may solve the problem without the need to line-wrap.
 
 ### 4.5.1 Where to break
 
@@ -180,9 +180,9 @@ This rule is never interpreted as requiring or forbidding additional space at th
 
 ### 4.6.3 Horizontal alignment: never required
 
-Terminology Note: Horizontal alignment is the practice of adding a variable number of additional spaces in your code with the goal of making certain tokens appear directly below certain other tokens on previous lines.
+**Terminology Note**: _Horizontal alignment_ is the practice of adding a variable number of additional spaces in your code with the goal of making certain tokens appear directly below certain other tokens on previous lines.
 
-This practice is permitted, but is never required by Google Style. It is not even required to maintain horizontal alignment in places where it was already used.
+This practice is permitted, but is **never required** by Google Style. It is not even required to maintain horizontal alignment in places where it was already used.
 
 Here is an example without alignment, then using alignment:
 
@@ -192,13 +192,13 @@ Here is an example without alignment, then using alignment:
     private int   x;      // permitted, but future edits
     private Color color;  // may leave it unaligned
 
-    Tip: Alignment can aid readability, but it creates problems for future maintenance. Consider a future change that needs to touch just one line. This change may leave the formerly-pleasing formatting mangled, and that is allowed. More often it prompts the coder (perhaps you) to adjust whitespace on nearby lines as well, possibly triggering a cascading series of reformattings. That one-line change now has a "blast radius." This can at worst result in pointless busywork, but at best it still corrupts version history information, slows down reviewers and exacerbates merge conflicts.
+    **Tip**: Alignment can aid readability, but it creates problems for future maintenance. Consider a future change that needs to touch just one line. This change may leave the formerly-pleasing formatting mangled, and that is **allowed**. More often it prompts the coder (perhaps you) to adjust whitespace on nearby lines as well, possibly triggering a cascading series of reformattings. That one-line change now has a "blast radius." This can at worst result in pointless busywork, but at best it still corrupts version history information, slows down reviewers and exacerbates merge conflicts.
 
-## Grouping parentheses: recommended
+## 4.7 Grouping parentheses: recommended
 
 Optional grouping parentheses are omitted only when author and reviewer agree that there is no reasonable chance the code will be misinterpreted without them, nor would they have made the code easier to read. It is not reasonable to assume that every reader has the entire Java operator precedence table memorized.
 
-## Specific constructs
+## 4.8 Specific constructs
 
 ### 4.8.1 Enum classes
 
@@ -215,27 +215,27 @@ After each comma that follows an enum constant, a line break is optional. Additi
       MAYBE
     }
 
-An enum class with no methods and no documentation on its constants may optionally be formatted as if it were an array initializer (see Section 4.8.3.1 on array initializers).
+An enum class with no methods and no documentation on its constants may optionally be formatted as if it were an array initializer (see Section 4.8.3.1 on [array initializers](https://github.com/Geisonszo/TecProg-Emergo/wiki/Formatting#4831-array-initializers-can-be-block-like)).
 
     private enum Suit { CLUBS, HEARTS, SPADES, DIAMONDS }
 
 Since enum classes are classes, all other rules for formatting classes apply.
 
-### Variable declarations
+### 4.8.2 Variable declarations
 
-**One variable per declaration**
+#### 4.8.2.1 One variable per declaration
 
-Every variable declaration (field or local) declares only one variable: declarations such as int a, b; are not used.
+Every variable declaration (field or local) declares only one variable: declarations such as ```int a, b;``` are not used.
 
-**Declared when needed**
+#### 4.8.2.2 Declared when needed
 
-Local variables are not habitually declared at the start of their containing block or block-like construct. Instead, local variables are declared close to the point they are first used (within reason), to minimize their scope. Local variable declarations typically have initializers, or are initialized immediately after declaration.
+Local variables are **not** habitually declared at the start of their containing block or block-like construct. Instead, local variables are declared close to the point they are first used (within reason), to minimize their scope. Local variable declarations typically have initializers, or are initialized immediately after declaration.
 
 ### 4.8.3 Arrays
 
 ###  4.8.3.1 Array initializers: can be "block-like"
 
-Any array initializer may optionally be formatted as if it were a "block-like construct." For example, the following are all valid (not an exhaustive list):
+Any array initializer may _optionally_ be formatted as if it were a "block-like construct." For example, the following are all valid (**not** an exhaustive list):
 
     new int[] {           new int[] {
       0, 1, 2, 3            0,
@@ -249,12 +249,13 @@ Any array initializer may optionally be formatted as if it were a "block-like co
 
 **No C-style array declarations**
 
-The square brackets form a part of the type, not the variable: String[] args, not String args[].
+The square brackets form a part of the _type_, not the variable: ```String[] args```, not ```String args[]```.
 
 ### Switch statements
 
-Terminology Note: Inside the braces of a switch block are one or more statement groups. Each statement group consists of one or more switch labels (either case FOO: or default:), followed by one or more statements.
-4.8.4.1 Indentation
+Terminology Note: Inside the braces of a switch block are one or more statement groups. Each statement group consists of one or more switch labels (either ```case FOO:``` or ```default:```), followed by one or more statements.
+
+#### 4.8.4.1 Indentation
 
 As with any other block, the contents of a switch block are indented +2.
 
@@ -262,7 +263,7 @@ After a switch label, a newline appears, and the indentation level is increased 
 
 **Fall-through: commented**
 
-Within a switch block, each statement group either terminates abruptly (with a break, continue, return or thrown exception), or is marked with a comment to indicate that execution will or might continue into the next statement group. Any comment that communicates the idea of fall-through is sufficient (typically // fall through). This special comment is not required in the last statement group of the switch block. Example:
+Within a switch block, each statement group either terminates abruptly (with a ```break```, ```continue```, ```return``` or thrown exception), or is marked with a comment to indicate that execution will or might continue into the next statement group. Any comment that communicates the idea of fall-through is sufficient (typically ```/ / fall through```). This special comment is not required in the last statement group of the switch block. Example:
 
     switch (input) {
       case 1:
@@ -276,21 +277,21 @@ Within a switch block, each statement group either terminates abruptly (with a b
         handleLargeNumber(input);
     }
 
-Notice that no comment is needed after case 1:, only at the end of the statement group.
+Notice that no comment is needed after ```case 1:```, only at the end of the statement group.
 
-**The default case is present**
+#### 4.8.4.3 The ```default``` case is present**
 
 Each switch statement includes a default statement group, even if it contains no code.
 
 ### Annotations
 
-Annotations applying to a class, method or constructor appear immediately after the documentation block, and each annotation is listed on a line of its own (that is, one annotation per line). These line breaks do not constitute line-wrapping (see: Line-wrapping), so the indentation level is not increased. Example:
+Annotations applying to a class, method or constructor appear immediately after the documentation block, and each annotation is listed on a line of its own (that is, one annotation per line). These line breaks do not constitute line-wrapping (see: [Line-wrapping](https://github.com/Geisonszo/TecProg-Emergo/wiki/Formatting#45-line-wrapping)), so the indentation level is not increased. Example:
 
     @Override
     @Nullable
     public String getNameIfPresent() { ... }
 
-Exception: A single parameterless annotation may instead appear together with the first line of the signature, for example:
+**Exception**: A single parameterless annotation may instead appear together with the first line of the signature, for example:
 
     @Override public int hashCode() { ... }
 
@@ -300,13 +301,13 @@ Annotations applying to a field also appear immediately after the documentation 
 
 There are no specific rules for formatting annotations on parameters, local variables, or types.
 
-### Comments
+### 4.8.6 Comments
 
-This section addresses implementation comments. Javadoc is addressed separately in Section Javadoc.
+This section addresses implementation comments. Javadoc is addressed separately in Section [Javadoc](https://github.com/Geisonszo/TecProg-Emergo/wiki/Javadoc).
 
-**Block comment style**
+#### 4.8.6.1 Block comment style
 
-Block comments are indented at the same level as the surrounding code. They may be in /* ... */ style or // ... style. For multi-line /* ... */ comments, subsequent lines must start with * aligned with the * on the previous line.
+Block comments are indented at the same level as the surrounding code. They may be in ```/* ... */``` style or ```/ / ... ``` style. For multi-line ```/* ... */``` comments, subsequent lines must start with * aligned with the * on the previous line.
 
     /*
      * This is          // And so           /* Or you can
@@ -315,14 +316,14 @@ Block comments are indented at the same level as the surrounding code. They may 
 
 Comments are not enclosed in boxes drawn with asterisks or other characters.
 
-    Tip: When writing multi-line comments, use the /* ... */ style if you want automatic code formatters to re-wrap the lines when necessary (paragraph-style). Most formatters don't re-wrap lines in // ... style comment blocks.
+    Tip: When writing multi-line comments, use the ```/* ... */``` style if you want automatic code formatters to re-wrap the lines when necessary (paragraph-style). Most formatters don't re-wrap lines in ```/ / ...``` style comment blocks.
 
-### Modifiers
+### 4.8.7 Modifiers
 
 Class and member modifiers, when present, appear in the order recommended by the Java Language Specification:
 
     public protected private abstract default static final transient volatile synchronized native strictfp
 
-### Numeric Literals
+### 4.8.8 Numeric Literals
 
-long-valued integer literals use an uppercase L suffix, never lowercase (to avoid confusion with the digit 1). For example, 3000000000L rather than 3000000000l.
+```long```-valued integer literals use an uppercase ```L``` suffix, never lowercase (to avoid confusion with the digit ```1```). For example, ```3000000000L``` rather than ```3000000000l```.
