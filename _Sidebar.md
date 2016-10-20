@@ -2,7 +2,7 @@
 
 
 * [Home](https://github.com/Geisonszo/TecProg-Emergo/wiki)
-* [StyleSheet](https://github.com/Geisonszo/Emergo/wiki/StyleSheet)
+* [Style Sheet](https://github.com/Geisonszo/Emergo/wiki/StyleSheet)
   * [1. Introduction](https://github.com/Geisonszo/TecProg-Emergo/wiki/Introduction)
   * [2. Source file basics](https://github.com/Geisonszo/TecProg-Emergo/wiki/Source-file-basics)
   * [3. Source file structure](https://github.com/Geisonszo/TecProg-Emergo/wiki/Source-file-structure)
