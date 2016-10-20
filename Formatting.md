@@ -113,7 +113,7 @@ When line-wrapping, each line after the first (each continuation line) is indent
 
 When there are multiple continuation lines, indentation may be varied beyond +4 as desired. In general, two continuation lines use the same indentation level if and only if they begin with syntactically parallel elements.
 
-Section 4.6.3 on Horizontal alignment addresses the discouraged practice of using a variable number of spaces to align certain tokens with previous lines.
+Section 4.6.3 on [Horizontal alignment](https://github.com/Geisonszo/TecProg-Emergo/wiki/Formatting#463-horizontal-alignment-never-required) addresses the discouraged practice of using a variable number of spaces to align certain tokens with previous lines.
 
 ## 4.6 Whitespace
 
@@ -123,9 +123,9 @@ A single blank line appears:
 
 1. Between consecutive members (or initializers) of a class: fields, constructors, methods, nested classes, static initializers, instance initializers.
 
-      * Exception: A blank line between two consecutive fields (having no other code between them) is optional. Such blank lines are used as needed to create logical groupings of fields.
+      * **Exception**: A blank line between two consecutive fields (having no other code between them) is optional. Such blank lines are used as needed to create logical groupings of fields.
 
-      * Exception: Blank lines between enum constants are covered in Section 4.8.1.
+      * **Exception**: Blank lines between enum constants are covered in Section 4.8.1.
 
 2. Between statements, as needed to organize the code into logical subsections.
 
@@ -200,7 +200,7 @@ Optional grouping parentheses are omitted only when author and reviewer agree th
 
 ## Specific constructs
 
-### Enum classes
+### 4.8.1 Enum classes
 
 After each comma that follows an enum constant, a line break is optional. Additional blank lines (usually just one) are also allowed. This is one possibility:
 
