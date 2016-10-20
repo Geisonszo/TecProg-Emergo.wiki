@@ -105,7 +105,7 @@ The prime directive of line-wrapping is: prefer to break at a **higher syntactic
 
 4. A comma (```,```) stays attached to the token that precedes it.
 
-```Note: The primary goal for line wrapping is to have clear code, not necessarily code that fits in the smallest number of lines.```
+    Note: The primary goal for line wrapping is to have clear code, not necessarily code that fits in the smallest number of lines.
 
 ### 4.5.2 Indent continuation lines at least +4 spaces
 
@@ -192,7 +192,7 @@ Here is an example without alignment, then using alignment:
     private int   x;      // permitted, but future edits
     private Color color;  // may leave it unaligned
 
-    **Tip**: Alignment can aid readability, but it creates problems for future maintenance. Consider a future change that needs to touch just one line. This change may leave the formerly-pleasing formatting mangled, and that is **allowed**. More often it prompts the coder (perhaps you) to adjust whitespace on nearby lines as well, possibly triggering a cascading series of reformattings. That one-line change now has a "blast radius." This can at worst result in pointless busywork, but at best it still corrupts version history information, slows down reviewers and exacerbates merge conflicts.
+    Tip: Alignment can aid readability, but it creates problems for future maintenance. Consider a future change that needs to touch just one line. This change may leave the formerly-pleasing formatting mangled, and that is allowed. More often it prompts the coder (perhaps you) to adjust whitespace on nearby lines as well, possibly triggering a cascading series of reformattings. That one-line change now has a "blast radius." This can at worst result in pointless busywork, but at best it still corrupts version history information, slows down reviewers and exacerbates merge conflicts.
 
 ## 4.7 Grouping parentheses: recommended
 
@@ -316,7 +316,7 @@ Block comments are indented at the same level as the surrounding code. They may 
 
 Comments are not enclosed in boxes drawn with asterisks or other characters.
 
-    Tip: When writing multi-line comments, use the ```/* ... */``` style if you want automatic code formatters to re-wrap the lines when necessary (paragraph-style). Most formatters don't re-wrap lines in ```/ / ...``` style comment blocks.
+    Tip: When writing multi-line comments, use the /* ... */ style if you want automatic code formatters to re-wrap the lines when necessary (paragraph-style). Most formatters don't re-wrap lines in / / ... style comment blocks.
 
 ### 4.8.7 Modifiers
 
