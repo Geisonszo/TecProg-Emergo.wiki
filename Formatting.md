@@ -1,6 +1,6 @@
 # Formatting
 
-Terminology Note: block-like construct refers to the body of a class, method or constructor. Note that, by Section 4.8.3.1 on array initializers, any array initializer may optionally be treated as if it were a block-like construct.
+**Terminology Note**: block-like construct refers to the body of a class, method or constructor. Note that, by Section 4.8.3.1 on array initializers, any array initializer may optionally be treated as if it were a block-like construct.
 
 ## Braces
 
@@ -222,9 +222,9 @@ Every variable declaration (field or local) declares only one variable: declarat
 
 Local variables are not habitually declared at the start of their containing block or block-like construct. Instead, local variables are declared close to the point they are first used (within reason), to minimize their scope. Local variable declarations typically have initializers, or are initialized immediately after declaration.
 
-### Arrays
+### 4.8.3 Arrays
 
-**Array initializers: can be "block-like"**
+###  4.8.3.1 Array initializers: can be "block-like"
 
 Any array initializer may optionally be formatted as if it were a "block-like construct." For example, the following are all valid (not an exhaustive list):
 
