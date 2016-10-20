@@ -125,56 +125,56 @@ A single blank line appears:
 
       * **Exception**: A blank line between two consecutive fields (having no other code between them) is optional. Such blank lines are used as needed to create logical groupings of fields.
 
-      * **Exception**: Blank lines between enum constants are covered in Section 4.8.1.
+      * **Exception**: Blank lines between enum constants are covered in [Section 4.8.1](https://github.com/Geisonszo/TecProg-Emergo/wiki/Formatting#481-enum-classes).
 
 2. Between statements, as needed to organize the code into logical subsections.
 
 3. Optionally before the first member or after the last member of the class (neither encouraged nor discouraged).
 
-4. As required by other sections of this document (such as Section 3, Source file structure, and Section 3.3, Import statements).
+4. As required by other sections of this document (such as Section 3, [Source file structure](https://github.com/Geisonszo/TecProg-Emergo/wiki/Source-file-structure), and Section 3.3, [Import statements](https://github.com/Geisonszo/TecProg-Emergo/wiki/Source-file-structure#33-import-statements)).
 
-Multiple consecutive blank lines are permitted, but never required (or encouraged).
+_Multiple_ consecutive blank lines are permitted, but never required (or encouraged).
 
 ### 4.6.2 Horizontal whitespace
 
 Beyond where required by the language or other style rules, and apart from literals, comments and Javadoc, a single ASCII space also appears in the following places only.
 
-1. Separating any reserved word, such as if, for or catch, from an open parenthesis (() that follows it on that line
+1. Separating any reserved word, such as ```if```, ```for``` or ```catch```, from an open parenthesis (```(```) that follows it on that line
 
-2. Separating any reserved word, such as else or catch, from a closing curly brace (}) that precedes it on that line
+2. Separating any reserved word, such as ```else``` or ```catch```, from a closing curly brace (```}```) that precedes it on that line
 
-3. Before any open curly brace ({), with two exceptions:
+3. Before any open curly brace (```{```), with two exceptions:
 
-  * @SomeAnnotation({a, b}) (no space is used)
+  * ```@SomeAnnotation({a, b})``` (no space is used)
 
-  * String[][] x = {{"foo"}}; (no space is required between {{, by item 8 below)
+  * ```String[][] x = {{"foo"}};``` (no space is required between ```{{```, by item 8 below)
 
 
 4. On both sides of any binary or ternary operator. This also applies to the following "operator-like" symbols:
   
-  * the ampersand in a conjunctive type bound: <T extends Foo & Bar>
+  * the ampersand in a conjunctive type bound: ```<T extends Foo & Bar>```
 
-  * the pipe for a catch block that handles multiple exceptions: catch (FooException | BarException e)
+  * the pipe for a catch block that handles multiple exceptions: ```catch (FooException | BarException e)```
 
-  * the colon (:) in an enhanced for ("foreach") statement
+  * the colon (```:```) in an enhanced ```for``` ("foreach") statement
 
-  * the arrow in a lambda expression: (String str) -> str.length()
+  * the arrow in a lambda expression: ```(String str) -> str.length()```
 
   but not
 
-  * the two colons (::) of a method reference, which is written like Object::toString
+  * the two colons (```::```) of a method reference, which is written like ```Object::toString```
 
-  * the dot separator (.), which is written like object.toString()
+  * the dot separator (```.```), which is written like ```object.toString()```
 
-5. After ,:; or the closing parenthesis ()) of a cast
+5. After ```,:;``` or the closing parenthesis (```)```) of a cast
 
-6. On both sides of the double slash (//) that begins an end-of-line comment. Here, multiple spaces are allowed, but not required.
+6. On both sides of the double slash (```//```) that begins an end-of-line comment. Here, multiple spaces are allowed, but not required.
 
-7. Between the type and variable of a declaration: List<String> list
+7. Between the type and variable of a declaration: ```List<String> list```
 
 8. Optional just inside both braces of an array initializer
 
-  * new int[] {5, 6} and new int[] { 5, 6 } are both valid
+  * ```new int[] {5, 6} and new int[] { 5, 6 }``` are both valid
 
 This rule is never interpreted as requiring or forbidding additional space at the start or end of a line; it addresses only interior space.
 
