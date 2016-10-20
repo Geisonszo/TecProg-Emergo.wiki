@@ -1,41 +1,50 @@
-# Formatting
+# 4. Formatting
 
-**Terminology Note**: block-like construct refers to the body of a class, method or constructor. Note that, by Section 4.8.3.1 on array initializers, any array initializer may optionally be treated as if it were a block-like construct.
+**Terminology Note**: block-like construct refers to the body of a class, method or constructor. Note that, by Section **4.8.3.1** on [array initializers](https://github.com/Geisonszo/TecProg-Emergo/wiki/Formatting#4831-array-initializers-can-be-block-like), any array initializer may optionally be treated as if it were a block-like construct.
 
-## Braces
+## 4.1 Braces
 
-### Braces are used where optional
+### 4.1.1 Braces are used where optional
 
-Braces are used with _if_, _else_, _for_, _do_ and _while_ statements, even when the body is empty or contains only a single statement.
+Braces are used with ```if```, ```else```, ```for```, ```do``` and ```while``` statements, even when the body is empty or contains only a single statement.
 
-### Nonempty blocks: K & R style
+### 4.1.2 Nonempty blocks: K & R style
 
-Braces follow the Kernighan and Ritchie style ("Egyptian brackets") for nonempty blocks and block-like constructs:
+Braces follow the Kernighan and Ritchie style ("[Egyptian brackets](www.codinghorror.com/blog/2012/07/new-programming-jargon.html)") for nonempty blocks and block-like constructs:
 
 * No line break before the opening brace.
 * Line break after the opening brace.
 * Line break before the closing brace.
-* Line break after the closing brace, only if that brace terminates a statement or terminates the body of a method, constructor, or named class. For example, there is no line break after the brace if it is followed by else or a comma.
+* Line break after the closing brace, only if that brace terminates a statement or terminates the body of a method, constructor, or named class. For example, there is no line break after the brace if it is followed by ```else``` or a comma.
 
 Examples:
 
     return () -> {
+
       while (condition()) {
+
         method();
       }
     };
     
     return new MyClass() {
+
       @Override public void method() {
+
         if (condition()) {
+
           try {
+
             something();
           } catch (ProblemException e) {
+
             recover();
           }
         } else if (otherCondition()) {
+
           somethingElse();
         } else {
+
           lastThing();
         }
       }
@@ -43,7 +52,7 @@ Examples:
 
 A few exceptions for enum classes are given in Section 4.8.1, Enum classes.
 
-### Empty blocks: may be concise
+### 4.1.3 Empty blocks: may be concise
 
 An empty block or block-like construct may be closed immediately after it is opened, with no characters or line break in between ({}), unless it is part of a multi-block statement (one that directly contains multiple blocks: if/else-if/else or try/catch/finally).
 
@@ -51,7 +60,7 @@ Example:
 
       void doNothing() {}
 
-## Block indentation: +2 spaces
+## 4.2 Block indentation: +2 spaces
 
 Each time a new block or block-like construct is opened, the indent increases by two spaces. When the block ends, the indent returns to the previous indent level. The indent level applies to both code and comments throughout the block. (See the example in Section 4.1.2, Nonempty blocks: K & R Style.)
 
