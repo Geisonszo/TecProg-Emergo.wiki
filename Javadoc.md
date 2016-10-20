@@ -38,7 +38,7 @@ This is a fragment—a noun phrase or verb phrase, not a complete sentence. It d
 
 At the minimum, Javadoc is present for every ```public``` class, and every ```public``` or ```protected``` member of such a class, with a few exceptions noted below.
 
-Additional Javadoc content may also be present, as explained in Section 7.3.4, Non-required Javadoc.
+Additional Javadoc content may also be present, as explained in Section 7.3.4, [Non-required Javadoc](https://github.com/Geisonszo/TecProg-Emergo/wiki/Javadoc#734-non-required-javadoc).
 
 ### 7.3.1 Exception: self-explanatory methods
 
