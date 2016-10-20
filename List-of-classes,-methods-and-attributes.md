@@ -1,6 +1,6 @@
 # List of classes, methods and attributes
 
-* **Pacote: main/java/unlv/erc/emergo/controller**
+* **Package: main/java/unlv.erc.emergo/controller**
  * Class: AboutApp.java
  * Class: ConfigController.java
  * Class: EmergencyContactController.java
@@ -16,21 +16,22 @@
  * Class: RouteActivity.java
  * Class: SearchUsController.java
 
-* **Pacote: main/java/unlv/erc/emergo/model**
+* **Package: main/java/unlv.erc.emergo/model**
  * Classe: EmergencyContact.java
  * Classe: HealthUnit.java
  * Classe: User.java
- * Pacote: helper.java
+
+* **Package: main/java/helper**
  * Classe: DirectionsJSONParser.java
  * Classe: MaskHelper.java
  * Classe: Services.java
 
-* **Pacote: main/java/unlv/erc/emergo/dao**
+* **Package: main/java/dao**
  * Class: DataAccessObject.java
  * Class: EmergencyContactDao.java
  * Class: UserDao.java
 
-* **Pacote: main/res/layout**: 
+* **Package: main/res/layout**: 
  * File: about_app.xml
  * File: activity_route.xml
  * File: config.xml
