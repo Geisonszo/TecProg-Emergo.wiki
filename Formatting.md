@@ -70,44 +70,44 @@ Each statement is followed by a line break.
 
 ## 4.4 Column limit: 100
 
-Java code has a column limit of 100 characters. Except as noted below, any line that would exceed this limit must be line-wrapped, as explained in Section 4.5, Line-wrapping. 
+Java code has a column limit of 100 characters. Except as noted below, any line that would exceed this limit must be line-wrapped, as explained in Section 4.5, [Line-wrapping](https://github.com/Geisonszo/TecProg-Emergo/wiki/Formatting#45-line-wrapping). 
 
 Exceptions:
 
    1.  Lines where obeying the column limit is not possible (for example, a long URL in Javadoc, or a long JSNI method reference).
-   2. package and import statements (see Sections 3.2 Package statement and 3.3 Import statements).
+   2. ```package``` and ```import``` statements (see Sections 3.2 [Package statement](https://github.com/Geisonszo/TecProg-Emergo/wiki/Source-file-structure#32-package-statement) and 3.3 [Import statements](https://github.com/Geisonszo/TecProg-Emergo/wiki/Source-file-structure#33-import-statements)).
    3. Command lines in a comment that may be cut-and-pasted into a shell.
 
 
 ## 4.5 Line-wrapping
 
-Terminology Note: When code that might otherwise legally occupy a single line is divided into multiple lines, this activity is called line-wrapping.
+**Terminology Note**: When code that might otherwise legally occupy a single line is divided into multiple lines, this activity is called line-wrapping.
 
 There is no comprehensive, deterministic formula showing exactly how to line-wrap in every situation. Very often there are several valid ways to line-wrap the same piece of code.
 
-    Note: While the typical reason for line-wrapping is to avoid overflowing the column limit, even code that would in fact fit within the column limit may be line-wrapped at the author's discretion.
+```Note: While the typical reason for line-wrapping is to avoid overflowing the column limit, even code that would in fact fit within the column limit may be line-wrapped at the author's discretion.```
 
-    Tip: Extracting a method or local variable may solve the problem without the need to line-wrap.
+```Tip: Extracting a method or local variable may solve the problem without the need to line-wrap.```
 
-### Where to break
+### 4.5.1 Where to break
 
-The prime directive of line-wrapping is: prefer to break at a higher syntactic level. Also:
+The prime directive of line-wrapping is: prefer to break at a **higher syntactic level**. Also:
 
 1. When a line is broken at a non-assignment operator the break comes before the symbol. (Note that this is not the same practice used in Google style for other languages, such as C++ and JavaScript.)
 
-   * This also applies to the following "operator-like" symbols: the dot separator (.), the two colons of a method reference (::), the ampersand in type bounds (<T extends Foo & Bar>), and the pipe in catch blocks (catch (FooException | BarException e)).
+   * This also applies to the following "operator-like" symbols: the dot separator (```.```), the two colons of a method reference (```::```), the ampersand in type bounds (```<T extends Foo & Bar>```), and the pipe in catch blocks (```catch (FooException | BarException e)```).
 
 2. When a line is broken at an assignment operator the break typically comes after the symbol, but either way is acceptable.
 
-  * This also applies to the "assignment-operator-like" colon in an enhanced for ("foreach") statement.
+  * This also applies to the "assignment-operator-like" colon in an enhanced ```for``` ("foreach") statement.
 
-3. A method or constructor name stays attached to the open parenthesis (() that follows it.
+3. A method or constructor name stays attached to the open parenthesis (```(```) that follows it.
 
-4. A comma (,) stays attached to the token that precedes it.
+4. A comma (```,```) stays attached to the token that precedes it.
 
-    Note: The primary goal for line wrapping is to have clear code, not necessarily code that fits in the smallest number of lines.
+```Note: The primary goal for line wrapping is to have clear code, not necessarily code that fits in the smallest number of lines.```
 
-### Indent continuation lines at least +4 spaces
+### 4.5.2 Indent continuation lines at least +4 spaces
 
 When line-wrapping, each line after the first (each continuation line) is indented at least +4 from the original line.
 
@@ -115,9 +115,9 @@ When there are multiple continuation lines, indentation may be varied beyond +4 
 
 Section 4.6.3 on Horizontal alignment addresses the discouraged practice of using a variable number of spaces to align certain tokens with previous lines.
 
-## Whitespace
+## 4.6 Whitespace
 
-### Vertical Whitespace
+### 4.6.1 Vertical Whitespace
 
 A single blank line appears:
 
@@ -135,7 +135,7 @@ A single blank line appears:
 
 Multiple consecutive blank lines are permitted, but never required (or encouraged).
 
-### Horizontal whitespace
+### 4.6.2 Horizontal whitespace
 
 Beyond where required by the language or other style rules, and apart from literals, comments and Javadoc, a single ASCII space also appears in the following places only.
 
@@ -178,7 +178,7 @@ Beyond where required by the language or other style rules, and apart from liter
 
 This rule is never interpreted as requiring or forbidding additional space at the start or end of a line; it addresses only interior space.
 
-### Horizontal alignment: never required
+### 4.6.3 Horizontal alignment: never required
 
 Terminology Note: Horizontal alignment is the practice of adding a variable number of additional spaces in your code with the goal of making certain tokens appear directly below certain other tokens on previous lines.
 
