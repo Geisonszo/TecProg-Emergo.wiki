@@ -62,13 +62,13 @@ Example:
 
 ## 4.2 Block indentation: +2 spaces
 
-Each time a new block or block-like construct is opened, the indent increases by two spaces. When the block ends, the indent returns to the previous indent level. The indent level applies to both code and comments throughout the block. (See the example in Section 4.1.2, Nonempty blocks: K & R Style.)
+Each time a new block or block-like construct is opened, the indent increases by two spaces. When the block ends, the indent returns to the previous indent level. The indent level applies to both code and comments throughout the block. (See the example in Section 4.1.2, [Nonempty blocks: K & R Style](https://github.com/Geisonszo/TecProg-Emergo/wiki/Formatting#412-nonempty-blocks-k--r-style).)
 
-## One statement per line
+## 4.3 One statement per line
 
 Each statement is followed by a line break.
 
-## Column limit: 100
+## 4.4 Column limit: 100
 
 Java code has a column limit of 100 characters. Except as noted below, any line that would exceed this limit must be line-wrapped, as explained in Section 4.5, Line-wrapping. 
 
@@ -79,7 +79,7 @@ Exceptions:
    3. Command lines in a comment that may be cut-and-pasted into a shell.
 
 
-## Line-wrapping
+## 4.5 Line-wrapping
 
 Terminology Note: When code that might otherwise legally occupy a single line is divided into multiple lines, this activity is called line-wrapping.
 
