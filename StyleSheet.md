@@ -17,41 +17,51 @@
 
 ##  NOTES
 
-* IF / ELSE 
+* **IF / ELSE** 
 
 When an else statement is a empty block, leave a comment.
 Example:
 
-    if () {
- 
-    } else {
- 
-      // Nothing to do.
-    }
+    if (medicalRecord != null) {
+
+          medicalRecord.setClass(ConfigController.this, MedicalRecordsController.class);
+          startActivity(medicalRecord);
+          finish();
+        } else {
+
+          // Nothing to do
+        }
 
 
-* NEW BLOCK
+* **NEW BLOCK**
 
 Each time a new block or block-like construct is opened, one line is left in blank before the code block.
 Example:
-
-    void method1() {
-
-      int variable2 = 42;
-    }
-
-    void method2() {
     
-      String variable1 = "";
+    public void setLatitude(Double latitude) {
+        this.latitude = latitude;
+    }
+
+    public Double getLongitude() {
+        return longitude;
     }
 
 
-All variables in a single block.
+**All variables in a single block.**
 
-    String variable1 = "";
-    int variable2 = 42;
+    double smaller = 99999;
+    int position = 0;
 
-    method1();
-    method2();
+    for (int aux = 0 ; aux < closestHealthUnit.size() ; aux++) {
+
+      if (closestHealthUnit.get(aux).getDistance() < smaller) {
+
+        smaller = closestHealthUnit.get(aux).getDistance();
+        position = aux;
+      } else {
+
+        /** nothing to do*/
+      }
+    }
 
 
