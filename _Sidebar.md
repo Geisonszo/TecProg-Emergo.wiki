@@ -10,5 +10,6 @@
   * [5. Naming](https://github.com/Geisonszo/TecProg-Emergo/wiki/Naming)
   * [6. Programming Practices](https://github.com/Geisonszo/TecProg-Emergo/wiki/Programming-Practices)
   * [7. Javadoc](https://github.com/Geisonszo/TecProg-Emergo/wiki/Javadoc)
+* [List of good programming techniques] (https://github.com/Geisonszo/TecProg-Emergo/wiki/List-of-good-Programming-Techniques)
 * [List of classes, methods and attibutes](https://github.com/Geisonszo/TecProg-Emergo/wiki/List-of-classes,-methods-and-attributes)
 * [Code analysis tools](https://github.com/Geisonszo/TecProg-Emergo/wiki/Code-Analysis-Tools)
