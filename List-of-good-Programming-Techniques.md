@@ -4,7 +4,7 @@
 
 [3. Do not believe in anyone](#)
 
-[4. Prioritize clarity rather than conciseness](#)
+[4. Prioritize clarity rather than conciseness](https://github.com/Geisonszo/TecProg-Emergo/wiki/Prioritize-clarity-rather-than-conciseness)
 
 [5. Do not let others touch where they should not](#)
 
@@ -24,7 +24,7 @@
 
 [13. Use standard language constructs and features](#)
 
-[14. Use a logging system](#)
+[14. Use a logging system](https://github.com/Geisonszo/TecProg-Emergo/wiki/Use-sistem-of-logging)
 
 [15. Do type conversion carefully](#)
 
