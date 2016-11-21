@@ -32,7 +32,7 @@
 
 [17. Follow the idiom of the language](#)
 
-[18. Verifique os limites numéricos](#)
+[18. Check the numerical limits](#)
 
 [19. Check the numerical limits](#)
 
