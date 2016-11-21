@@ -1,0 +1,1 @@
+[Default  behavior](https://github.com/Geisonszo/TecProg-Emergo/wiki/default-behavior)
