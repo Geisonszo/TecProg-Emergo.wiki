@@ -1,4 +1,6 @@
-deleteSecondContact.setOnClickListener(new View.OnClickListener() {
+    
+
+     deleteSecondContact.setOnClickListener(new View.OnClickListener() {
 
       public void onClick(View emergencyContactView) {
 
