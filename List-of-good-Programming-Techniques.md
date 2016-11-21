@@ -22,7 +22,7 @@
 
 [12. Declare variables as late as possible](#)
 
-[13. Use standard language constructs and features](#)
+[13. Use standard language constructs and features](https://github.com/Geisonszo/TecProg-Emergo/wiki/Use-the-language-of-the-language)
 
 [14. Use a logging system](https://github.com/Geisonszo/TecProg-Emergo/wiki/Use-sistem-of-logging)
 
