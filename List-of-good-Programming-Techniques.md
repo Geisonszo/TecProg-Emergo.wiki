@@ -10,7 +10,7 @@
 
 [6. Compile with all Warnings](#)
 
-[7. Use Static Analysis Tools](#)
+[7. Use Static Analysis Tools](https://github.com/Geisonszo/TecProg-Emergo/wiki/Use-static-analysis-tool)
 
 [8. Use secure data structures](#)
 
