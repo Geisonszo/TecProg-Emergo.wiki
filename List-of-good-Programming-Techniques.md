@@ -1,69 +1,69 @@
 [1. Style and design](#)
 
-[2. Não codificar com pressa](#)
+[2. Do not code in a hurry](#)
 
-[3. Não acredite em ninguém](#)
+[3. Do not believe in anyone](#)
 
-[4. Priorizar a clareza ao invés da concisão](#)
+[4. Prioritize clarity rather than conciseness](#)
 
-[5. Não deixe os outros mexerem onde não devem](#)
+[5. Do not let others touch where they should not](#)
 
-[6. Compilar com todos os Warnings ligados](#)
+[6. Compile with all Warnings](#)
 
-[7. Use Ferramentas de Análise Estática](#)
+[7. Use Static Analysis Tools](#)
 
-[8. Use estruturas de dados seguras](#)
+[8. Use secure data structures](#)
 
-[9. Verifique todos os valores de retorno](#)
+[9. Check all return values](#)
 
-[10. Manipule recursos com cuidado](#)
+[10. Handle resources with care](#)
 
-[11. Inicialize todas as variáveis ao declarar](#)
+[11. Initialize all variables when declaring](#)
 
-[12. Declare variáveis o mais tarde possível](#)
+[12. Declare variables as late as possible](#)
 
-[13. Use construções e recursos padrões da linguagem](#)
+[13. Use standard language constructs and features](#)
 
-[14. Use um sistema de logging](#)
+[14. Use a logging system](#)
 
-[15. Faça conversão de tipos com cuidado](#)
+[15. Do type conversion carefully](#)
 
 [16. Default  behavior](https://github.com/Geisonszo/TecProg-Emergo/wiki/default-behavior)
 
-[17. Siga o idioma da linguagem](#)
+[17. Follow the idiom of the language](#)
 
 [18. Verifique os limites numéricos](#)
 
-[19. Use constantes](#)
+[19. Check the numerical limits](#)
 
-[20. Código simples e boa apresentação](#)
+[20. Simple code and good presentation](#)
 
-[21. Escolher nomes significativos](#)
+[21. Choose meaningful names](#)
 
-[22. Decomposição em funções atomicas](#)
+[22. Decomposition into atomic functions](#)
 
-[23. Tipos descritivos](#)
+[23. Descriptive types](#)
 
-[24. Utilização de Marcadores](#)
+[24. Using Bookmarks](#)
 
-[25. Agrupamento de informações relacionadas (paragrafos de função)](#)
+[25. Grouping of related information (Function paragraphs)](#)
 
-[26. Enfase para codigo mais importante](#)
+[26. More emphasis in important code](#)
 
-[27. Utilização de cabeçalho de arquivo (HEADERS)](#)
+[27. Using the File Header (HEADERS)](#)
 
-[28. Tratamento de erros apropriado](#)
+[28. Appropriate Error Handling](#)
 
-[29. Comentar linhas individuais](#)
+[29. Comment single lines](#)
 
-[30. Comentar paragrafos](#)
+[30. comment paragraphs](#)
 
-[31. Comentar declaração de variavel](#)
+[31. Comment variable declaration](#)
 
-[32. Comentar estruturas de controle](#)
+[32. Comment on control structures](#)
 
-[33. Comentar rotinas](#)
+[33. Comment methods](#)
 
-[34. Comentar classes, arquivos e programas (API)](#)
+[34. Comment classes, files and programs (API)](#)
 
-[35. Assertivas](#)
+[35. Assertive](#)
