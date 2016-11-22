@@ -44,7 +44,7 @@
 
 [23. Descriptive types](#)
 
-[24. Using Bookmarks](#)
+[24. Using Bookmarks](https://github.com/Geisonszo/TecProg-Emergo/wiki/Using-Bookmarks)
 
 [25. Grouping of related information (Function paragraphs)](#)
 
